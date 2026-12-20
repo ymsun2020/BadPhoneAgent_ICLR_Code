@@ -1,4 +1,4 @@
-# Bad Phone Agent ICLR Code
+# Bad Phone Agent 
 
 Code for **Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse**.
 
