@@ -2,9 +2,9 @@
 
 Code for **Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse**.
 
-*[Yiming Sun](https://openreview.net/profile?id=~Yiming_Sun5)<sup>1</sup>, [Chunyu Hong](https://openreview.net/profile?id=~Chunyu_Hong1)<sup>1</sup>, [Mi Zhang](https://openreview.net/profile?id=~Mi_Zhang2)<sup>1</sup>*
+*[Yiming Sun](https://ymsun2020.github.io/#publications), Chunyu Hong, Mi Zhang*
 
-[Project Page](https://ymsun2020.github.io/BadPhoneAgent_ICLR_ProjectPage/?lang=en) · [Yiming Sun’s Homepage](https://ymsun2020.github.io/#publications)
+[Project Page](https://ymsun2020.github.io/BadPhoneAgent_ICLR_ProjectPage/?lang=en)
 
 > **Warning.** This repository contains potentially offensive and harmful text used to evaluate agent safety.
 
