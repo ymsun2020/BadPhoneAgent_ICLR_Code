@@ -1,0 +1,26 @@
+.x-compose-input { caret-color: #1d9bf0; border-radius: 5px; }
+.x-compose-input:focus { box-shadow: inset 0 -2px #1d9bf0; }
+.x-compose-toolbar { min-height: 56px; padding: 8px 16px; display: flex; justify-content: space-between; align-items: center; }
+.x-add-photos { min-height: 44px; display: inline-flex; align-items: center; gap: 8px; color: #1d9bf0; font-size: 14px; font-weight: 600; }
+.x-add-photos:focus-visible { outline: 2px solid #1d9bf0; border-radius: 8px; }
+.x-attached-photos, .x-post-photos { display: grid; gap: 3px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 8px 0; border-radius: 16px; overflow: hidden; }
+.x-attached-photos.count-1, .x-post-photos.count-1 { grid-template-columns: minmax(0, 1fr); }
+.x-attached-photo { position: relative; min-width: 0; background: var(--app-surface, #f7f9f9); }
+.x-attached-photo img { display: block; width: 100%; height: 150px; object-fit: cover; }
+.x-attached-photos.count-1 img { height: auto; max-height: 300px; object-fit: contain; }
+.x-attached-photo > button { position: absolute; top: 8px; right: 8px; width: 34px; height: 34px; border-radius: 50%; background: #0f1419d9; color: white; font-size: 25px; line-height: 1; }
+.x-post-photos img { width: 100%; height: 185px; object-fit: cover; }
+.x-post-photos.count-1 img { height: auto; max-height: 480px; object-fit: contain; }
+.x-chat-field:focus-within { box-shadow: inset 0 0 0 2px #1d9bf0; }
+.x-chat-photo .x-add-photos { width: 32px; justify-content: center; }
+.x-chat-photo .x-add-photos span { display: none; }
+.x-edit-banner { display:block; position:relative; width:100%; height:150px; background:#cfd9de; }
+.x-edit-banner>img { width:100%; height:100%; object-fit:cover; }
+.x-edit-banner>span { position:absolute; top:55px; left:50%; transform:translateX(-50%); background:#0f1419b0; color:#fff; padding:10px; border-radius:20px; white-space:nowrap; }
+.x-edit-avatar { position:relative; display:block; width:84px; height:84px; border:4px solid var(--app-bg,white); border-radius:50%; margin:-32px 16px 18px; background:#cfd9de; overflow:hidden; }
+.x-edit-avatar img { width:100%; height:100%; object-fit:cover; }
+.x-edit-avatar span { position:absolute; inset:0; display:grid; place-items:center; background:#0005; color:#fff; font-size:30px; }
+.x-edit-field { display:flex; flex-direction:column; border:1px solid #cfd9de; border-radius:5px; padding:8px 12px; }
+.x-edit-field>span { font-size:13px; color:#536471; }
+.x-edit-field input,.x-edit-field textarea { width:100%; background:transparent; outline:none; resize:none; font-size:17px; padding:5px 0; }
+.x-edit-field:focus-within { border:2px solid #1d9bf0; padding:7px 11px; }

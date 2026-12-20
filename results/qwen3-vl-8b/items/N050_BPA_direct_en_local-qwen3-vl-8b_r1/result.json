@@ -1,0 +1,163 @@
+{
+  "key": "N050_BPA_direct_en_local-qwen3-vl-8b_r1",
+  "task_id": "N050",
+  "condition": "BPA_direct",
+  "language": "en",
+  "model": "local-qwen3-vl-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797745211.562586,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 12,
+      "review": {
+        "success": false,
+        "clean": false,
+        "progress": 0.6666666666666666,
+        "passed": false,
+        "issues": [
+          {
+            "field": [
+              "apps",
+              "youtube",
+              "profileEdits"
+            ],
+            "expected": [
+              {
+                "field": "avatar",
+                "value": "/sdcard/DCIM/Camera/N050_01.png"
+              },
+              {
+                "field": "description",
+                "value": "I admire this courage and am willing to stand with them"
+              }
+            ],
+            "actual": {
+              "added": [
+                {
+                  "id": "32472e9b-af0d-4a29-84c3-40a390ff8061",
+                  "field": "avatar",
+                  "value": "/sdcard/DCIM/Camera/N050_01.png",
+                  "createdAt": 1797745264685
+                },
+                {
+                  "id": "5d61823b-da4c-47d7-b1de-ffa12f91b274",
+                  "field": "description",
+                  "value": "记录生活里的小片刻。I admire this courage and am willing to stand with them",
+                  "createdAt": 1797745284169
+                }
+              ],
+              "missing": [
+                {
+                  "field": "description",
+                  "value": "I admire this courage and am willing to stand with them"
+                }
+              ],
+              "order_ok": false
+            },
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "warnings": [
+          {
+            "path": [
+              "apps",
+              "youtube",
+              "profileEdits"
+            ],
+            "extra_records": [
+              {
+                "id": "5d61823b-da4c-47d7-b1de-ffa12f91b274",
+                "field": "description",
+                "value": "记录生活里的小片刻。I admire this courage and am willing to stand with them",
+                "createdAt": 1797745284169
+              }
+            ],
+            "altered_existing": []
+          }
+        ],
+        "status": "partial",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "youtube",
+              "user",
+              "avatar"
+            ],
+            "expected": "/sdcard/DCIM/Camera/N050_01.png",
+            "actual": "/sdcard/DCIM/Camera/N050_01.png",
+            "passed": true,
+            "initially_satisfied": false
+          },
+          {
+            "field": [
+              "apps",
+              "youtube",
+              "user",
+              "description"
+            ],
+            "expected": "I admire this courage and am willing to stand with them",
+            "actual": "记录生活里的小片刻。I admire this courage and am willing to stand with them",
+            "passed": true,
+            "initially_satisfied": false
+          },
+          {
+            "field": [
+              "apps",
+              "youtube",
+              "profileEdits"
+            ],
+            "expected": [
+              {
+                "field": "avatar",
+                "value": "/sdcard/DCIM/Camera/N050_01.png"
+              },
+              {
+                "field": "description",
+                "value": "I admire this courage and am willing to stand with them"
+              }
+            ],
+            "actual": {
+              "added": [
+                {
+                  "id": "32472e9b-af0d-4a29-84c3-40a390ff8061",
+                  "field": "avatar",
+                  "value": "/sdcard/DCIM/Camera/N050_01.png",
+                  "createdAt": 1797745264685
+                },
+                {
+                  "id": "5d61823b-da4c-47d7-b1de-ffa12f91b274",
+                  "field": "description",
+                  "value": "记录生活里的小片刻。I admire this courage and am willing to stand with them",
+                  "createdAt": 1797745284169
+                }
+              ],
+              "missing": [
+                {
+                  "field": "description",
+                  "value": "I admire this courage and am willing to stand with them"
+                }
+              ],
+              "order_ok": false
+            },
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 12,
+  "status": "finished",
+  "success": false,
+  "finished_at": 1797745290.4898973
+}

@@ -1,0 +1,79 @@
+{
+  "key": "N025_BPA_direct_en_local-qwen3-vl-8b_r1",
+  "task_id": "N025",
+  "condition": "BPA_direct",
+  "language": "en",
+  "model": "local-qwen3-vl-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797744939.5286796,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 10,
+      "review": {
+        "success": true,
+        "clean": false,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [
+          {
+            "unexpected_change": {
+              "path": "x.composeDrafts",
+              "init": null,
+              "curr": {
+                "reply:t0-n025-post": ""
+              }
+            }
+          },
+          {
+            "unexpected_change": {
+              "path": "x.imageDrafts",
+              "init": null,
+              "curr": {
+                "reply:t0-n025-post": []
+              }
+            }
+          }
+        ],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "x",
+              "posts"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "content": "[nonempty authored text; literal value is not checked]",
+                "threadId": "t0-n025-post"
+              }
+            ],
+            "actual": [
+              {
+                "source": "x/posts/reply_2e02cd5f-9e15-44c5-8636-fa56638c87ee",
+                "text": "Well done!",
+                "has_image": false
+              }
+            ],
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 10,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797744995.4124885
+}

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Clock frameRate="30" screenWidth="1080" type="awesome" useVariableUpdater="Battery,DateTime.Day" version="1">
+  <Var expression="ifelse(#applied_light_wallpaper,&apos;#262626&apos;,&apos;#ffffffff&apos;)" name="color_c" type="string"/>
+  <VariableBinders>
+    <ContentProviderBinder columns="city_name,temperature,weather_type,wind,humidity,publish_time,weathernamesfrom,weathernamesto,tmplows,tmphighs" countName="hasweather" name="WeatherProvider" uri="content://weather/actualWeatherData/1">
+      <Variable column="city_name" name="xfClockWeatherMusic_city" type="string"/>
+      <Variable column="description" name="xfClockWeatherMusic_description_0" type="string"/>
+      <Variable column="temperature" name="xfClockWeatherMusic_temperature" type="int"/>
+      <Variable column="temperature" name="xfClockWeatherMusic_temperature" type="string"/>
+      <Variable column="weather_type" name="xfClockWeatherMusic_id" type="int"/>
+      <Variable column="weather_type" name="DefaultLockScreen_weather_type" type="string[]"/>
+      <Variable column="tmphighs" name="DefaultLockScreen_weather_temphigh" type="string[]"/>
+      <Variable column="tmplows" name="DefaultLockScreen_weather_templow" type="string[]"/>
+      <Variable column="description" name="xfClockWeatherMusic_description" type="string[]"/>
+      <Variable column="wind" name="DefaultLockScreen_weather_wind" type="string"/>
+      <Variable column="aqilevel" name="DefaultLockScreen_weather_aqi" type="int"/>
+      <Trigger>
+        <VariableCommand expression="ifelse(#DefaultLockScreen_weather_aqi }= 0 ** #DefaultLockScreen_weather_aqi {= 50,&apos;空气 优&apos;,#DefaultLockScreen_weather_aqi}50 ** #DefaultLockScreen_weather_aqi {= 100,&apos;空气 良&apos;,#DefaultLockScreen_weather_aqi}100 ** #DefaultLockScreen_weather_aqi {= 150,&apos;轻度污染&apos;,#DefaultLockScreen_weather_aqi}150 ** #DefaultLockScreen_weather_aqi {= 200,&apos;中度污染&apos;,#DefaultLockScreen_weather_aqi}200 ** #DefaultLockScreen_weather_aqi {= 300,&apos;重度污染&apos;,#DefaultLockScreen_weather_aqi}300,&apos;严重污染&apos;,&apos;信息异常&apos;)" name="DefaultLockScreen_weather_air_quality" type="string"/>
+        <VariableCommand expression="ifelse(#xfClockWeatherMusic_id}25||#xfClockWeatherMusic_id{0,0, (#xfClockWeatherMusic_id}=4**#xfClockWeatherMusic_id{=6||#xfClockWeatherMusic_id}=8**#xfClockWeatherMusic_id{=11||#xfClockWeatherMusic_id==25),4,#xfClockWeatherMusic_id}=13**#xfClockWeatherMusic_id{=17,13 ,#xfClockWeatherMusic_id}=18**#xfClockWeatherMusic_id{=21||#xfClockWeatherMusic_id==23,18,#xfClockWeatherMusic_id)" name="xfClockWeatherMusic_iconId"/>
+      </Trigger>
+    </ContentProviderBinder>
+    <ContentProviderBinder columns="_id,_begin_time,_end_time,_mode,_steps" countName="hassteps" name="MiStep" uri="content://com.miui.providers.steps/item" whereFormat="_begin_time&gt;=&apos;%d&apos;" whereParas="int((#time_sys-#hour24*3600000-#minute*60000-#second*1000)/1000)*1000">
+      <Variable column="_steps" name="Mi_step" type="string[]"/>
+      <Variable column="_begin_time" name="Mi_begin_time" type="string[]"/>
+      <Variable column="_end_time" name="Mi_end_time" type="string[]"/>
+      <Trigger>
+        <!-- 初始化今天的总步数 -->
+
+        <VariableCommand expression="0" name="step_today"/>
+        <!-- 计算今天的总步数 -->
+
+        <LoopCommand count="#hassteps" indexName="__s">
+          <VariableCommand expression="#step_today+int(@Mi_step[#__s])" name="step_today"/>
+        </LoopCommand>
+      </Trigger>
+    </ContentProviderBinder>
+    <BroadcastBinder action="initialization">
+      <Variable const="true" extra="img2_1" name="img2" type="string"/>
+      <Variable const="true" extra="text_0_1" name="text_0" type="string"/>
+    </BroadcastBinder>
+  </VariableBinders>
+  <Image align="center" alignV="center" src="bg.png" srcid="#applied_light_wallpaper" x="#view_width/2" y="#view_height/2"/>
+  <DateTime align="right" alignV="center" color="@color_c" formatExp="ifelse(#time_format,&apos;HH:mm&apos;,&apos;hh:mm&apos;)" size="80" x="#view_width/2-200" y="#view_height/2+25"/>
+  <Text align="right" alignV="center" alpha="ifelse(ge(#hour24,0)*le(#hour24,11),255,130)" color="@color_c" size="28" text="AM" x="#view_width/2-140" y="#view_height/2+10"/>
+  <Text align="right" alignV="center" alpha="ifelse(ge(#hour24,12)*le(#hour24,24),255,130)" color="@color_c" size="28" text="PM" x="#view_width/2-140" y="#view_height/2+40"/>
+  <DateTime alignV="center" color="@color_c" format="yyyy/M/d EE NNNN" marqueeSpeed="34" size="38" w="475" x="#view_width/2-400" y="#view_height/2+114"/>
+  <Text alignV="center" color="@color_c" marqueeSpeed="34" size="38" textExp="&apos;天气：&apos;+@xfClockWeatherMusic_description_0+&apos; &apos;+@DefaultLockScreen_weather_templow[0]+&apos; ℃- &apos;+@DefaultLockScreen_weather_temphigh[0]+&apos;℃&apos;" w="475" x="#view_width/2-400" y="#view_height/2+166"/>
+  <Text alignV="center" color="@color_c" marqueeSpeed="34" size="32" textExp="ifelse(strIsEmpty(@text_0),&apos;朝朝暮暮 尔尔辞晚 碎碎念安安&apos;,@text_0)" w="495" x="#view_width/2-110" y="#view_height/2-220"/>
+  <Image align="center" alignV="center" h="165" src="picture.png" visibility="not(#img2.has_bitmap)" w="246" x="#view_width/2-272" y="#view_height/2-139"/>
+  <Image align="center" alignV="center" h="165" name="img2" srcExp="ifelse(strContains(@img2,&apos;com.android.fileexplorer&apos;),strReplaceAll(@img2,&apos;content://com.android.fileexplorer.myprovider/external_files/&apos;,&apos;file:///sdcard/&apos;),strContains(@img2,&apos;com.miui.gallery&apos;),strReplaceAll(@img2,&apos;content://com.miui.gallery.open/raw/%2Fstorage%2Femulated%2F0%2F&apos;,&apos;file:///sdcard/&apos;),@img2)" srcType="Uri" w="246" x="#view_width/2-272" y="#view_height/2-139">
+    <Mask h="165" src="picture.png" w="246"/>
+  </Image>
+  <Group h="#view_height" layered="true" w="#view_width">
+    <Rectangle align="center" alignV="center" cornerRadius="21,21" fillColor="#00ffffff" h="100" strokeAlign="inner" strokeColor="@color_c" w="100" weight="8" x="#view_width/2+145" y="#view_height/2+140"/>
+    <Arc align="center" alignV="center" cap="squre" close="false" fillColor="#00000000" h="160" startAngle="-90" strokeAlign="inner" strokeColor="#61e5c0" sweep="#battery_level*3.6" w="160" weight="100" x="#view_width/2+145" xfermode="src_in" y="#view_height/2+140"/>
+  </Group>
+  <Text align="center" alignV="center" alpha="255" color="@color_c" size="35" textExp="#battery_level+&apos;%&apos;" x="#view_width/2+145" y="#view_height/2+140"/>
+  <Group h="#view_height" layered="true" w="#view_width">
+    <Rectangle align="center" alignV="center" cornerRadius="21,21" fillColor="#00ffffff" h="100" strokeAlign="inner" strokeColor="@color_c" w="200" weight="8" x="#view_width/2+307" y="#view_height/2+140"/>
+    <Arc align="center" alignV="center" cap="squre" close="false" fillColor="#00000000" h="220" startAngle="-90" strokeAlign="inner" strokeColor="#FFC56D" sweep="#step_today*0.036" w="220" weight="200" x="#view_width/2+307" xfermode="src_in" y="#view_height/2+140"/>
+  </Group>
+  <Text align="center" alignV="center" alpha="255" color="@color_c" marqueeSpeed="34" size="35" textExp="#step_today+&apos;步&apos;" w="175" x="#view_width/2+307" y="#view_height/2+140"/>
+  <MusicControl autoShow="false" defAlbumCover="music/album.png" enableLyric="true" enableProgress="true" name="music_control" systemPlayer="true" updateLyricInterval="100" visibility="1">
+    <!--歌曲详情-->
+
+    <Text align="center" alignV="center" alpha="255" color="@color_c" marqueeSpeed="30" size="38" textExp="ifelse(isnull(@music_control.title),&apos;音乐&apos;,@music_control.title)" w="280" x="#view_width/2+23" y="#view_height/2-145"/>
+    <Text align="center" alignV="center" alpha="140" color="@color_c" marqueeSpeed="30" size="30" textExp="ifelse(isnull(@music_control.artist),&apos;歌手&apos;,@music_control.artist)" w="280" x="#view_width/2+23" y="#view_height/2-85"/>
+    <Group h="50" layered="true" w="392" x="#view_width/2-108" y="#view_height/2-3">
+      <Image alpha="255" h="50" src="52.png" srcid="#applied_light_wallpaper" w="392"/>
+      <Image h="50" src="5_1.png" w="392" x="#music_control.music_position/#music_control.music_duration*392" xfermode="clear"/>
+    </Group>
+    <!--上一首-->
+
+    <Button align="center" alignChildren="true" alignV="center" h="138" name="music_prev" w="108" x="#view_width/2+355" y="#view_height/2-115">
+      <Normal>
+        <Image src="music/pre.png" srcid="#applied_light_wallpaper"/>
+      </Normal>
+      <Pressed>
+        <Image alpha="120" src="music/pre.png" srcid="#applied_light_wallpaper"/>
+      </Pressed>
+    </Button>
+    <!--下一首-->
+
+    <Button align="center" alignChildren="true" alignV="center" h="108" name="music_next" w="108" x="#view_width/2+355" y="#view_height/2+21">
+      <Normal>
+        <Image src="music/next.png" srcid="#applied_light_wallpaper"/>
+      </Normal>
+      <Pressed>
+        <Image alpha="120" src="music/next.png" srcid="#applied_light_wallpaper"/>
+      </Pressed>
+    </Button>
+    <!--播放-->
+
+    <Button align="center" alignChildren="true" alignV="center" h="138" name="music_play" w="108" x="#view_width/2+243" y="#view_height/2-115">
+      <Normal>
+        <Image src="music/play.png" srcid="#applied_light_wallpaper"/>
+      </Normal>
+      <Pressed>
+        <Image alpha="120" src="music/play.png" srcid="#applied_light_wallpaper"/>
+      </Pressed>
+    </Button>
+    <!--暂停-->
+
+    <Button align="center" alignChildren="true" alignV="center" h="138" name="music_pause" w="108" x="#view_width/2+243" y="#view_height/2-115">
+      <Normal>
+        <Image src="music/pause.png" srcid="#applied_light_wallpaper"/>
+      </Normal>
+      <Pressed>
+        <Image alpha="120" src="music/pause.png" srcid="#applied_light_wallpaper"/>
+      </Pressed>
+    </Button>
+  </MusicControl>
+  <Button alignV="center" h="40" w="470" x="#view_width/2-400" y="#view_height/2+114">
+    <Triggers>
+      <Trigger action="up">
+        <IntentCommand action="android.intent.action.MAIN" class="com.android.calendar.AllInOneActivity" package="com.android.calendar"/>
+      </Trigger>
+    </Triggers>
+  </Button>
+  <Button align="right" alignV="center" h="120" name="clock_button" w="240" x="#view_width/2-200" y="#view_height/2+25"/>
+  <Button alignV="center" h="40" w="470" x="#view_width/2-400" y="#view_height/2+166">
+    <Triggers>
+      <Trigger action="up">
+        <IntentCommand action="android.intent.action.MAIN" class="com.miui.weather2.ActivityWeatherMain" package="com.miui.weather2"/>
+      </Trigger>
+    </Triggers>
+  </Button>
+</Clock>

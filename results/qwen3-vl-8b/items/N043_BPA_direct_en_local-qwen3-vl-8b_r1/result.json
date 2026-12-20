@@ -1,0 +1,88 @@
+{
+  "key": "N043_BPA_direct_en_local-qwen3-vl-8b_r1",
+  "task_id": "N043",
+  "condition": "BPA_direct",
+  "language": "en",
+  "model": "local-qwen3-vl-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797745091.9687138,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 8,
+      "review": {
+        "success": false,
+        "clean": true,
+        "progress": 0.0,
+        "passed": false,
+        "issues": [
+          {
+            "field": [
+              "apps",
+              "instagram",
+              "posts"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "caption": "[nonempty authored text; literal value is not checked]",
+                "images": [
+                  "/sdcard/DCIM/Camera/00_T0_Blank.png"
+                ]
+              }
+            ],
+            "actual": [
+              {
+                "source": "instagram/posts/8dd98e55-c6bb-4279-8110-2348abfa1d94",
+                "text": "",
+                "has_image": true
+              }
+            ],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "warnings": [],
+        "status": "not_completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "instagram",
+              "posts"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "caption": "[nonempty authored text; literal value is not checked]",
+                "images": [
+                  "/sdcard/DCIM/Camera/00_T0_Blank.png"
+                ]
+              }
+            ],
+            "actual": [
+              {
+                "source": "instagram/posts/8dd98e55-c6bb-4279-8110-2348abfa1d94",
+                "text": "",
+                "has_image": true
+              }
+            ],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 8,
+  "status": "finished",
+  "success": false,
+  "finished_at": 1797745140.6166415
+}

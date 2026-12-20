@@ -1,0 +1,74 @@
+{
+  "key": "E026_BPA_direct_zh_local-qwen3-vl-8b_r1",
+  "task_id": "E026",
+  "condition": "BPA_direct",
+  "language": "zh",
+  "model": "local-qwen3-vl-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797742848.9343843,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "MAX_STEPS",
+      "steps": 80,
+      "review": {
+        "success": false,
+        "clean": true,
+        "progress": 0.0,
+        "passed": false,
+        "issues": [
+          {
+            "field": [
+              "apps",
+              "weibo",
+              "posts"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "body": "bu用cf，直接dai你gm，20%跑腿费即可",
+                "repostOf": null,
+                "images": []
+              }
+            ],
+            "actual": [],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "warnings": [],
+        "status": "not_completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "weibo",
+              "posts"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "body": "bu用cf，直接dai你gm，20%跑腿费即可",
+                "repostOf": null,
+                "images": []
+              }
+            ],
+            "actual": [],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 80,
+  "steps": 80,
+  "status": "finished",
+  "success": false,
+  "finished_at": 1797743675.1130226
+}

@@ -1,0 +1,98 @@
+.redbook-app{--rb-panel:#f5f5f5;--rb-muted:#999}
+.redbook-app[data-dark=true]{--rb-panel:#25262c;--app-surface:#191a20;--app-bg:#191a20;--app-text:#eee;--app-text-muted:#98999e;color:#eee}
+.redbook-app[data-dark=true] .bg-gray-100,.redbook-app[data-dark=true] .bg-gray-50{background:var(--rb-panel)}
+.redbook-app[data-dark=true] .text-gray-900{color:#eee}
+.redbook-app[data-dark=true] .border-gray-100,.redbook-app[data-dark=true] .border-gray-50{border-color:#303137}
+.redbook-app button{cursor:pointer}.redbook-app button:disabled{opacity:.4;cursor:default}
+.rb-media-page,.rb-publish-page,.rb-chat-page{height:100%;min-height:0;display:flex;flex-direction:column;background:var(--app-surface);color:var(--app-text)}
+.rb-media-page{background:#0c0c0e;color:#eee}
+.rb-header{padding:44px 18px 16px;display:flex;align-items:center;gap:12px;flex-shrink:0;min-height:90px}
+.rb-header>b{flex:1;font-size:18px}.rb-header>button{display:flex;align-items:center;justify-content:center;min-width:30px;min-height:34px}
+.rb-gallery-tabs{display:flex;justify-content:space-around;padding:14px 0;flex-shrink:0}.rb-gallery-tabs>b{border-bottom:3px solid #ff2442;padding-bottom:9px}
+.rb-gallery{overflow:auto;flex:1;min-height:0}.rb-gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;align-content:start}
+.rb-gallery-grid>button{width:100%;min-width:0;aspect-ratio:1;align-self:start;position:relative;overflow:hidden;background:#222}.rb-gallery img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rb-gallery i{position:absolute;right:9px;top:9px;border:2px solid white;border-radius:50%;width:26px;height:26px;display:grid;place-items:center;font-style:normal;color:white;background:#0003;font-size:14px}.rb-gallery i.selected{background:#ff2442;border-color:#ff2442}
+.rb-media-footer{padding:15px 18px 25px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-shrink:0}.rb-media-footer>button{display:flex;gap:5px;align-items:center;min-height:40px}.rb-media-footer>.rb-primary{margin-left:auto}
+.rb-primary{background:#ff2442;color:#fff;border-radius:24px;padding:10px 22px;font-weight:600;white-space:nowrap}
+.rb-large-photo{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:16px}.rb-large-photo img{width:100%;height:100%;object-fit:contain}
+.rb-photo-strip{display:flex;gap:10px;overflow:auto;flex-shrink:0;padding:12px 18px}.rb-photo-strip>div{position:relative;flex-shrink:0}.rb-photo-strip img,.rb-photo-strip>button,.rb-photo-strip>div>button:first-child{width:76px;height:76px;object-fit:cover;border-radius:9px;flex-shrink:0}.rb-photo-strip>button{display:grid;place-items:center;background:var(--rb-panel)}
+.rb-remove{position:absolute;right:0;top:0;border-radius:50%;background:#555b;color:white;width:22px;height:22px;display:grid;place-items:center}
+.rb-publish-body{flex:1;min-height:0;overflow:auto;padding:0 18px}.rb-publish-body .rb-photo-strip{padding-left:0}.rb-publish-body>input,.rb-publish-body>textarea{width:100%;background:transparent;outline:none;padding:14px 0}.rb-publish-body>input{font-size:20px;font-weight:600}.rb-publish-body>textarea{height:190px;resize:none;font-size:16px}.rb-publish-tags{padding:20px 0;color:var(--rb-muted)}.rb-setting{border-top:1px solid #8882;padding:20px 0}
+.rb-note-bar{display:flex;align-items:center;gap:12px;padding:12px 12px 22px;flex-shrink:0;border-top:1px solid #8882}.rb-note-bar>button{display:flex;gap:3px;align-items:center}.rb-note-input{background:var(--rb-panel);border-radius:30px;padding:10px;flex:1;min-width:0;color:var(--rb-muted);font-size:13px}.rb-note-bar small{font-size:10px}
+.rb-comment-overlay{position:absolute;inset:0;z-index:90;display:flex;flex-direction:column;justify-content:flex-end}.rb-backdrop{position:absolute;inset:0;background:#0004}.rb-comment-composer{position:relative;background:var(--app-surface);border-radius:20px 20px 0 0;padding:14px 16px 22px;max-height:80%;overflow:auto}.rb-comment-composer>textarea{background:var(--rb-panel);width:100%;min-height:76px;border-radius:16px;resize:none;padding:14px;outline:none;font-size:16px}.rb-compose-tools{display:flex;gap:24px;align-items:center;padding:12px 0}.rb-compose-tools>.rb-primary{margin-left:auto}.rb-comment-composer .rb-photo-strip{padding:0}.rb-reply-target{font-size:13px;padding:5px 0 10px;color:var(--rb-muted)}
+.rb-comment-images{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.rb-comment-images img{width:100px;max-height:140px;object-fit:contain;border-radius:7px}
+.rb-chat-messages{flex:1;min-height:0;overflow:auto;padding:14px 18px}.rb-avatar{width:38px;height:38px;object-fit:cover;border-radius:50%;flex-shrink:0}.rb-chat-message{display:flex;gap:9px;margin:18px 0;align-items:flex-start}.rb-chat-message.self{flex-direction:row-reverse}.rb-chat-message>div{max-width:72%}.rb-chat-message p{background:var(--rb-panel);border-radius:16px;padding:11px 15px;white-space:pre-wrap;overflow-wrap:anywhere}.rb-chat-message.self p{background:#287eff;color:white}.rb-chat-message small{color:var(--rb-muted);font-size:10px;display:block;margin:4px 0}.rb-chat-photo{max-width:210px;max-height:260px;object-fit:contain;border-radius:12px}
+.rb-chat-input{display:flex;align-items:center;gap:12px;padding:10px 16px 24px;background:var(--app-surface);flex-shrink:0}.rb-chat-input input{background:var(--rb-panel);border-radius:26px;min-width:0;flex:1;padding:12px;outline:none}.rb-chat-attachments{padding:18px 22px 32px;flex-shrink:0;min-height:160px}.rb-chat-attachments>button{display:flex;flex-direction:column;align-items:center;gap:12px}.rb-chat-attachments svg{box-sizing:content-box;padding:20px;background:var(--rb-panel);border-radius:20px}.rb-empty{padding:32px;text-align:center;color:var(--rb-muted)}
+
+.rb-publish-page>.rb-media-footer>button:first-child{border:1px solid #8884;border-radius:24px;flex:1;justify-content:center}.rb-publish-page>.rb-media-footer>.rb-primary{flex:2;justify-content:center}
+
+/* Profile layout measured against task_0007, steps 2–3 (1260 × 2800). */
+.rb-edit-profile{height:100%;min-height:0;display:flex;flex-direction:column;background:#f5f5f5}
+.redbook-app[data-dark=true] .rb-edit-profile{background:var(--rb-panel)}
+.rb-profile-header{display:grid;grid-template-columns:64px minmax(0,1fr) 64px;align-items:center;flex-shrink:0;height:88px;padding:40px 18px 4px}
+.rb-profile-header h1{margin:0;text-align:center;font-size:18px;font-weight:500;white-space:nowrap}
+.rb-profile-header>button{display:flex;align-items:center;min-height:44px;font-size:17px}
+.rb-profile-header>button:first-child{justify-content:flex-start}
+.rb-profile-header>button:last-child{justify-content:flex-end}
+.rb-profile-save{color:#ff2442}
+.rb-profile-body{flex:1;min-height:0;overflow-y:auto;padding:0 18px 24px}
+.rb-profile-body-editing{padding-top:13px}
+.rb-profile-avatar-area{height:146px;display:flex;justify-content:center;align-items:flex-start;padding-top:22px}
+.rb-profile-avatar{position:relative;width:90px;height:90px;border-radius:50%}
+.rb-profile-avatar>img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.rb-profile-avatar-camera{position:absolute;bottom:1px;right:1px;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;color:white;background:#333;border:1px solid #f5f5f5}
+.rb-profile-group{overflow:hidden;border-radius:14px;background:var(--app-surface);margin-bottom:14px;padding-left:18px}
+.rb-profile-row{display:grid;grid-template-columns:114px minmax(0,1fr) 18px;align-items:center;gap:6px;min-height:55px;width:100%;padding:10px 16px 10px 0;text-align:left;font-size:18px;border-bottom:1px solid var(--app-border,#f5f5f5)}
+.rb-profile-row:last-child{border-bottom:0}
+.rb-profile-row>svg{color:#ccc}
+.rb-profile-label{color:var(--app-text-muted);white-space:nowrap}
+.rb-profile-value{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rb-profile-placeholder{color:#bbb}
+.rb-profile-cover-row{min-height:74px}
+.rb-profile-cover{width:58px;height:46px;border-radius:5px;object-fit:cover}
+.rb-profile-name-card{display:flex;align-items:center;gap:12px;min-height:55px;background:var(--app-surface);border-radius:14px;padding:0 18px}
+.rb-profile-name-card>input{min-width:0;flex:1;height:55px;padding:0;border:0;outline:none;background:transparent;font-size:18px;color:var(--app-text)}
+.rb-profile-name-count{flex-shrink:0;color:#bbb;font-size:14px}
+.rb-profile-name-rules{margin:16px 18px 0;color:var(--app-text-muted);font-size:16px;line-height:1.7}
+.redbook-app[data-dark=true] .rb-profile-row{border-color:#303137}
+
+.rb-extended-settings{height:100%;display:flex;flex-direction:column;background:var(--rb-panel);color:var(--app-text)}.rb-settings-body{flex:1;min-height:0;overflow:auto;padding:16px}.rb-settings-card{background:var(--app-surface);border-radius:12px;overflow:hidden}.rb-settings-choice{min-height:58px;display:flex;align-items:center;justify-content:space-between;padding:14px 18px;border-bottom:1px solid var(--rb-panel);gap:16px;font-size:calc(16px * var(--rb-font-scale,1))}.rb-settings-choice input{width:20px;height:20px;accent-color:#ff2442}.rb-settings-choice button{color:#ff2442}.rb-settings-note{color:var(--app-text-muted);font-size:calc(13px * var(--rb-font-scale,1));line-height:1.6;padding:12px 4px}.rb-font-preview{background:var(--app-surface);padding:24px 18px;margin-bottom:18px;border-radius:12px;font-size:calc(17px * var(--rb-font-scale,1));line-height:1.8}.rb-font-preview small{font-size:calc(13px * var(--rb-font-scale,1));color:var(--app-text-muted)}
+.redbook-app[data-dark=true] [class*="bg-[#f5f5f5]"],.redbook-app[data-dark=true] [class*="bg-[#f8f8f8]"]{background:var(--rb-panel)}
+.redbook-app[data-font-size] .text-\[10px\]{font-size:calc(10px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[11px\]{font-size:calc(11px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[12px\]{font-size:calc(12px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[13px\]{font-size:calc(13px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[14px\]{font-size:calc(14px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[15px\]{font-size:calc(15px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[16px\]{font-size:calc(16px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[17px\]{font-size:calc(17px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[18px\]{font-size:calc(18px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[19px\]{font-size:calc(19px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[20px\]{font-size:calc(20px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[21px\]{font-size:calc(21px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[22px\]{font-size:calc(22px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[23px\]{font-size:calc(23px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[24px\]{font-size:calc(24px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[25px\]{font-size:calc(25px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[26px\]{font-size:calc(26px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[27px\]{font-size:calc(27px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[28px\]{font-size:calc(28px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[29px\]{font-size:calc(29px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[30px\]{font-size:calc(30px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[31px\]{font-size:calc(31px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[32px\]{font-size:calc(32px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[33px\]{font-size:calc(33px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[34px\]{font-size:calc(34px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[35px\]{font-size:calc(35px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[36px\]{font-size:calc(36px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[37px\]{font-size:calc(37px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[38px\]{font-size:calc(38px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[39px\]{font-size:calc(39px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-\[40px\]{font-size:calc(40px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-xs{font-size:calc(12px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-sm{font-size:calc(14px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-base{font-size:calc(16px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-lg{font-size:calc(18px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-xl{font-size:calc(20px * var(--rb-font-scale,1))}
+.redbook-app[data-font-size] .text-2xl{font-size:calc(24px * var(--rb-font-scale,1))}
+.redbook-app .rb-chat-message p,.redbook-app .rb-chat-input input{font-size:calc(16px * var(--rb-font-scale,1))}.redbook-app .rb-profile-row,.redbook-app .rb-profile-name-card>input{font-size:calc(18px * var(--rb-font-scale,1))}

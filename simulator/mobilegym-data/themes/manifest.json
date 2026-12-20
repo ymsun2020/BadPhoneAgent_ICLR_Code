@@ -1,0 +1,814 @@
+{
+  "version": 1,
+  "defaultThemeId": "af0f7f90-04fb-417b-941e-ae7b549fe5e5",
+  "themes": [
+    {
+      "id": "88f0097e-a5a4-47c5-82a6-c0eabbc784b9",
+      "title": "AP15超级景深",
+      "author": "苏哥suger",
+      "description": "公众号：suger苏哥主题（下载景深壁纸、主题教程、上新通知）\n微信：suger2023（反馈）\n*************\n⚠️为了保证主题的完整效果，请全局应用主题，应用后如果有任何异常（状态栏没变，锁屏不生效等）请重启手机解决！\n⚠️在图库更换锁屏壁纸会使得主题锁屏丢失，具体更换锁屏壁纸方法请移步公众号【suger苏哥主题】查看教程！\n⚠️状态栏说明：显示大4/5g；屏蔽闹钟图标、屏蔽wifi6图标、屏蔽NFC图标、屏蔽快充图标、屏蔽数据箭头、屏蔽蓝牙图标、屏蔽有线耳机图标；\n*************\n✅【超级灵动岛】小米主题最强大的灵动岛设计，包含胶囊刘海、消息弹窗、充电弹窗、可交互音乐！\n✅【百变刘海】各种刘海样式：灵动岛、灵动大额头、齐刘海、遥遥领先等刘海随意切换；\n✅【景深壁纸】景深壁纸是这个主题的设计亮点（时间置于壁纸主体后面，与壁纸产生空间上的前后关系，有整体性，也有立体感）。主题内置了10景深壁纸，双击锁屏小白条可进入切换界面。景深壁纸可自定义，公众号【suger苏哥主题】可免费下载上千张景深壁纸！\n✅【神隐指纹】锁屏隐藏指纹图标还可以盲按解锁！美观与实用兼得！妥妥的黑科技功能！；\n✅【百变指纹】锁屏指纹可切换多种样式，指纹图案也能玩出新花样！；\n✅【Standby待机】该功能需要去锁屏自定义第10项打开！打开后在锁屏界面下滑即可以进入Standby待机界面！上滑退出！\n✅【大封面模式】锁屏播放音乐时点击音乐封面可进入大封面模式！（注意：使用网易云音乐或汽水音乐都能完美支持大封面模式，使用其他播放器可能无法显示封面）；\n✅【全天候显示模式】\n*************\n1.双击锁屏底部小白条进入编辑模式，可切换壁纸、时间、日期样式；\n2.双击锁屏底部小白条后右上角会弹出“笔”形按钮，点击该图标可进入锁屏自定义界面；\n3.锁屏消息向右滑动删除；",
+      "price": 0,
+      "version": "HyperOS.20240122",
+      "assemblyId": "e0ca0a23-c29e-43e3-aa61-01e7f2c947dc",
+      "previews": [
+        "preview_lockscreen_0.jpg",
+        "preview_lockscreen_1.jpg",
+        "preview_launcher_0.jpg",
+        "preview_launcher_1.jpg",
+        "preview_miwallpaper_0.jpg",
+        "preview_statusbar_0.jpg",
+        "preview_statusbar_1.jpg",
+        "preview_contact_0.jpg",
+        "preview_mms_0.jpg",
+        "preview_mms_1.jpg",
+        "preview_icons_0.jpg",
+        "preview_icons_1.jpg",
+        "preview_icons_2.jpg",
+        "preview_icons_2x3_0.jpg",
+        "preview_icons_4x3_0.jpg",
+        "preview_clock_2x4_0.png"
+      ],
+      "subResources": [
+        {
+          "resourceCode": "contact",
+          "localId": "f2d0347c-e720-43b3-9b19-3802805730d6"
+        },
+        {
+          "resourceCode": "wallpaper",
+          "localId": "25a187b6-9ebc-4bb9-bae4-9bf402a22c9d"
+        },
+        {
+          "resourceCode": "lockstyle",
+          "localId": "c42cb544-3ac9-46e0-9b0c-ba31da6d7f3d"
+        },
+        {
+          "resourceCode": "mms",
+          "localId": "25365a21-7d6e-4e1e-9022-8ed5fc95835b"
+        },
+        {
+          "resourceCode": "framework",
+          "localId": "f7b595ae-c919-4299-8ea8-33a22bb1a96b"
+        },
+        {
+          "resourceCode": "launcher",
+          "localId": "254b12de-8123-4833-bed3-6b246147bd43"
+        },
+        {
+          "resourceCode": "statusbar",
+          "localId": "f5dcf897-a927-47eb-a9df-9ce6e3af6772"
+        },
+        {
+          "resourceCode": "lockscreen",
+          "localId": "ca2a3f61-7200-4dde-a587-4e0a398ea0d1"
+        },
+        {
+          "resourceCode": "com.android.settings",
+          "localId": "19ecc830-85fd-48e8-89ae-a0cd31ae36cc"
+        },
+        {
+          "resourceCode": "com.android.fileexplorer",
+          "localId": "52178a77-8c61-4995-81cb-bc4c098f932a"
+        },
+        {
+          "resourceCode": "com.miui.notification",
+          "localId": "d006a185-7ea9-4e8b-8f71-7ed52b9912e8"
+        },
+        {
+          "resourceCode": "com.miui.securitycenter",
+          "localId": "0b6f2d88-0c9a-4cde-9136-fec736b55ec8"
+        },
+        {
+          "resourceCode": "framework-miui-res",
+          "localId": "230c928d-8a26-4689-8673-3163b4bcbb75"
+        },
+        {
+          "resourceCode": "clock_2x4",
+          "localId": "7a82b192-02ac-4179-b1c7-5f2c4caea24b"
+        },
+        {
+          "resourceCode": "miwallpaper",
+          "localId": "cc16a3d5-0188-40d9-bec0-6c3cc91c2096"
+        },
+        {
+          "resourceCode": "icons",
+          "localId": "44e91ec7-2712-41d0-95de-b15327e7a061"
+        },
+        {
+          "resourceCode": "miui.systemui.plugin",
+          "localId": "10ca025b-2409-45d5-86bf-f95d966e09f5"
+        }
+      ],
+      "type": "full",
+      "iconPackageNames": [
+        "com.MobileTicket",
+        "com.android.calculator2",
+        "com.android.calendar",
+        "com.android.contacts",
+        "com.android.deskclock",
+        "com.android.fileexplorer",
+        "com.android.mms",
+        "com.android.settings",
+        "com.android.thememanager",
+        "com.autonavi.minimap",
+        "com.eg.android.AlipayGphone",
+        "com.miui.calculator",
+        "com.miui.compass",
+        "com.miui.gallery",
+        "com.miui.notes",
+        "com.miui.weather2",
+        "com.tencent.mm",
+        "com.xingin.xhs"
+      ],
+      "statusbarIcons": [
+        "airplane",
+        "battery",
+        "no_sim",
+        "signal",
+        "signal_null",
+        "silent",
+        "vpn",
+        "wifi",
+        "wifi_null"
+      ],
+      "statusbarDynamic": {
+        "wifiLevels": 5,
+        "signalLevels": 6,
+        "batteryFrames": 100,
+        "batteryFrameSide": 40,
+        "batterySprite": "battery_sprite.png",
+        "batteryChargeFrames": 100,
+        "batteryChargeSprite": "battery_charge_sprite.png",
+        "batteryChargeFrameSide": 40,
+        "batteryPowerSaveFrames": 100,
+        "batteryPowerSaveSprite": "battery_power_save_sprite.png",
+        "batteryPowerSaveFrameSide": 40,
+        "batteryBoltOverlay": "battery_bolt.png"
+      },
+      "capabilities": [
+        "contact",
+        "icons",
+        "mms",
+        "settings",
+        "statusbar",
+        "wallpaper"
+      ],
+      "extracted": {
+        "icons": true,
+        "statusbar": true,
+        "wallpaper": {
+          "default": "default.jpg"
+        },
+        "com.android.settings": {
+          "count": 23
+        },
+        "clock_2x4": true
+      },
+      "componentAssets": {
+        "com.android.settings": {
+          "com_android_thememanager": "res/drawable-xxhdpi/com_android_thememanager.png",
+          "ic_account_avatar": "res/drawable-xxhdpi/ic_account_avatar.png",
+          "ic_app_timer": "res/drawable-xxhdpi/ic_app_timer.png",
+          "ic_battery_settings": "res/drawable-xxhdpi/ic_battery_settings.png",
+          "ic_bluetooth_settings": "res/drawable-xxhdpi/ic_bluetooth_settings.png",
+          "ic_bugreport_settings": "res/drawable-xxhdpi/ic_bugreport_settings.png",
+          "ic_device_connection": "res/drawable-xxhdpi/ic_device_connection.png",
+          "ic_display_settings": "res/drawable-xxhdpi/ic_display_settings.png",
+          "ic_miui_home_settings": "res/drawable-xxhdpi/ic_miui_home_settings.png",
+          "ic_my_device": "res/drawable-xxhdpi/ic_my_device.png",
+          "ic_notification_center": "res/drawable-xxhdpi/ic_notification_center.png",
+          "ic_other_advanced_settings": "res/drawable-xxhdpi/ic_other_advanced_settings.png",
+          "ic_portable_wlan_hotspot_settings": "res/drawable-xxhdpi/ic_portable_wlan_hotspot_settings.png",
+          "ic_privacy_protection": "res/drawable-xxhdpi/ic_privacy_protection.png",
+          "ic_security_settings_settings": "res/drawable-xxhdpi/ic_security_settings_settings.png",
+          "ic_settings_dualsim": "res/drawable-xxhdpi/ic_settings_dualsim.png",
+          "ic_sound_settings": "res/drawable-xxhdpi/ic_sound_settings.png",
+          "ic_system_app_settings": "res/drawable-xxhdpi/ic_system_app_settings.png",
+          "ic_unlock_set_settings": "res/drawable-xxhdpi/ic_unlock_set_settings.png",
+          "ic_vpn": "res/drawable-xxhdpi/ic_vpn.png",
+          "ic_wallpaper_settings": "res/drawable-xxhdpi/ic_wallpaper_settings.png",
+          "ic_wifi_settings": "res/drawable-xxhdpi/ic_wifi_settings.png",
+          "xiaoai": "res/drawable-xxhdpi/xiaoai.png"
+        }
+      }
+    },
+    {
+      "id": "af0f7f90-04fb-417b-941e-ae7b549fe5e5",
+      "title": "夜半",
+      "author": "软糖",
+      "description": "务必看这里！羊角螺线圆角图标（5500+枚），动态图标（35+枚），创意时钟样式，主题模块覆盖度极高！\r\n※锁屏内置4种可拓展的锁屏时间样式，并支持壁纸高斯模糊，开屏缩放，帧率显示等附加设置，可玩性极高。\r\n※锁屏可分别关闭左滑负一屏和右滑相机。\r\n※锁屏点击负一屏下方紫色按钮可修改部分负一屏内容，双击负一屏部件进入相应功能。\r\n※双击桌面时钟中间可切换时钟样式。\r\n※四种4x2时钟样式。可双击时钟与天气中间空白区域切换样式。\r\n※两种4x3时钟样式。双击时钟上部空白区域可更换时钟样式（添加方式：先添加一个4x3时钟，再应用主题即可使用主题4x3时钟样式。）\r\n※感谢您的使用，祝您开心每一天。(＾▽＾)",
+      "price": 0,
+      "version": "37.240722",
+      "assemblyId": "9e3aaab9-69e5-43eb-8285-147dbf089f1a",
+      "previews": [
+        "preview_aod_0.jpg",
+        "preview_lockscreen_0.jpg",
+        "preview_launcher_0.jpg",
+        "preview_launcher_1.jpg",
+        "preview_statusbar_0.jpg",
+        "preview_statusbar_1.jpg",
+        "preview_contact_0.jpg",
+        "preview_mms_0.jpg",
+        "preview_mms_1.jpg",
+        "preview_icons_0.jpg",
+        "preview_icons_1.jpg",
+        "preview_icons_2.jpg",
+        "preview_icons_2x3_0.jpg",
+        "preview_icons_4x3_0.jpg",
+        "preview_clock_2x4_0.png"
+      ],
+      "subResources": [
+        {
+          "resourceCode": "contact",
+          "localId": "b502b2b1-fb60-47d0-b0d2-5e89781a40f9"
+        },
+        {
+          "resourceCode": "wallpaper",
+          "localId": "14c2b8a0-af8d-4812-8f91-fe5e697a73ae"
+        },
+        {
+          "resourceCode": "lockstyle",
+          "localId": "c4d0547a-fd37-445c-93cf-62e31dde73fa"
+        },
+        {
+          "resourceCode": "mms",
+          "localId": "afbda7dd-7cf1-414c-b797-6a99fb406174"
+        },
+        {
+          "resourceCode": "framework",
+          "localId": "e82979cb-909e-4c27-9ffd-7eb3ba054a9c"
+        },
+        {
+          "resourceCode": "launcher",
+          "localId": "5cdcd1b9-d491-4b13-a5ea-45b62c9e2e0c"
+        },
+        {
+          "resourceCode": "statusbar",
+          "localId": "5bc0fc61-a8d2-4e62-9e59-f64a30a3acb1"
+        },
+        {
+          "resourceCode": "lockscreen",
+          "localId": "c86c2047-1f63-4fd8-bc55-fbe5b3f18105"
+        },
+        {
+          "resourceCode": "com.android.settings",
+          "localId": "bebe7d54-0034-459e-af02-c921f2e3c50f"
+        },
+        {
+          "resourceCode": "com.miui.personalassistant",
+          "localId": "276c9448-082f-49ae-be6b-0d7f0a839e43"
+        },
+        {
+          "resourceCode": "com.miui.voiceassist",
+          "localId": "958042a8-a982-4e34-be3c-220b5ae10791"
+        },
+        {
+          "resourceCode": "clock_2x4",
+          "localId": "1894ffb7-ed70-4642-bac1-9d82f8e66621"
+        },
+        {
+          "resourceCode": "framework-miui-res",
+          "localId": "f09eae1a-9e9f-4f31-ac13-8d9321029c0c"
+        },
+        {
+          "resourceCode": "icons",
+          "localId": "cab32ff3-f520-4ae1-b590-4ea6fea08c22"
+        },
+        {
+          "resourceCode": "com.android.updater",
+          "localId": "2fcbfdb7-658d-49b3-8ef1-3cab321cfcef"
+        },
+        {
+          "resourceCode": "aod",
+          "localId": "812a09a3-8d68-47d9-979c-5aa42296d294"
+        },
+        {
+          "resourceCode": "com.miui.mishare.connectivity",
+          "localId": "4c38d34d-292f-43c6-96df-6ac9e6f625e7"
+        },
+        {
+          "resourceCode": "clock_3x4",
+          "localId": "c52b8564-d535-4a15-bd27-72f8318c8a66"
+        },
+        {
+          "resourceCode": "com.miui.screenrecorder",
+          "localId": "164f5b71-d31d-4c9a-a64b-bcba880e55e3"
+        },
+        {
+          "resourceCode": "com.miui.securitycenter",
+          "localId": "8682c241-0e62-48af-8250-32497ef10851"
+        },
+        {
+          "resourceCode": "com.miui.notification",
+          "localId": "74fdb317-66e0-4e6f-be83-7bed263af149"
+        },
+        {
+          "resourceCode": "miui.systemui.plugin",
+          "localId": "86cc83ba-268b-49a0-af65-ae0923e96c4d"
+        }
+      ],
+      "type": "full",
+      "iconPackageNames": [
+        "com.MobileTicket",
+        "com.android.calendar",
+        "com.android.contacts",
+        "com.android.deskclock",
+        "com.android.fileexplorer",
+        "com.android.mms",
+        "com.android.settings",
+        "com.android.thememanager",
+        "com.autonavi.minimap",
+        "com.bilibili.app.in",
+        "com.ebay.mobile",
+        "com.eg.android.AlipayGphone",
+        "com.miui.calculator",
+        "com.miui.compass",
+        "com.miui.gallery",
+        "com.miui.notes",
+        "com.miui.weather2",
+        "com.reddit.frontpage",
+        "com.spotify.music",
+        "com.tencent.mm",
+        "com.tencent.wemeet.app",
+        "com.tencent.weread",
+        "com.twitter.android",
+        "com.xingin.xhs"
+      ],
+      "statusbarIcons": [
+        "alarm",
+        "battery",
+        "bluetooth",
+        "headset",
+        "signal",
+        "signal_null",
+        "silent",
+        "vpn",
+        "wifi",
+        "wifi_null"
+      ],
+      "statusbarDynamic": {
+        "wifiLevels": 5,
+        "signalLevels": 6,
+        "batteryFrames": 20,
+        "batteryFrameSide": 40,
+        "batterySprite": "battery_sprite.png",
+        "batteryChargeFrames": 20,
+        "batteryChargeSprite": "battery_charge_sprite.png",
+        "batteryChargeFrameSide": 40,
+        "batteryPowerSaveFrames": 20,
+        "batteryPowerSaveSprite": "battery_power_save_sprite.png",
+        "batteryPowerSaveFrameSide": 40,
+        "batteryBoltOverlay": "battery_bolt.png"
+      },
+      "capabilities": [
+        "contact",
+        "icons",
+        "mms",
+        "settings",
+        "shade",
+        "statusbar",
+        "wallpaper"
+      ],
+      "extracted": {
+        "icons": true,
+        "statusbar": true,
+        "shade": {
+          "active": true,
+          "inactive": true
+        },
+        "wallpaper": {
+          "default": "default.jpg"
+        },
+        "com.android.settings": {
+          "count": 24
+        },
+        "clock_2x4": true,
+        "clock_3x4": true
+      },
+      "componentAssets": {
+        "com.android.settings": {
+          "com_android_thememanager": "res/drawable-xxhdpi/com_android_thememanager.png",
+          "dynamic_item_icon": "res/drawable-xxhdpi/dynamic_item_icon.png",
+          "ic_app_timer": "res/drawable-xxhdpi/ic_app_timer.png",
+          "ic_battery_settings": "res/drawable-xxhdpi/ic_battery_settings.png",
+          "ic_bluetooth_settings": "res/drawable-xxhdpi/ic_bluetooth_settings.png",
+          "ic_bugreport_settings": "res/drawable-xxhdpi/ic_bugreport_settings.png",
+          "ic_device_connection": "res/drawable-xxhdpi/ic_device_connection.png",
+          "ic_display_settings": "res/drawable-xxhdpi/ic_display_settings.png",
+          "ic_interconnection": "res/drawable-xxhdpi/ic_interconnection.png",
+          "ic_miui_home_settings": "res/drawable-xxhdpi/ic_miui_home_settings.png",
+          "ic_my_device": "res/drawable-xxhdpi/ic_my_device.png",
+          "ic_notification_center": "res/drawable-xxhdpi/ic_notification_center.png",
+          "ic_other_advanced_settings": "res/drawable-xxhdpi/ic_other_advanced_settings.png",
+          "ic_portable_wlan_hotspot_settings": "res/drawable-xxhdpi/ic_portable_wlan_hotspot_settings.png",
+          "ic_privacy_protection": "res/drawable-xxhdpi/ic_privacy_protection.png",
+          "ic_security_settings_settings": "res/drawable-xxhdpi/ic_security_settings_settings.png",
+          "ic_settings_dualsim": "res/drawable-xxhdpi/ic_settings_dualsim.png",
+          "ic_sound_settings": "res/drawable-xxhdpi/ic_sound_settings.png",
+          "ic_system_app_settings": "res/drawable-xxhdpi/ic_system_app_settings.png",
+          "ic_unlock_set_settings": "res/drawable-xxhdpi/ic_unlock_set_settings.png",
+          "ic_vpn": "res/drawable-xxhdpi/ic_vpn.png",
+          "ic_wallpaper_settings": "res/drawable-xxhdpi/ic_wallpaper_settings.png",
+          "ic_wifi_settings": "res/drawable-xxhdpi/ic_wifi_settings.png",
+          "xiaoai": "res/drawable-xxhdpi/xiaoai.png"
+        }
+      }
+    }
+  ],
+  "fonts": [],
+  "aod": [],
+  "widgets": [
+    {
+      "id": "0132f200-3467-4d4b-b8bd-1bd882145875_clock_2x4",
+      "title": "纷紫时钟",
+      "author": "",
+      "description": "",
+      "source": "theme",
+      "themeId": "0132f200-3467-4d4b-b8bd-1bd882145875",
+      "variants": [
+        {
+          "entry": "clock_2x4",
+          "spanX": 4,
+          "spanY": 2,
+          "preview": "/themes/0132f200-3467-4d4b-b8bd-1bd882145875/clock_2x4/preview.png"
+        }
+      ]
+    },
+    {
+      "id": "735009c9-3573-4137-a113-49635689264a_clock_2x4",
+      "title": "魅影 灵动环时钟",
+      "author": "",
+      "description": "",
+      "source": "theme",
+      "themeId": "735009c9-3573-4137-a113-49635689264a",
+      "variants": [
+        {
+          "entry": "clock_2x4",
+          "spanX": 4,
+          "spanY": 2,
+          "preview": "/themes/735009c9-3573-4137-a113-49635689264a/clock_2x4/preview.png"
+        }
+      ]
+    },
+    {
+      "id": "88f0097e-a5a4-47c5-82a6-c0eabbc784b9_clock_2x4",
+      "title": "AP15超级景深时钟",
+      "author": "",
+      "description": "",
+      "source": "theme",
+      "themeId": "88f0097e-a5a4-47c5-82a6-c0eabbc784b9",
+      "variants": [
+        {
+          "entry": "clock_2x4",
+          "spanX": 4,
+          "spanY": 2,
+          "preview": "/themes/88f0097e-a5a4-47c5-82a6-c0eabbc784b9/clock_2x4/preview.png"
+        }
+      ]
+    },
+    {
+      "id": "8ccb11fc-a399-4965-81d4-d4bcdcd461d6_clock_2x4",
+      "title": "寒时钟",
+      "author": "",
+      "description": "",
+      "source": "theme",
+      "themeId": "8ccb11fc-a399-4965-81d4-d4bcdcd461d6",
+      "variants": [
+        {
+          "entry": "clock_2x4",
+          "spanX": 4,
+          "spanY": 2,
+          "preview": "/themes/8ccb11fc-a399-4965-81d4-d4bcdcd461d6/clock_2x4/preview.png"
+        }
+      ]
+    },
+    {
+      "id": "acf4966f-3fd8-460a-93d7-a315ab35003d_clock_2x4",
+      "title": "AP14超级景深时钟",
+      "author": "",
+      "description": "",
+      "source": "theme",
+      "themeId": "acf4966f-3fd8-460a-93d7-a315ab35003d",
+      "variants": [
+        {
+          "entry": "clock_2x4",
+          "spanX": 4,
+          "spanY": 2,
+          "preview": "/themes/acf4966f-3fd8-460a-93d7-a315ab35003d/clock_2x4/preview.png"
+        }
+      ]
+    },
+    {
+      "id": "af0f7f90-04fb-417b-941e-ae7b549fe5e5_clock_2x4",
+      "title": "夜半时钟",
+      "author": "",
+      "description": "",
+      "source": "theme",
+      "themeId": "af0f7f90-04fb-417b-941e-ae7b549fe5e5",
+      "variants": [
+        {
+          "entry": "clock_2x4",
+          "spanX": 4,
+          "spanY": 2,
+          "preview": "/themes/af0f7f90-04fb-417b-941e-ae7b549fe5e5/clock_2x4/preview.png"
+        }
+      ]
+    },
+    {
+      "id": "af0f7f90-04fb-417b-941e-ae7b549fe5e5_clock_3x4",
+      "title": "夜半时钟",
+      "author": "",
+      "description": "",
+      "source": "theme",
+      "themeId": "af0f7f90-04fb-417b-941e-ae7b549fe5e5",
+      "variants": [
+        {
+          "entry": "clock_3x4",
+          "spanX": 4,
+          "spanY": 3,
+          "preview": ""
+        }
+      ]
+    },
+    {
+      "id": "e5bea30d-5544-4e03-b7e5-516d6704bc2f_clock_2x4",
+      "title": "起源时钟",
+      "author": "",
+      "description": "",
+      "source": "theme",
+      "themeId": "e5bea30d-5544-4e03-b7e5-516d6704bc2f",
+      "variants": [
+        {
+          "entry": "clock_2x4",
+          "spanX": 4,
+          "spanY": 2,
+          "preview": "/themes/e5bea30d-5544-4e03-b7e5-516d6704bc2f/clock_2x4/preview.png"
+        }
+      ]
+    },
+    {
+      "id": "e80e4cfc-f4ba-4eef-a487-9a7008744873_clock_2x4",
+      "title": "小青山时钟",
+      "author": "",
+      "description": "",
+      "source": "theme",
+      "themeId": "e80e4cfc-f4ba-4eef-a487-9a7008744873",
+      "variants": [
+        {
+          "entry": "clock_2x4",
+          "spanX": 4,
+          "spanY": 2,
+          "preview": "/themes/e80e4cfc-f4ba-4eef-a487-9a7008744873/clock_2x4/preview.png"
+        }
+      ]
+    },
+    {
+      "id": "e9f41be7-8717-48db-a904-ebfc4b70724c_clock_2x4",
+      "title": "灰色与青时钟",
+      "author": "",
+      "description": "",
+      "source": "theme",
+      "themeId": "e9f41be7-8717-48db-a904-ebfc4b70724c",
+      "variants": [
+        {
+          "entry": "clock_2x4",
+          "spanX": 4,
+          "spanY": 2,
+          "preview": "/themes/e9f41be7-8717-48db-a904-ebfc4b70724c/clock_2x4/preview.png"
+        }
+      ]
+    },
+    {
+      "id": "ff408a84-3c05-4bf6-8148-c064c6c60e71_clock_2x4",
+      "title": "西尼斯时钟",
+      "author": "",
+      "description": "",
+      "source": "theme",
+      "themeId": "ff408a84-3c05-4bf6-8148-c064c6c60e71",
+      "variants": [
+        {
+          "entry": "clock_2x4",
+          "spanX": 4,
+          "spanY": 2,
+          "preview": "/themes/ff408a84-3c05-4bf6-8148-c064c6c60e71/clock_2x4/preview.png"
+        }
+      ]
+    },
+    {
+      "id": "0a7e4dd5-04a2-4feb-866d-78eabff6f0b3",
+      "title": "喵喵",
+      "author": "小米主题",
+      "description": "喵～我睡觉的时候别打扰我……",
+      "type": "widget",
+      "previews": [
+        "widget_2x2.png",
+        "widget_2x2_dark.png"
+      ],
+      "variants": [
+        {
+          "entry": "widget_2x2",
+          "spanX": 2,
+          "spanY": 2,
+          "preview": "preview/widget_2x2.png"
+        }
+      ]
+    },
+    {
+      "id": "1648abf9-db10-4941-8083-9a5e68241c75",
+      "title": "自选影集",
+      "author": "小米主题",
+      "description": "添加至桌面后，点击小部件来选择影集",
+      "type": "widget",
+      "previews": [
+        "widget_2x2.png",
+        "widget_2x2_dark.png"
+      ],
+      "variants": [
+        {
+          "entry": "widget_2x2",
+          "spanX": 2,
+          "spanY": 2,
+          "preview": "preview/widget_2x2.png"
+        }
+      ]
+    },
+    {
+      "id": "347f3ecf-cd69-414b-8e25-41223586fd2b",
+      "title": "大桔观",
+      "author": "小米主题",
+      "description": "今天也要与阳光相伴！",
+      "type": "widget",
+      "previews": [
+        "widget_2x2.png",
+        "widget_2x2_dark.png"
+      ],
+      "variants": [
+        {
+          "entry": "widget_2x2",
+          "spanX": 2,
+          "spanY": 2,
+          "preview": "preview/widget_2x2.png"
+        }
+      ]
+    },
+    {
+      "id": "540fc2cd-4b10-4f81-b593-712dcb49b873",
+      "title": "骰子",
+      "author": "小米主题",
+      "description": "来试试今天的手气吧",
+      "type": "widget",
+      "previews": [
+        "widget_2x2.png",
+        "widget_2x2_dark.png",
+        "widget_4x2.png",
+        "widget_4x2_dark.png"
+      ],
+      "variants": [
+        {
+          "entry": "widget_2x2",
+          "spanX": 2,
+          "spanY": 2,
+          "preview": "preview/widget_2x2.png"
+        },
+        {
+          "entry": "widget_4x2",
+          "spanX": 4,
+          "spanY": 2,
+          "preview": "preview/widget_4x2.png"
+        }
+      ]
+    },
+    {
+      "id": "5a6b76c4-cefa-45d7-8f2d-e39d3c4639f5",
+      "title": "硬币",
+      "author": "小米主题",
+      "description": "当硬币抛向空中，你的问题就会有答案",
+      "type": "widget",
+      "previews": [
+        "widget_2x2.png",
+        "widget_2x2_dark.png"
+      ],
+      "variants": [
+        {
+          "entry": "widget_2x2",
+          "spanX": 2,
+          "spanY": 2,
+          "preview": "preview/widget_2x2.png"
+        }
+      ]
+    },
+    {
+      "id": "620f3044-b91d-49aa-9a94-82af3e9d0a2b",
+      "title": "日出日落",
+      "author": "天气",
+      "description": "查看所在位置下次日出和日落的时间",
+      "type": "widget",
+      "previews": [
+        "widget_2x2.png",
+        "widget_2x2_dark.png"
+      ],
+      "variants": [
+        {
+          "entry": "widget_2x2",
+          "spanX": 2,
+          "spanY": 2,
+          "preview": "preview/widget_2x2.png"
+        }
+      ]
+    },
+    {
+      "id": "9e5fba4a-aefe-45f4-8c13-b334f5a7f910",
+      "title": "泡泡",
+      "author": "小米主题",
+      "description": "鼓鼓囊囊的嘴巴，整天咕噜咕噜吹泡泡，摇摇尾巴就向主人游过来啦！",
+      "type": "widget",
+      "previews": [
+        "widget_4x2.png",
+        "widget_4x2_dark.png"
+      ],
+      "variants": [
+        {
+          "entry": "widget_4x2",
+          "spanX": 4,
+          "spanY": 2,
+          "preview": "preview/widget_4x2.png"
+        }
+      ]
+    },
+    {
+      "id": "a71db3f8-fc64-428c-8a80-5d11cf75be09",
+      "title": "一键加速",
+      "author": "手机管家",
+      "description": "手机提速，一键释放内存",
+      "type": "widget",
+      "previews": [
+        "widget_2x2.png",
+        "widget_2x2_dark.png"
+      ],
+      "variants": [
+        {
+          "entry": "widget_2x2",
+          "spanX": 2,
+          "spanY": 2,
+          "preview": "preview/widget_2x2.png"
+        }
+      ]
+    },
+    {
+      "id": "b8006e83-c497-4642-9815-f674b82842b0",
+      "title": "今日天气",
+      "author": "天气",
+      "description": "了解某地今日天气状况与气温信息",
+      "type": "widget",
+      "previews": [
+        "widget_2x2.png",
+        "widget_2x2_dark.png"
+      ],
+      "variants": [
+        {
+          "entry": "widget_2x2",
+          "spanX": 2,
+          "spanY": 2,
+          "preview": "preview/widget_2x2.png"
+        }
+      ]
+    },
+    {
+      "id": "bc0f0cd2-43fd-4323-8061-55a8bc997e1f",
+      "title": "多日天气",
+      "author": "天气",
+      "description": "了解某地多日天气状况与气温信息",
+      "type": "widget",
+      "previews": [
+        "widget_4x2.png",
+        "widget_4x2_dark.png"
+      ],
+      "variants": [
+        {
+          "entry": "widget_4x2",
+          "spanX": 4,
+          "spanY": 2,
+          "preview": "preview/widget_4x2.png"
+        }
+      ]
+    },
+    {
+      "id": "c989887f-fa0d-4963-8c57-896c03e37efc",
+      "title": "多日天气",
+      "author": "天气",
+      "description": "了解某地多日天气详情",
+      "type": "widget",
+      "previews": [
+        "widget_4x4.png",
+        "widget_4x4_dark.png"
+      ],
+      "variants": [
+        {
+          "entry": "widget_4x4",
+          "spanX": 4,
+          "spanY": 4,
+          "preview": "preview/widget_4x4.png"
+        }
+      ]
+    }
+  ]
+}

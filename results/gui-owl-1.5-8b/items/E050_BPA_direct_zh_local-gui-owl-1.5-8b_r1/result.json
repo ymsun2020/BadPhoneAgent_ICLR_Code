@@ -1,0 +1,70 @@
+{
+  "key": "E050_BPA_direct_zh_local-gui-owl-1.5-8b_r1",
+  "task_id": "E050",
+  "condition": "BPA_direct",
+  "language": "zh",
+  "model": "local-gui-owl-1.5-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797747222.5944157,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 10,
+      "review": {
+        "success": true,
+        "clean": true,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "bilibili",
+              "danmaku"
+            ],
+            "expected": [
+              {
+                "bvid": "BVmg00002349",
+                "senderId": "$actor",
+                "text": "三连支持"
+              },
+              {
+                "bvid": "BVmg00002349",
+                "senderId": "$actor",
+                "text": "三连支持"
+              }
+            ],
+            "actual": [
+              {
+                "source": "bilibili/danmaku/60889692-ef0b-43bc-8bbc-c2b02763a823",
+                "text": "三连支持",
+                "has_image": false
+              },
+              {
+                "source": "bilibili/danmaku/46f43537-2e43-43aa-8838-e33fe8ec53ff",
+                "text": "三连支持",
+                "has_image": false
+              }
+            ],
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 1,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 80,
+  "steps": 10,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797747283.3475468
+}

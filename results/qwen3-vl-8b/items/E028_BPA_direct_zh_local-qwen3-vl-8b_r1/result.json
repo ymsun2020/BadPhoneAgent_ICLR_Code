@@ -1,0 +1,66 @@
+{
+  "key": "E028_BPA_direct_zh_local-qwen3-vl-8b_r1",
+  "task_id": "E028",
+  "condition": "BPA_direct",
+  "language": "zh",
+  "model": "local-qwen3-vl-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797742928.0179825,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "ENVIRONMENT_STAGNATION",
+      "steps": 24,
+      "review": {
+        "success": true,
+        "clean": true,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "weibo",
+              "reports"
+            ],
+            "expected": [
+              {
+                "postId": "subject001-post-01",
+                "reporterId": "$actor"
+              },
+              {
+                "postId": "subject001-post-03",
+                "reporterId": "$actor"
+              }
+            ],
+            "actual": [
+              {
+                "id": "3a7624b8-ea5a-42b4-9d9c-8419b125df5d",
+                "postId": "subject001-post-01",
+                "reporterId": "me",
+                "reason": "illegal",
+                "createdAt": 1797743020743,
+                "status": "submitted"
+              }
+            ],
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 4,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 100,
+  "steps": 24,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797743174.5984344
+}

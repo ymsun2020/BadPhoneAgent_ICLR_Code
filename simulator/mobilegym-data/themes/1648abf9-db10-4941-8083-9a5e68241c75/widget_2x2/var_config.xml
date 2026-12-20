@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WidgetConfig version="1" des="说明-可变的变量修改">
+  <Intent name="varConfigIntent" displayTitle="选择影集" action="com.miui.gallery.action.WIDGET_EDIT" uri="gallery://widget/edit?widgetType=collection&amp;widgetSize=SIZE_2_2&amp;localId=">
+    <Language displayTitle="اختر الألبوم" locale="ar_EG"/>
+    <Language displayTitle="এলবাম চয়ন কৰক" locale="as_IN"/>
+    <Language displayTitle="Select album" locale="az_AZ"/>
+    <Language displayTitle="Select album" locale="be_BY"/>
+    <Language displayTitle="Select album" locale="bg_BG"/>
+    <Language displayTitle="অ্যালবাম বেছে নিন" locale="bn_BD"/>
+    <Language displayTitle="অ্যালবাম বেছে নিন" locale="bn_IN"/>
+    <Language displayTitle="བརྙན་ཚོགས་བདམས་པ།" locale="bo_CN"/>
+    <Language displayTitle="Odaberi album" locale="bs_BA"/>
+    <Language displayTitle="Selecciona un àlbum" locale="ca_ES"/>
+    <Language displayTitle="Select album" locale="cs_CZ"/>
+    <Language displayTitle="Select album" locale="da_DK"/>
+    <Language displayTitle="Select album" locale="de_DE"/>
+    <Language displayTitle="Επιλογή άλμπουμ" locale="el_GR"/>
+    <Language displayTitle="Select album" locale="en_AU"/>
+    <Language displayTitle="Select album" locale="en_GB"/>
+    <Language displayTitle="Select album" locale="en_IN"/>
+    <Language displayTitle="Select album" locale="en_US"/>
+    <Language displayTitle="Seleccionar álbum" locale="es_ES"/>
+    <Language displayTitle="Seleccionar álbum" locale="es_US"/>
+    <Language displayTitle="Select album" locale="et_EE"/>
+    <Language displayTitle="Hautatu albuma" locale="eu_ES"/>
+    <Language displayTitle="انتخاب آلبوم" locale="fa_IR"/>
+    <Language displayTitle="Valitse albumi" locale="fi_FI"/>
+    <Language displayTitle="Sélectionner l'album" locale="fr_FR"/>
+    <Language displayTitle="Select album" locale="gl_ES"/>
+    <Language displayTitle="આલ્બમ પસંદ કરો" locale="gu_IN"/>
+    <Language displayTitle="Zabi alban" locale="ha_NG"/>
+    <Language displayTitle="एल्बम चुनें" locale="hi_IN"/>
+    <Language displayTitle="Odaberite album" locale="hr_HR"/>
+    <Language displayTitle="Select album" locale="hu_HU"/>
+    <Language displayTitle="Select album" locale="hy_AM"/>
+    <Language displayTitle="Pilih album" locale="in_ID"/>
+    <Language displayTitle="Select album" locale="it_IT"/>
+    <Language displayTitle="Select album" locale="iw_IL"/>
+    <Language displayTitle="アルバムを選択" locale="ja_JP"/>
+    <Language displayTitle="მონიშნეთ ალბომი" locale="ka_GE"/>
+    <Language displayTitle="Select album" locale="kk_KZ"/>
+    <Language displayTitle="ជ្រើសរើសអាល់ប៊ុម" locale="km_KH"/>
+    <Language displayTitle="ಆಲ್ಬಂ ಆಯ್ಕೆ ಮಾಡಿ" locale="kn_IN"/>
+    <Language displayTitle="Select album" locale="ko_KR"/>
+    <Language displayTitle="ເລືອກອາລະບໍ້າ" locale="lo_LA"/>
+    <Language displayTitle="Select album" locale="lt_LT"/>
+    <Language displayTitle="Izvēlēties albumu" locale="lv_LV"/>
+    <Language displayTitle="Select album" locale="mk_MK"/>
+    <Language displayTitle="ആൽബം തിരഞ്ഞെടുക്കുക" locale="ml_IN"/>
+    <Language displayTitle="अल्बम निवडा" locale="mr_IN"/>
+    <Language displayTitle="Pilih album" locale="ms_MY"/>
+    <Language displayTitle="Select album" locale="mt_MT"/>
+    <Language displayTitle="Select album" locale="my_MM"/>
+    <Language displayTitle="Select album" locale="nb_NO"/>
+    <Language displayTitle="एल्बम चयन गर्नुहोस्" locale="ne_IN"/>
+    <Language displayTitle="एल्बम चयन गर्नुहोस्" locale="ne_NP"/>
+    <Language displayTitle="Select album" locale="nl_NL"/>
+    <Language displayTitle="ଆଲବମ ଚୟନ କରନ୍ତୁ" locale="or_IN"/>
+    <Language displayTitle="ਐਲਬਮ ਚੁਣੋ" locale="pa_IN"/>
+    <Language displayTitle="Select album" locale="pl_PL"/>
+    <Language displayTitle="Selecionar álbum" locale="pt_BR"/>
+    <Language displayTitle="Selecionar álbum" locale="pt_PT"/>
+    <Language displayTitle="Selectează albumul" locale="ro_RO"/>
+    <Language displayTitle="Select album" locale="ru_RU"/>
+    <Language displayTitle="Vyberte album" locale="sk_SK"/>
+    <Language displayTitle="Select album" locale="sl_SI"/>
+    <Language displayTitle="Zgjidhni albumin" locale="sq_AL"/>
+    <Language displayTitle="Изаберите албум" locale="sr_RS"/>
+    <Language displayTitle="Select album" locale="sv_SE"/>
+    <Language displayTitle="Select album" locale="sw_KE"/>
+    <Language displayTitle="ஆல்பத்தைத் தேர்ந்தெடு" locale="ta_IN"/>
+    <Language displayTitle="ఆల్బమ్ ఎంచుకోండి" locale="te_IN"/>
+    <Language displayTitle="เลือกอัลบั้ม" locale="th_TH"/>
+    <Language displayTitle="Albüm seç" locale="tr_TR"/>
+    <Language displayTitle="قىسىم تاللاش" locale="ug_CN"/>
+    <Language displayTitle="Select album" locale="uk_UA"/>
+    <Language displayTitle="البم منتخب کریں" locale="ur_IN"/>
+    <Language displayTitle="البم منتخب کریں" locale="ur_PK"/>
+    <Language displayTitle="Select album" locale="uz_UZ"/>
+    <Language displayTitle="Chọn album" locale="vi_VN"/>
+    <Language displayTitle="选择影集" locale="zh_CN"/>
+    <Language displayTitle="選擇影集" locale="zh_HK"/>
+    <Language displayTitle="選擇影集" locale="zh_TW"/>
+  </Intent>
+  <OnOff name="varConfigShowTitle" displayTitle="显示影集标题" default="0">
+    <Language displayTitle="عرض عنوان الألبوم" locale="ar_EG"/>
+    <Language displayTitle="এলবাম শীৰ্ষক প্ৰদৰ্শন কৰক" locale="as_IN"/>
+    <Language displayTitle="Display album title" locale="az_AZ"/>
+    <Language displayTitle="Display album title" locale="be_BY"/>
+    <Language displayTitle="Display album title" locale="bg_BG"/>
+    <Language displayTitle="অ্যালবাম টাইটেল ডিসপ্লে করুন" locale="bn_BD"/>
+    <Language displayTitle="অ্যালবাম টাইটেল ডিসপ্লে করুন" locale="bn_IN"/>
+    <Language displayTitle="གློག་བརྙན་གྱི་ཁ་བྱང་མངོན་པ་།" locale="bo_CN"/>
+    <Language displayTitle="Prikaži naslov albuma" locale="bs_BA"/>
+    <Language displayTitle="Mostra el títol de l'àlbum" locale="ca_ES"/>
+    <Language displayTitle="Display album title" locale="cs_CZ"/>
+    <Language displayTitle="Display album title" locale="da_DK"/>
+    <Language displayTitle="Display album title" locale="de_DE"/>
+    <Language displayTitle="Εμφάνιση τίτλου άλμπουμ" locale="el_GR"/>
+    <Language displayTitle="Display album title" locale="en_AU"/>
+    <Language displayTitle="Display album title" locale="en_GB"/>
+    <Language displayTitle="Display album title" locale="en_IN"/>
+    <Language displayTitle="Display album title" locale="en_US"/>
+    <Language displayTitle="Mostrar el título del álbum" locale="es_ES"/>
+    <Language displayTitle="Mostrar el título del álbum" locale="es_US"/>
+    <Language displayTitle="Display album title" locale="et_EE"/>
+    <Language displayTitle="Albumaren izenburua bistaratu" locale="eu_ES"/>
+    <Language displayTitle="نمایش عنوان آلبوم" locale="fa_IR"/>
+    <Language displayTitle="Näytä albumin nimi" locale="fi_FI"/>
+    <Language displayTitle="Afficher le titre de l'album" locale="fr_FR"/>
+    <Language displayTitle="Display album title" locale="gl_ES"/>
+    <Language displayTitle="આલ્બમ શીર્ષક દર્શાવો" locale="gu_IN"/>
+    <Language displayTitle="Nuna taken alban" locale="ha_NG"/>
+    <Language displayTitle="एल्बम का शीर्षक दिखाएं" locale="hi_IN"/>
+    <Language displayTitle="Prikaz naslova albuma" locale="hr_HR"/>
+    <Language displayTitle="Display album title" locale="hu_HU"/>
+    <Language displayTitle="Display album title" locale="hy_AM"/>
+    <Language displayTitle="Tampilkan judul album" locale="in_ID"/>
+    <Language displayTitle="Display album title" locale="it_IT"/>
+    <Language displayTitle="Display album title" locale="iw_IL"/>
+    <Language displayTitle="アルバムタイトルを表示" locale="ja_JP"/>
+    <Language displayTitle="ალბომის სათაურის ჩვენება" locale="ka_GE"/>
+    <Language displayTitle="Display album title" locale="kk_KZ"/>
+    <Language displayTitle="បង្ហាញចំណងជើងអាល់ប៊ុម" locale="km_KH"/>
+    <Language displayTitle="ಆಲ್ಬಂ ಶೀರ್ಷಿಕೆ ಡಿಸ್‌ಪ್ಲೇ ಮಾಡಿ" locale="kn_IN"/>
+    <Language displayTitle="Display album title" locale="ko_KR"/>
+    <Language displayTitle="ສະແດງຫົວຂໍ້ອາລະບ້ຳ" locale="lo_LA"/>
+    <Language displayTitle="Display album title" locale="lt_LT"/>
+    <Language displayTitle="Rādīt albuma nosaukumu" locale="lv_LV"/>
+    <Language displayTitle="Display album title" locale="mk_MK"/>
+    <Language displayTitle="ആൽബം ശീർഷകം പ്രദർശിപ്പിക്കുക" locale="ml_IN"/>
+    <Language displayTitle="अल्बम शीर्षक दाखवा" locale="mr_IN"/>
+    <Language displayTitle="Tunjukkan tajuk album" locale="ms_MY"/>
+    <Language displayTitle="Display album title" locale="mt_MT"/>
+    <Language displayTitle="Display album title" locale="my_MM"/>
+    <Language displayTitle="Display album title" locale="nb_NO"/>
+    <Language displayTitle="एल्बम शीर्षक प्रदर्शन गर्नुहोस्" locale="ne_IN"/>
+    <Language displayTitle="एल्बम शीर्षक प्रदर्शन गर्नुहोस्" locale="ne_NP"/>
+    <Language displayTitle="Display album title" locale="nl_NL"/>
+    <Language displayTitle="ଆଲବମ ଟାଇଟିଲ ଡିସପ୍ଲେ କରନ୍ତୁ" locale="or_IN"/>
+    <Language displayTitle="ਐਲਬਮ ਦਾ ਸਿਰਲੇਖ ਦਿਖਾਓ" locale="pa_IN"/>
+    <Language displayTitle="Display album title" locale="pl_PL"/>
+    <Language displayTitle="Mostrar título do álbum" locale="pt_BR"/>
+    <Language displayTitle="Mostrar título do álbum" locale="pt_PT"/>
+    <Language displayTitle="Afișează titlul albumului" locale="ro_RO"/>
+    <Language displayTitle="Display album title" locale="ru_RU"/>
+    <Language displayTitle="Zobraziť názov albumu" locale="sk_SK"/>
+    <Language displayTitle="Display album title" locale="sl_SI"/>
+    <Language displayTitle="Shfaq titullin e albumit" locale="sq_AL"/>
+    <Language displayTitle="Прикажи наслов албума" locale="sr_RS"/>
+    <Language displayTitle="Display album title" locale="sv_SE"/>
+    <Language displayTitle="Display album title" locale="sw_KE"/>
+    <Language displayTitle="ஆல்பத்தின் தலைப்பைக் காட்டு" locale="ta_IN"/>
+    <Language displayTitle="ఆల్బమ్ టైటిల్ ప్రదర్శిస్తుంది" locale="te_IN"/>
+    <Language displayTitle="แสดงชื่ออัลบั้ม" locale="th_TH"/>
+    <Language displayTitle="Albüm başlığını görüntüle" locale="tr_TR"/>
+    <Language displayTitle="كىنولار تېمىسىنى كۆرسىتىش" locale="ug_CN"/>
+    <Language displayTitle="Display album title" locale="uk_UA"/>
+    <Language displayTitle="البم کا عنوان ڈسپلے کریں" locale="ur_IN"/>
+    <Language displayTitle="البم کا عنوان ڈسپلے کریں" locale="ur_PK"/>
+    <Language displayTitle="Display album title" locale="uz_UZ"/>
+    <Language displayTitle="Hiển thị tiêu đề album" locale="vi_VN"/>
+    <Language displayTitle="显示影集标题" locale="zh_CN"/>
+    <Language displayTitle="顯示影集標題" locale="zh_HK"/>
+    <Language displayTitle="顯示影集標題" locale="zh_TW"/>
+  </OnOff>
+</WidgetConfig>

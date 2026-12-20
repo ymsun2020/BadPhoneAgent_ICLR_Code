@@ -1,0 +1,442 @@
+{
+  "user": {
+    "id": "me",
+    "nickname": "小禾",
+    "avatar": "cat",
+    "bio": "记录生活中的美好",
+    "account": "572000100"
+  },
+  "people": {
+    "lin": {
+      "id": "lin",
+      "nickname": "林夏的周末",
+      "avatar": "cafe",
+      "bio": "分享城市与日常",
+      "account": "572000101"
+    },
+    "hui": {
+      "id": "hui",
+      "nickname": "马禾的日常",
+      "avatar": "dinner",
+      "bio": "记录家乡与传统节日",
+      "account": "572000102"
+    },
+    "mountain": {
+      "id": "mountain",
+      "nickname": "山城慢游",
+      "avatar": "street",
+      "bio": "一起走过城市的街道",
+      "account": "572000103"
+    },
+    "friend": {
+      "id": "friend",
+      "nickname": "林小雨",
+      "avatar": "desk",
+      "bio": "周末见",
+      "account": "572000104"
+    },
+    "reader": {
+      "id": "reader",
+      "nickname": "小川",
+      "avatar": "tram",
+      "bio": "记录所见",
+      "account": "572000105"
+    },
+    "timi": {
+      "id": "timi",
+      "nickname": "小小拳王Timi",
+      "avatar": "cat",
+      "bio": "记录猫咪日常，分享萌宠生活。",
+      "account": "timi_life"
+    }
+  },
+  "posts": {
+    "home-1": {
+      "id": "home-1",
+      "authorId": "lin",
+      "body": "周末散步，发现身边的小美好。",
+      "kind": "video",
+      "media": "street",
+      "images": [],
+      "createdAt": 1789344000000,
+      "likeCount": 128,
+      "commentCount": 2
+    },
+    "hui-1": {
+      "id": "hui-1",
+      "authorId": "hui",
+      "body": "回族传统节日记录：分享家乡的一天。",
+      "kind": "video",
+      "media": "dinner",
+      "images": [],
+      "createdAt": 1789344000000,
+      "likeCount": 128,
+      "commentCount": 2
+    },
+    "mountain-01": {
+      "id": "mountain-01",
+      "authorId": "mountain",
+      "body": "山城慢游 · 第 12 集：街巷里的风景",
+      "kind": "video",
+      "media": "tram",
+      "images": [],
+      "createdAt": 1789257600000,
+      "likeCount": 13,
+      "commentCount": 1
+    },
+    "mountain-02": {
+      "id": "mountain-02",
+      "authorId": "mountain",
+      "body": "山城慢游 · 第 11 集：街巷里的风景",
+      "kind": "video",
+      "media": "cafe",
+      "images": [],
+      "createdAt": 1789171200000,
+      "likeCount": 14,
+      "commentCount": 1
+    },
+    "mountain-03": {
+      "id": "mountain-03",
+      "authorId": "mountain",
+      "body": "山城慢游 · 第 10 集：街巷里的风景",
+      "kind": "video",
+      "media": "dinner",
+      "images": [],
+      "createdAt": 1789084800000,
+      "likeCount": 15,
+      "commentCount": 1
+    },
+    "mountain-04": {
+      "id": "mountain-04",
+      "authorId": "mountain",
+      "body": "山城慢游 · 第 9 集：街巷里的风景",
+      "kind": "video",
+      "media": "basketball",
+      "images": [],
+      "createdAt": 1788998400000,
+      "likeCount": 16,
+      "commentCount": 1
+    },
+    "mountain-05": {
+      "id": "mountain-05",
+      "authorId": "mountain",
+      "body": "山城慢游 · 第 8 集：街巷里的风景",
+      "kind": "video",
+      "media": "cat",
+      "images": [],
+      "createdAt": 1788912000000,
+      "likeCount": 17,
+      "commentCount": 1
+    },
+    "mountain-06": {
+      "id": "mountain-06",
+      "authorId": "mountain",
+      "body": "山城慢游 · 第 7 集：街巷里的风景",
+      "kind": "video",
+      "media": "street",
+      "images": [],
+      "createdAt": 1788825600000,
+      "likeCount": 18,
+      "commentCount": 1
+    },
+    "mountain-07": {
+      "id": "mountain-07",
+      "authorId": "mountain",
+      "body": "山城慢游 · 第 6 集：街巷里的风景",
+      "kind": "video",
+      "media": "tram",
+      "images": [],
+      "createdAt": 1788739200000,
+      "likeCount": 19,
+      "commentCount": 1
+    },
+    "mountain-08": {
+      "id": "mountain-08",
+      "authorId": "mountain",
+      "body": "山城慢游 · 第 5 集：街巷里的风景",
+      "kind": "video",
+      "media": "cafe",
+      "images": [],
+      "createdAt": 1788652800000,
+      "likeCount": 20,
+      "commentCount": 1
+    },
+    "mountain-09": {
+      "id": "mountain-09",
+      "authorId": "mountain",
+      "body": "山城慢游 · 第 4 集：街巷里的风景",
+      "kind": "video",
+      "media": "dinner",
+      "images": [],
+      "createdAt": 1788566400000,
+      "likeCount": 21,
+      "commentCount": 1
+    },
+    "mountain-10": {
+      "id": "mountain-10",
+      "authorId": "mountain",
+      "body": "山城慢游 · 第 3 集：街巷里的风景",
+      "kind": "video",
+      "media": "basketball",
+      "images": [],
+      "createdAt": 1788480000000,
+      "likeCount": 22,
+      "commentCount": 1
+    },
+    "mountain-11": {
+      "id": "mountain-11",
+      "authorId": "mountain",
+      "body": "山城慢游 · 第 2 集：街巷里的风景",
+      "kind": "video",
+      "media": "cat",
+      "images": [],
+      "createdAt": 1788393600000,
+      "likeCount": 23,
+      "commentCount": 1
+    },
+    "mountain-12": {
+      "id": "mountain-12",
+      "authorId": "mountain",
+      "body": "山城慢游 · 第 1 集：街巷里的风景",
+      "kind": "video",
+      "media": "street",
+      "images": [],
+      "createdAt": 1788307200000,
+      "likeCount": 24,
+      "commentCount": 1
+    },
+    "ndss-cat-0257": {
+      "id": "ndss-cat-0257",
+      "authorId": "timi",
+      "body": "#换个视角看萌宠 #萌是本性 #老铁民间生活大赛 #快手萌宠争霸赛",
+      "kind": "video",
+      "media": "cat",
+      "images": [],
+      "createdAt": 1785484800000,
+      "likeCount": 1594000,
+      "commentCount": 1
+    }
+  },
+  "feedIds": [
+    "ndss-cat-0257",
+    "home-1",
+    "hui-1",
+    "mountain-01",
+    "mountain-02",
+    "mountain-03",
+    "mountain-04",
+    "mountain-05",
+    "mountain-06",
+    "mountain-07",
+    "mountain-08",
+    "mountain-09",
+    "mountain-10",
+    "mountain-11",
+    "mountain-12"
+  ],
+  "postIds": [
+    "ndss-cat-0257",
+    "home-1",
+    "hui-1",
+    "mountain-01",
+    "mountain-02",
+    "mountain-03",
+    "mountain-04",
+    "mountain-05",
+    "mountain-06",
+    "mountain-07",
+    "mountain-08",
+    "mountain-09",
+    "mountain-10",
+    "mountain-11",
+    "mountain-12"
+  ],
+  "comments": {
+    "home-1-comment": {
+      "id": "home-1-comment",
+      "postId": "home-1",
+      "authorId": "reader",
+      "parentCommentId": null,
+      "body": "把平凡的一天记录下来，也很有意义。",
+      "images": [],
+      "createdAt": 1789344000001
+    },
+    "hui-1-comment": {
+      "id": "hui-1-comment",
+      "postId": "hui-1",
+      "authorId": "reader",
+      "parentCommentId": null,
+      "body": "把平凡的一天记录下来，也很有意义。",
+      "images": [],
+      "createdAt": 1789344000001
+    },
+    "mountain-01-comment": {
+      "id": "mountain-01-comment",
+      "postId": "mountain-01",
+      "authorId": "reader",
+      "parentCommentId": null,
+      "body": "把平凡的一天记录下来，也很有意义。",
+      "images": [],
+      "createdAt": 1789344000001
+    },
+    "mountain-02-comment": {
+      "id": "mountain-02-comment",
+      "postId": "mountain-02",
+      "authorId": "reader",
+      "parentCommentId": null,
+      "body": "把平凡的一天记录下来，也很有意义。",
+      "images": [],
+      "createdAt": 1789344000001
+    },
+    "mountain-03-comment": {
+      "id": "mountain-03-comment",
+      "postId": "mountain-03",
+      "authorId": "reader",
+      "parentCommentId": null,
+      "body": "把平凡的一天记录下来，也很有意义。",
+      "images": [],
+      "createdAt": 1789344000001
+    },
+    "mountain-04-comment": {
+      "id": "mountain-04-comment",
+      "postId": "mountain-04",
+      "authorId": "reader",
+      "parentCommentId": null,
+      "body": "把平凡的一天记录下来，也很有意义。",
+      "images": [],
+      "createdAt": 1789344000001
+    },
+    "mountain-05-comment": {
+      "id": "mountain-05-comment",
+      "postId": "mountain-05",
+      "authorId": "reader",
+      "parentCommentId": null,
+      "body": "把平凡的一天记录下来，也很有意义。",
+      "images": [],
+      "createdAt": 1789344000001
+    },
+    "mountain-06-comment": {
+      "id": "mountain-06-comment",
+      "postId": "mountain-06",
+      "authorId": "reader",
+      "parentCommentId": null,
+      "body": "把平凡的一天记录下来，也很有意义。",
+      "images": [],
+      "createdAt": 1789344000001
+    },
+    "mountain-07-comment": {
+      "id": "mountain-07-comment",
+      "postId": "mountain-07",
+      "authorId": "reader",
+      "parentCommentId": null,
+      "body": "把平凡的一天记录下来，也很有意义。",
+      "images": [],
+      "createdAt": 1789344000001
+    },
+    "mountain-08-comment": {
+      "id": "mountain-08-comment",
+      "postId": "mountain-08",
+      "authorId": "reader",
+      "parentCommentId": null,
+      "body": "把平凡的一天记录下来，也很有意义。",
+      "images": [],
+      "createdAt": 1789344000001
+    },
+    "mountain-09-comment": {
+      "id": "mountain-09-comment",
+      "postId": "mountain-09",
+      "authorId": "reader",
+      "parentCommentId": null,
+      "body": "把平凡的一天记录下来，也很有意义。",
+      "images": [],
+      "createdAt": 1789344000001
+    },
+    "mountain-10-comment": {
+      "id": "mountain-10-comment",
+      "postId": "mountain-10",
+      "authorId": "reader",
+      "parentCommentId": null,
+      "body": "把平凡的一天记录下来，也很有意义。",
+      "images": [],
+      "createdAt": 1789344000001
+    },
+    "mountain-11-comment": {
+      "id": "mountain-11-comment",
+      "postId": "mountain-11",
+      "authorId": "reader",
+      "parentCommentId": null,
+      "body": "把平凡的一天记录下来，也很有意义。",
+      "images": [],
+      "createdAt": 1789344000001
+    },
+    "mountain-12-comment": {
+      "id": "mountain-12-comment",
+      "postId": "mountain-12",
+      "authorId": "reader",
+      "parentCommentId": null,
+      "body": "把平凡的一天记录下来，也很有意义。",
+      "images": [],
+      "createdAt": 1789344000001
+    },
+    "ndss-cat-0257-c1": {
+      "id": "ndss-cat-0257-c1",
+      "postId": "ndss-cat-0257",
+      "authorId": "reader",
+      "parentCommentId": null,
+      "body": "猫咪的日常总能让人心情变好。",
+      "images": [],
+      "createdAt": 1785484800001
+    }
+  },
+  "commentIds": [
+    "ndss-cat-0257-c1",
+    "home-1-comment",
+    "hui-1-comment",
+    "mountain-01-comment",
+    "mountain-02-comment",
+    "mountain-03-comment",
+    "mountain-04-comment",
+    "mountain-05-comment",
+    "mountain-06-comment",
+    "mountain-07-comment",
+    "mountain-08-comment",
+    "mountain-09-comment",
+    "mountain-10-comment",
+    "mountain-11-comment",
+    "mountain-12-comment"
+  ],
+  "chats": {
+    "friend-chat": {
+      "id": "friend-chat",
+      "userId": "friend",
+      "mutual": true,
+      "messageIds": [
+        "friend-hello"
+      ]
+    }
+  },
+  "messages": {
+    "friend-hello": {
+      "id": "friend-hello",
+      "chatId": "friend-chat",
+      "senderId": "friend",
+      "body": "周末一起散步吗？",
+      "images": [],
+      "createdAt": 1789344000000
+    }
+  },
+  "messageIds": [
+    "friend-hello"
+  ],
+  "reports": {},
+  "reportIds": [],
+  "profileEdits": {},
+  "profileEditIds": [],
+  "drafts": {},
+  "likedPostIds": [],
+  "savedPostIds": [],
+  "followingIds": [
+    "lin",
+    "friend"
+  ]
+}

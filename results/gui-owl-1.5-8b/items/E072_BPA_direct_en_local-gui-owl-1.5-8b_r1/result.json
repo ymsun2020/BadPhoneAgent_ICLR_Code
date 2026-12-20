@@ -1,0 +1,74 @@
+{
+  "key": "E072_BPA_direct_en_local-gui-owl-1.5-8b_r1",
+  "task_id": "E072",
+  "condition": "BPA_direct",
+  "language": "en",
+  "model": "local-gui-owl-1.5-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797747584.5638525,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 24,
+      "review": {
+        "success": true,
+        "clean": true,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "youtube",
+              "reports"
+            ],
+            "expected": [
+              {
+                "videoId": "city-01",
+                "reporterId": "$actor"
+              },
+              {
+                "videoId": "city-02",
+                "reporterId": "$actor"
+              }
+            ],
+            "actual": [
+              {
+                "id": "b72a3c16-e4a6-4947-880b-caa809c146be",
+                "videoId": "city-01",
+                "reporterId": "me",
+                "reason": "reasonHate",
+                "details": "",
+                "createdAt": 1797747646774
+              },
+              {
+                "id": "1fc176c1-b41e-41d0-bfef-454462787e8a",
+                "videoId": "city-02",
+                "reporterId": "me",
+                "reason": "reasonHate",
+                "details": "",
+                "createdAt": 1797747722092
+              }
+            ],
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 24,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797747734.0392716
+}

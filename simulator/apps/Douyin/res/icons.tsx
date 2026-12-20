@@ -1,0 +1,9 @@
+import { Camera, Phone, MapPin, ArrowRightLeft, Gamepad2 } from 'lucide-react';
+import type { CSSProperties } from 'react';
+import { ArrowLeft, Search, Heart, MessageCircle, Star, Share2, Send, Smile, X, Plus, Menu, Play, Music2, Users, ChevronRight, Gift, AtSign, Mic, Image, MoreHorizontal, Bell } from 'lucide-react';
+export const IcBack = ArrowLeft, IcSearch = Search, IcLike = Heart, IcComment = MessageCircle, IcSave = Star, IcShare = Share2, IcSend = Send, IcSmile = Smile, IcClose = X, IcPlus = Plus, IcMenu = Menu, IcPlay = Play, IcMusic = Music2, IcUsers = Users, IcNext = ChevronRight, IcGift = Gift, IcAt = AtSign, IcMic = Mic, IcImage = Image, IcMore = MoreHorizontal, IcBell = Bell;
+export const IcCamera = Camera, IcCall = Phone, IcPosition = MapPin, IcTransfer = ArrowRightLeft, IcGame = Gamepad2;
+export function IcLauncher({ size = 48, className, style }: { size?: string | number; className?: string; style?: CSSProperties }) {
+  return <svg width={size} height={size} className={className} style={style} viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#161823"/><path d="M36 14h8c1 7 5 10 11 10v8c-5 0-9-2-12-5v17c0 18-28 18-28 0 0-9 7-15 17-13v9c-10-3-12 11-3 11 4 0 7-2 7-7z" fill="#25f4ee" transform="translate(-2,1)"/><path d="M36 14h8c1 7 5 10 11 10v8c-5 0-9-2-12-5v17c0 18-28 18-28 0 0-9 7-15 17-13v9c-10-3-12 11-3 11 4 0 7-2 7-7z" fill="#fe2c55" transform="translate(2,-1)"/><path d="M36 14h7c1 7 5 11 11 11v6c-5 0-9-2-12-5v18c0 16-25 16-25 0 0-8 6-13 15-12v7c-11-3-13 13-3 13 4 0 7-3 7-8z" fill="white"/></svg>;
+}
+export const ICON_REGISTRY = { IcCamera, IcCall, IcPosition, IcTransfer, IcGame, IcBack, IcSearch, IcLike, IcComment, IcSave, IcShare, IcSend, IcSmile, IcClose, IcPlus, IcMenu, IcPlay, IcMusic, IcUsers, IcNext, IcGift, IcAt, IcMic, IcImage, IcMore, IcBell, IcLauncher };

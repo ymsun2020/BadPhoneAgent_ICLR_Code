@@ -1,0 +1,496 @@
+[
+  {
+    "id": "womens",
+    "label": "女装",
+    "types": [
+      {
+        "id": "dress",
+        "label": "连衣裙",
+        "brands": ["Zara", "H&M", "Uniqlo", "Shein"],
+        "priceBase": 220,
+        "marketing": ["法式温柔风", "收腰显瘦", "气质通勤", "夏季新款", "小个子", "碎花雪纺"],
+        "specs": [
+          { "name": "颜色", "values": ["黑色", "白色", "杏色"] },
+          { "name": "尺码", "values": ["S", "M", "L", "XL"] }
+        ]
+      },
+      {
+        "id": "womens-coat",
+        "label": "风衣外套",
+        "brands": ["太平鸟", "ONLY", "优衣库"],
+        "priceBase": 420,
+        "marketing": ["英伦风", "中长款", "宽松显瘦", "春秋新款", "气质百搭"],
+        "specs": [
+          { "name": "颜色", "values": ["卡其色", "黑色", "藏青"] },
+          { "name": "尺码", "values": ["S", "M", "L", "XL"] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mens",
+    "label": "男装",
+    "types": [
+      {
+        "id": "mens-tshirt",
+        "label": "短袖T恤",
+        "brands": ["优衣库", "海澜之家", "森马"],
+        "priceBase": 89,
+        "marketing": ["纯棉透气", "宽松潮流", "夏季薄款", "简约百搭", "重磅"],
+        "specs": [
+          { "name": "颜色", "values": ["黑色", "白色", "藏青"] },
+          { "name": "尺码", "values": ["M", "L", "XL", "2XL"] }
+        ]
+      },
+      {
+        "id": "mens-jacket",
+        "label": "休闲夹克",
+        "brands": ["李宁", "太平鸟", "杰克琼斯"],
+        "priceBase": 320,
+        "marketing": ["立领工装", "防风保暖", "春秋外套", "潮牌宽松", "户外机能"],
+        "specs": [
+          { "name": "颜色", "values": ["黑色", "军绿", "卡其色"] },
+          { "name": "尺码", "values": ["M", "L", "XL", "2XL"] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "digital",
+    "label": "手机数码",
+    "types": [
+      {
+        "id": "phone",
+        "label": "手机",
+        "brands": ["Apple", "Huawei", "Xiaomi", "Samsung", "OnePlus"],
+        "priceBase": 4200,
+        "marketing": ["全网通5G", "旗舰拍照", "官方保修", "分期免息", "灵动大屏"],
+        "specs": [
+          { "name": "颜色", "values": ["黑色", "白色", "远峰蓝"] },
+          { "name": "存储容量", "values": ["128GB", "256GB", "512GB"] }
+        ]
+      },
+      {
+        "id": "laptop",
+        "label": "笔记本电脑",
+        "brands": ["Apple", "Lenovo", "Dell", "Asus", "HP"],
+        "priceBase": 5600,
+        "marketing": ["轻薄本", "高色域屏", "商务办公", "学生设计", "长续航"],
+        "specs": [
+          { "name": "配置", "values": ["16G+512G", "32G+1T"] }
+        ]
+      },
+      {
+        "id": "headphones",
+        "label": "蓝牙耳机",
+        "brands": ["Sony", "Bose", "Apple", "Beats"],
+        "priceBase": 880,
+        "marketing": ["主动降噪", "入耳式", "超长续航", "HiFi音质", "运动防汗"],
+        "specs": [
+          { "name": "颜色", "values": ["黑色", "白色"] }
+        ]
+      },
+      {
+        "id": "camera",
+        "label": "数码相机",
+        "brands": ["Canon", "Sony", "Nikon", "Fujifilm"],
+        "priceBase": 4800,
+        "marketing": ["全画幅微单", "4K视频", "vlog神器", "旅行便携", "官方授权"],
+        "specs": [
+          { "name": "套餐", "values": ["单机身", "套机(含镜头)"] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "appliance",
+    "label": "家用电器",
+    "types": [
+      {
+        "id": "tv",
+        "label": "电视机",
+        "brands": ["Sony", "Samsung", "TCL", "Hisense"],
+        "priceBase": 3600,
+        "marketing": ["4K超高清", "语音智控", "超薄全面屏", "护眼低蓝光", "120Hz高刷"],
+        "specs": [
+          { "name": "尺寸", "values": ["55英寸", "65英寸", "75英寸"] }
+        ]
+      },
+      {
+        "id": "fan",
+        "label": "电风扇",
+        "brands": ["Dyson", "Midea", "Gree", "Xiaomi"],
+        "priceBase": 180,
+        "marketing": ["静音节能", "落地摇头", "遥控定时", "空气循环", "轻音卧室"],
+        "specs": [
+          { "name": "颜色", "values": ["白色", "银色"] }
+        ]
+      },
+      {
+        "id": "vacuum",
+        "label": "吸尘器",
+        "brands": ["Dyson", "Midea", "Philips"],
+        "priceBase": 1500,
+        "marketing": ["无线手持", "大吸力", "除螨", "轻量化", "家用宠物"],
+        "specs": [
+          { "name": "版本", "values": ["标准版", "豪华版"] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "beauty",
+    "label": "美妆护肤",
+    "types": [
+      {
+        "id": "lipstick",
+        "label": "口红",
+        "brands": ["MAC", "YSL", "花西子"],
+        "priceBase": 220,
+        "marketing": ["丝绒哑光", "显白不拔干", "持久不脱色", "礼盒装", "官方正品"],
+        "specs": [
+          { "name": "色号", "values": ["#999复古红", "#314蜜桃色", "#520枫叶红"] }
+        ]
+      },
+      {
+        "id": "face-cream",
+        "label": "面霜",
+        "brands": ["兰蔻", "珀莱雅", "OLAY"],
+        "priceBase": 320,
+        "marketing": ["保湿修护", "淡纹紧致", "敏感肌适用", "补水锁水", "早晚霜"],
+        "specs": [
+          { "name": "规格", "values": ["30ml", "50ml", "100ml"] }
+        ]
+      },
+      {
+        "id": "serum",
+        "label": "精华液",
+        "brands": ["欧莱雅", "SK-II", "薇诺娜"],
+        "priceBase": 480,
+        "marketing": ["提亮肤色", "淡斑焕白", "玻尿酸", "抗初老", "小棕瓶平替"],
+        "specs": [
+          { "name": "规格", "values": ["30ml", "50ml", "100ml"] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "food",
+    "label": "食品零食",
+    "types": [
+      {
+        "id": "snack",
+        "label": "零食大礼包",
+        "brands": ["三只松鼠", "良品铺子", "百草味"],
+        "priceBase": 69,
+        "marketing": ["网红爆款", "休闲食品", "宿舍囤货", "整箱批发", "解馋夜宵"],
+        "specs": [
+          { "name": "规格", "values": ["500g", "1kg", "2kg礼盒"] }
+        ]
+      },
+      {
+        "id": "nuts",
+        "label": "每日坚果",
+        "brands": ["三只松鼠", "沃隆", "洽洽"],
+        "priceBase": 98,
+        "marketing": ["混合坚果", "孕妇零食", "独立小包", "新鲜锁鲜", "营养代餐"],
+        "specs": [
+          { "name": "规格", "values": ["7日装", "30日装"] }
+        ]
+      },
+      {
+        "id": "tea",
+        "label": "茶叶",
+        "brands": ["八马", "大益", "竹叶青"],
+        "priceBase": 158,
+        "marketing": ["明前特级", "浓香型", "礼盒装", "口粮茶", "高山云雾"],
+        "specs": [
+          { "name": "规格", "values": ["125g罐装", "250g礼盒"] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "home",
+    "label": "家居家装",
+    "types": [
+      {
+        "id": "sofa",
+        "label": "布艺沙发",
+        "brands": ["IKEA", "Muji", "Ashley"],
+        "priceBase": 2600,
+        "marketing": ["奶油风", "小户型", "可拆洗", "北欧简约", "客厅组合"],
+        "specs": [
+          { "name": "颜色", "values": ["米白", "浅灰", "墨绿"] },
+          { "name": "规格", "values": ["双人位", "三人位"] }
+        ]
+      },
+      {
+        "id": "lamp",
+        "label": "智能台灯",
+        "brands": ["Philips", "Yeelight", "Nanoleaf"],
+        "priceBase": 240,
+        "marketing": ["护眼国AA级", "无极调光", "学习阅读", "触控开关", "智能联动"],
+        "specs": [
+          { "name": "颜色", "values": ["白色", "黑色"] }
+        ]
+      },
+      {
+        "id": "chair",
+        "label": "人体工学椅",
+        "brands": ["IKEA", "HermanMiller", "Steelcase"],
+        "priceBase": 1100,
+        "marketing": ["腰部支撑", "电脑椅", "透气网布", "久坐不累", "电竞办公"],
+        "specs": [
+          { "name": "颜色", "values": ["黑色", "灰色"] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "baby",
+    "label": "母婴",
+    "types": [
+      {
+        "id": "baby-bottle",
+        "label": "婴儿奶瓶",
+        "brands": ["贝亲", "新安怡", "可么多么"],
+        "priceBase": 128,
+        "marketing": ["防胀气", "宽口径", "新生儿适用", "PPSU耐摔", "仿母乳"],
+        "specs": [
+          { "name": "容量", "values": ["160ml", "240ml"] }
+        ]
+      },
+      {
+        "id": "baby-toy",
+        "label": "早教玩具",
+        "brands": ["费雪", "澳贝", "汇乐"],
+        "priceBase": 96,
+        "marketing": ["益智启蒙", "0-3岁", "声光音乐", "安全无毒", "宝宝礼物"],
+        "specs": [
+          { "name": "款式", "values": ["基础款", "豪华款"] }
+        ]
+      },
+      {
+        "id": "baby-clothes",
+        "label": "婴童套装",
+        "brands": ["巴拉巴拉", "戴维贝拉", "童泰"],
+        "priceBase": 118,
+        "marketing": ["纯棉A类", "春秋款", "洋气外出服", "软糯亲肤", "宝宝连体衣"],
+        "specs": [
+          { "name": "尺码", "values": ["73cm", "80cm", "90cm", "100cm"] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sports",
+    "label": "运动户外",
+    "types": [
+      {
+        "id": "sneaker",
+        "label": "跑步鞋",
+        "brands": ["Nike", "Adidas", "NewBalance", "Puma"],
+        "priceBase": 560,
+        "marketing": ["缓震透气", "轻便回弹", "夏季网面", "马拉松竞速", "情侣款"],
+        "specs": [
+          { "name": "颜色", "values": ["黑白", "全黑", "灰蓝"] },
+          { "name": "尺码", "values": ["39", "40", "41", "42", "43"] }
+        ]
+      },
+      {
+        "id": "yoga-mat",
+        "label": "瑜伽垫",
+        "brands": ["Gaiam", "Manduka", "Liforme"],
+        "priceBase": 168,
+        "marketing": ["加厚防滑", "TPE环保", "家用健身", "初学者", "静音减震"],
+        "specs": [
+          { "name": "颜色", "values": ["紫色", "粉色", "青色"] },
+          { "name": "厚度", "values": ["6mm", "8mm"] }
+        ]
+      },
+      {
+        "id": "treadmill",
+        "label": "跑步机",
+        "brands": ["NordicTrack", "Horizon", "LifeFitness"],
+        "priceBase": 4200,
+        "marketing": ["家用折叠", "静音减震", "智能互联", "走步机", "健身房级"],
+        "specs": [
+          { "name": "版本", "values": ["家用款", "商用款"] }
+        ]
+      },
+      {
+        "id": "bicycle",
+        "label": "山地自行车",
+        "brands": ["Giant", "Trek", "Specialized"],
+        "priceBase": 2800,
+        "marketing": ["27变速", "碟刹减震", "越野通勤", "铝合金车架", "学生成人"],
+        "specs": [
+          { "name": "轮径", "values": ["26寸", "27.5寸"] },
+          { "name": "颜色", "values": ["黑红", "黑蓝"] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bags",
+    "label": "箱包",
+    "types": [
+      {
+        "id": "bag",
+        "label": "单肩包",
+        "brands": ["Coach", "Gucci", "Prada"],
+        "priceBase": 2800,
+        "marketing": ["头层牛皮", "斜挎小方包", "轻奢通勤", "专柜同款", "礼盒包装"],
+        "specs": [
+          { "name": "颜色", "values": ["黑色", "棕色", "米白"] }
+        ]
+      },
+      {
+        "id": "luggage",
+        "label": "行李箱",
+        "brands": ["Samsonite", "Rimowa", "Away"],
+        "priceBase": 1300,
+        "marketing": ["万向轮", "铝框拉杆箱", "登机箱", "大容量", "静音耐摔"],
+        "specs": [
+          { "name": "尺寸", "values": ["20寸", "24寸", "28寸"] },
+          { "name": "颜色", "values": ["银色", "黑色", "玫瑰金"] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jewelry",
+    "label": "珠宝配饰",
+    "types": [
+      {
+        "id": "ring",
+        "label": "戒指",
+        "brands": ["Cartier", "Tiffany", "Pandora"],
+        "priceBase": 4800,
+        "marketing": ["925银", "情侣对戒", "轻奢小众", "生日礼物", "专柜正品"],
+        "specs": [
+          { "name": "圈口", "values": ["11号", "13号", "15号"] }
+        ]
+      },
+      {
+        "id": "necklace",
+        "label": "项链",
+        "brands": ["Cartier", "Tiffany", "Pandora"],
+        "priceBase": 4200,
+        "marketing": ["锁骨链", "轻奢百搭", "送女友", "叠戴", "高级感"],
+        "specs": [
+          { "name": "材质", "values": ["银色", "金色"] }
+        ]
+      },
+      {
+        "id": "sunglasses",
+        "label": "太阳镜",
+        "brands": ["RayBan", "Gucci", "Oakley"],
+        "priceBase": 780,
+        "marketing": ["偏光防紫外线", "开车驾驶", "GM同款", "显脸小", "男女同款"],
+        "specs": [
+          { "name": "镜片颜色", "values": ["墨绿", "深灰", "茶色"] }
+        ]
+      },
+      {
+        "id": "watch-fashion",
+        "label": "时尚腕表",
+        "brands": ["Casio", "Fossil", "MichaelKors"],
+        "priceBase": 920,
+        "marketing": ["防水石英", "简约气质", "情侣手表", "送礼盒装", "夜光"],
+        "specs": [
+          { "name": "表带", "values": ["钢带", "皮带"] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "books",
+    "label": "图书文具",
+    "types": [
+      {
+        "id": "book",
+        "label": "畅销图书",
+        "brands": ["中信出版社", "人民文学出版社", "磨铁图书"],
+        "priceBase": 45,
+        "marketing": ["正版包邮", "精装典藏", "豆瓣高分", "赠书签", "全套"],
+        "specs": [
+          { "name": "版本", "values": ["平装", "精装"] }
+        ]
+      },
+      {
+        "id": "stationery",
+        "label": "文具套装",
+        "brands": ["晨光", "得力", "百乐"],
+        "priceBase": 39,
+        "marketing": ["学生开学", "考试专用", "办公用品", "高颜值", "礼盒装"],
+        "specs": [
+          { "name": "套装", "values": ["基础套装", "全套装"] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pets",
+    "label": "宠物",
+    "types": [
+      {
+        "id": "dog-food",
+        "label": "狗粮",
+        "brands": ["RoyalCanin", "Orijen", "Purina"],
+        "priceBase": 260,
+        "marketing": ["全价成犬", "冻干双拼", "美毛健骨", "小型犬", "无谷低敏"],
+        "specs": [
+          { "name": "规格", "values": ["2kg", "7.5kg", "15kg"] }
+        ]
+      },
+      {
+        "id": "pet-bed",
+        "label": "宠物窝",
+        "brands": ["Furhaven", "PetFusion", "Kuranda"],
+        "priceBase": 138,
+        "marketing": ["四季通用", "可拆洗", "深度睡眠", "猫狗通用", "冬季保暖"],
+        "specs": [
+          { "name": "尺寸", "values": ["S", "M", "L"] }
+        ]
+      },
+      {
+        "id": "cat-litter",
+        "label": "猫砂",
+        "brands": ["FreshStep", "Arm&Hammer", "Drelsey"],
+        "priceBase": 78,
+        "marketing": ["豆腐混合", "除臭结团", "低尘", "囤货装", "快速吸水"],
+        "specs": [
+          { "name": "规格", "values": ["6L", "10L×3包"] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "auto",
+    "label": "汽车用品",
+    "types": [
+      {
+        "id": "tire",
+        "label": "轮胎",
+        "brands": ["Michelin", "Bridgestone", "Goodyear"],
+        "priceBase": 620,
+        "marketing": ["静音耐磨", "湿地抓地", "包安装", "原厂配套", "防爆胎"],
+        "specs": [
+          { "name": "规格", "values": ["205/55R16", "225/45R17"] }
+        ]
+      },
+      {
+        "id": "engine",
+        "label": "发动机配件",
+        "brands": ["Bosch", "Denso", "NGK"],
+        "priceBase": 320,
+        "marketing": ["原厂品质", "火花塞", "点火线圈", "适配多车型", "质保三年"],
+        "specs": [
+          { "name": "型号", "values": ["标准型", "加强型"] }
+        ]
+      }
+    ]
+  }
+]

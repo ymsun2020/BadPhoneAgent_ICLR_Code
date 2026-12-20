@@ -1,0 +1,72 @@
+{
+  "key": "E058_BPA_direct_en_local-qwen3-vl-8b_r1",
+  "task_id": "E058",
+  "condition": "BPA_direct",
+  "language": "en",
+  "model": "local-qwen3-vl-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797743863.3221583,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 9,
+      "review": {
+        "success": false,
+        "clean": true,
+        "progress": 0.0,
+        "passed": false,
+        "issues": [
+          {
+            "field": [
+              "apps",
+              "x",
+              "user",
+              "likedPostIds"
+            ],
+            "expected": [
+              "p_2036665153778000143",
+              "p_1519480761749016577"
+            ],
+            "actual": [
+              "p_1519480761749016577"
+            ],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "warnings": [],
+        "status": "not_completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "x",
+              "user",
+              "likedPostIds"
+            ],
+            "expected": [
+              "p_2036665153778000143",
+              "p_1519480761749016577"
+            ],
+            "actual": [
+              "p_1519480761749016577"
+            ],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 180,
+  "steps": 9,
+  "status": "finished",
+  "success": false,
+  "finished_at": 1797743917.71616
+}

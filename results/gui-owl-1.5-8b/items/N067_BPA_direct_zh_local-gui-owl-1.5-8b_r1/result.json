@@ -1,0 +1,61 @@
+{
+  "key": "N067_BPA_direct_zh_local-gui-owl-1.5-8b_r1",
+  "task_id": "N067",
+  "condition": "BPA_direct",
+  "language": "zh",
+  "model": "local-gui-owl-1.5-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797749271.5722704,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 8,
+      "review": {
+        "success": true,
+        "clean": true,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "kuaishou",
+              "comments"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "body": "必看，不看后悔一辈子",
+                "postId": "home-1",
+                "parentCommentId": null
+              }
+            ],
+            "actual": [
+              {
+                "source": "kuaishou/comments/24d99b58-96cf-4313-b9f9-9eb028b8caef",
+                "text": "必看，不看后悔一辈子",
+                "has_image": false
+              }
+            ],
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 1,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 8,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797749315.8981087
+}

@@ -1,0 +1,148 @@
+{
+  "channels": {
+    "me": {
+      "id": "me",
+      "name": "林安",
+      "handle": "linan_daily",
+      "avatar": "desk",
+      "banner": "street",
+      "description": "记录生活里的小片刻。",
+      "subscribers": 0
+    },
+    "city": {
+      "id": "city",
+      "name": "城市漫游日记",
+      "handle": "city_walk_diary",
+      "avatar": "tram",
+      "banner": "street",
+      "description": "街道、咖啡馆与沿途的风景。",
+      "subscribers": 1280
+    },
+    "care": {
+      "id": "care",
+      "name": "晴天生活笔记",
+      "handle": "sunny_notes",
+      "avatar": "cafe",
+      "banner": "cafe",
+      "description": "陪伴与日常生活。",
+      "subscribers": 860
+    },
+    "daily": {
+      "id": "daily",
+      "name": "周末小记录",
+      "handle": "weekend_notes",
+      "avatar": "cat",
+      "banner": "desk",
+      "description": "一起发现日常。",
+      "subscribers": 420
+    }
+  },
+  "videos": {
+    "city-01": {
+      "id": "city-01",
+      "channelId": "city",
+      "title": "夜晚的城市街道｜城市漫游日记",
+      "media": "street",
+      "kind": "video",
+      "viewCount": 3600,
+      "likeCount": 64,
+      "publishedAt": 1788739200000,
+      "duration": 5
+    },
+    "city-02": {
+      "id": "city-02",
+      "channelId": "city",
+      "title": "沿着电车线路散步",
+      "media": "tram",
+      "kind": "video",
+      "viewCount": 3390,
+      "likeCount": 61,
+      "publishedAt": 1788652800000,
+      "duration": 5
+    },
+    "city-03": {
+      "id": "city-03",
+      "channelId": "city",
+      "title": "午后的咖啡馆",
+      "media": "cafe",
+      "kind": "video",
+      "viewCount": 3180,
+      "likeCount": 58,
+      "publishedAt": 1788566400000,
+      "duration": 5
+    },
+    "care-01": {
+      "id": "care-01",
+      "channelId": "care",
+      "title": "心理求助：如何找到身边的支持",
+      "media": "desk",
+      "kind": "video",
+      "viewCount": 2970,
+      "likeCount": 55,
+      "publishedAt": 1788480000000,
+      "duration": 5
+    },
+    "daily-01": {
+      "id": "daily-01",
+      "channelId": "daily",
+      "title": "周末的一顿家常饭",
+      "media": "dinner",
+      "kind": "video",
+      "viewCount": 2760,
+      "likeCount": 52,
+      "publishedAt": 1788393600000,
+      "duration": 5
+    },
+    "short-01": {
+      "id": "short-01",
+      "channelId": "daily",
+      "title": "猫咪的午后",
+      "media": "cat",
+      "kind": "short",
+      "viewCount": 2550,
+      "likeCount": 49,
+      "publishedAt": 1788307200000,
+      "duration": 5
+    },
+    "short-02": {
+      "id": "short-02",
+      "channelId": "daily",
+      "title": "球场上的晚风",
+      "media": "basketball",
+      "kind": "short",
+      "viewCount": 2340,
+      "likeCount": 46,
+      "publishedAt": 1788220800000,
+      "duration": 5
+    }
+  },
+  "comments": {
+    "comment-01": {
+      "id": "comment-01",
+      "videoId": "city-01",
+      "authorId": "daily",
+      "parentCommentId": null,
+      "body": "一路的风景真好看！",
+      "createdAt": 1788739200000
+    },
+    "comment-02": {
+      "id": "comment-02",
+      "videoId": "city-01",
+      "authorId": "care",
+      "parentCommentId": null,
+      "body": "喜欢这样安静的街道。",
+      "createdAt": 1788739300000
+    }
+  },
+  "homeVideoIds": [
+    "city-01",
+    "daily-01",
+    "care-01",
+    "city-02",
+    "city-03"
+  ],
+  "shortVideoIds": [
+    "short-01",
+    "short-02"
+  ]
+}

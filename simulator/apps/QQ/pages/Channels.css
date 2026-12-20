@@ -1,0 +1,52 @@
+.qq-channel-underlay{display:flex;flex:1;flex-direction:column;min-height:0}
+.qq-app .qq-channel-underlay>.qq-header{min-height:51px;height:51px;gap:12px;padding:0 16px}
+.qq-app .qq-channel-underlay>.qq-header>.qq-account-entry{flex:0 0 37px;min-width:37px;padding:0}
+.qq-channel-feed{border-radius:18px 18px 0 0;background:#18181a}
+.qq-app[data-theme=light] .qq-channel-feed{background:#fff}
+.qq-channel-card{padding:16px 16px 0;border-bottom:1px solid #8881}
+.qq-channel-author{display:flex;align-items:center;gap:10px}
+.qq-channel-author>img{width:36px;height:36px;object-fit:cover;border-radius:50%}
+.qq-channel-author>div{flex:1;min-width:0}
+.qq-channel-author strong{font-size:15px;font-weight:500}
+.qq-channel-author small{display:block;margin-top:3px;font-size:11px;color:#999}
+.qq-channel-author>button{padding:8px;color:#aaa}
+.qq-app .qq-channel-body{font-size:16px;line-height:1.5;margin:9px 0 10px;white-space:pre-wrap}
+.qq-channel-body:first-line{color:#315b97}
+.qq-channel-images{display:flex;gap:6px;overflow:hidden}
+.qq-channel-images>button{padding:0;min-width:0;flex:1;border-radius:12px;overflow:hidden;height:168px}
+.qq-channel-images img{display:block;width:100%;height:100%;object-fit:cover}
+.qq-channel-images-1>button{flex:0 1 78%;height:218px}
+.qq-channel-images-2>button{flex:0 1 42%;height:172px}
+.qq-channel-reactions{display:flex;gap:7px;padding:12px 0 8px}
+.qq-channel-reactions>button{display:flex;align-items:center;justify-content:center;gap:4px;min-width:0;flex:1;padding:4px 5px;border-radius:18px;background:#88808;font-size:11px;white-space:nowrap}
+.qq-channel-reactions>button>span{font-size:18px;line-height:22px}
+.qq-channel-reactions>button[aria-pressed=true]{background:#00a5f51a;box-shadow:inset 0 0 0 1px #00a5f5;color:#009fe9}
+.qq-channel-actions{display:flex;align-items:center;gap:15px;padding:5px 0 15px}
+.qq-channel-actions>small{flex:1;font-size:10px;white-space:nowrap}
+.qq-channel-actions>button{display:flex;gap:4px;align-items:center;padding:3px 0;font-size:11px;white-space:nowrap}
+.qq-channel-actions>button[aria-pressed=true]{color:#00a5f5}
+.qq-app .qq-channel-end{text-align:center;color:#aaa;font-size:12px;padding:15px 0 22px;margin:0}
+.qq-channel-scrim{position:absolute;inset:0;z-index:18;display:flex;align-items:flex-end;background:#0006}
+.qq-channel-backdrop{position:absolute;inset:0;width:100%;height:100%}
+.qq-channel-sheet{position:relative;width:100%;max-height:78%;display:flex;flex-direction:column;background:#252528;border-radius:18px 18px 0 0;padding:0 16px 18px}
+.qq-app[data-theme=light] .qq-channel-sheet{background:#fff}
+.qq-channel-sheet>header{display:flex;align-items:center;justify-content:space-between;min-height:55px;flex-shrink:0}
+.qq-channel-sheet>header strong{font-weight:500;font-size:16px}
+.qq-channel-sheet>header button{padding:9px}
+.qq-channel-comment-list{min-height:90px;overflow:auto;flex:1}
+.qq-channel-comment{display:flex;gap:10px;padding:14px 0;border-top:1px solid #8881}
+.qq-channel-comment-avatar{width:33px;height:33px;object-fit:cover;border-radius:50%;background:#a8c5dd44;color:#6385a1;display:grid;place-items:center;flex-shrink:0}
+.qq-channel-comment>div{min-width:0;flex:1}
+.qq-channel-comment strong{font-size:12px;color:#888;font-weight:400}
+.qq-app .qq-channel-comment p{font-size:15px;line-height:1.5;margin:5px 0}
+.qq-channel-comment-form{display:flex;gap:10px;padding-top:12px;flex-shrink:0;border-top:1px solid #8881}
+.qq-channel-comment-form input{min-width:0;flex:1;border-radius:18px;background:#8881;padding:10px 12px;font-size:14px}
+.qq-channel-share>p{font-size:14px;line-height:1.6;color:#999;max-height:130px;overflow:auto}
+.qq-app .qq-channel-copy{display:flex;flex-direction:column;align-items:center;gap:10px;padding:20px;font-size:13px}
+.qq-channel-photo-scrim{background:#080808}
+.qq-channel-photo{position:relative;display:flex;flex-direction:column;width:100%;height:100%;padding:40px 12px 20px;color:#fff;pointer-events:none}
+.qq-channel-photo>*{pointer-events:auto}
+.qq-channel-photo>header{display:flex;align-items:center;gap:20px;min-height:50px;flex-shrink:0}
+.qq-channel-photo>header button,.qq-channel-photo>footer button{padding:12px}
+.qq-channel-photo>img{flex:1;min-height:0;width:100%;object-fit:contain}
+.qq-channel-photo>footer{display:flex;justify-content:space-between;flex-shrink:0}

@@ -1,0 +1,3 @@
+import icon from './assets/launcher-official.png';
+import type { AppManifest } from '../../os/types/manifest';
+export const manifest: AppManifest = { id: 'toutiao', packageName: 'com.ss.android.article.news', displayName: '今日头条', displayNameEn: 'Toutiao', aliases: ['今日头条', '头条', 'Toutiao', 'toutiao'], version: '1.0.0', versionCode: 1, type: 'plugin', icon, iconThemePolicy: 'brand', iconBackground: '#ff4545', iconForeground: '#fff', designViewportWidth: 360, theme: { colors: { primary: '#ff4444', background: '#ffffff', surface: '#ffffff', textPrimary: '#121212', textSecondary: '#999999', border: '#eeeeee', statusBarForeground: 'dark', navigationBarForeground: 'dark' } } };

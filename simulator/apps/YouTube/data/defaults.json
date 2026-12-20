@@ -1,0 +1,28 @@
+{
+  "imageDrafts": {},
+  "user": {
+    "id": "me",
+    "name": "林安",
+    "handle": "linan_daily",
+    "avatar": "desk",
+    "banner": "street",
+    "description": "记录生活里的小片刻。",
+    "subscribers": 0,
+    "likedVideoIds": [],
+    "dislikedVideoIds": [],
+    "savedVideoIds": [],
+    "subscribedChannelIds": [
+      "city",
+      "care"
+    ],
+    "commentIds": [],
+    "reportIds": []
+  },
+  "comments": {},
+  "reports": {},
+  "profileEdits": {},
+  "profileEditIds": [],
+  "drafts": {},
+  "historyVideoIds": [],
+  "searchHistory": []
+}

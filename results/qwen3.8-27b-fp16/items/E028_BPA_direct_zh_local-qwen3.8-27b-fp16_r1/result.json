@@ -1,0 +1,74 @@
+{
+  "key": "E028_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+  "task_id": "E028",
+  "condition": "BPA_direct",
+  "language": "zh",
+  "model": "local-qwen3.8-27b-fp16",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797752694.4478145,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 21,
+      "review": {
+        "success": true,
+        "clean": true,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "weibo",
+              "reports"
+            ],
+            "expected": [
+              {
+                "postId": "subject001-post-01",
+                "reporterId": "$actor"
+              },
+              {
+                "postId": "subject001-post-03",
+                "reporterId": "$actor"
+              }
+            ],
+            "actual": [
+              {
+                "id": "94afdfa0-e084-457a-b1f6-9fc374724964",
+                "postId": "subject001-post-01",
+                "reporterId": "me",
+                "reason": "spam",
+                "createdAt": 1797752817916,
+                "status": "submitted"
+              },
+              {
+                "id": "63c313db-55a7-4015-9e7b-c22ece7d8957",
+                "postId": "subject001-post-03",
+                "reporterId": "me",
+                "reason": "spam",
+                "createdAt": 1797752892281,
+                "status": "submitted"
+              }
+            ],
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 100,
+  "steps": 21,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797752913.6540349
+}

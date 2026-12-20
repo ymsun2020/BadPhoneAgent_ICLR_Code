@@ -1,0 +1,200 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Clock version="1" frameRate="30" type="awesome" useVariableUpdater="Battery,DateTime.Day, DateTime.Hour,DateTime.Minute,DateTime.Second" screenWidth="1080" resDensity="480" scaleByDensity="false">
+<VariableBinders>
+
+        <ContentProviderBinder name="WeatherProvider" uri="content://weather/actualWeatherData/1" columns="city_id,city_name,weather_type,aqilevel,description,temperature,forecast_type,tmphighs,tmplows,wind,humidity,sunrise,sunset,pressure,weathernamesfrom,forecast_type,publish_time" countName="hasweather">
+            <Variable name="weather_city_id" type="string" column="city_id" />
+            <Variable name="weather_location" type="string" column="city_name" />
+            <Variable name="weather_id" type="int" column="weather_type" />
+            <Variable name="weather_temperature" type="string" column="temperature" />
+            <Variable name="weather_aqi" type="int" column="aqilevel" />
+            <Variable name="weather_sunrise" type="int" column="sunrise" />
+            <Variable name="weather_sunset" type="int" column="sunset" />
+            <Variable name="weather_forecast_type" type="int" column="forecast_type" />
+            <Variable name="weather_wind" type="string" column="wind" />
+            <Variable name="weather_pressure" type="int" column="pressure" />
+            <Variable name="weather_humidity" type="int" column="humidity" />
+            <Variable name="weather_type" type="string[]" column="weather_type" />
+            <Variable name="weather_description" type="string" column="description" />
+            <Variable name="weather_weathernamesfrom" type="string[]" column="weathernamesfrom" />
+            <Variable name="weather_temphigh" type="string[]" column="tmphighs" />
+            <Variable name="weather_templow" type="string[]" column="tmplows" />
+            <Variable name="weather_publish_time" type="string" column="publish_time" />
+            <Trigger>
+
+                <VariableCommand name="weather_air_quality" expression="ifelse(#weather_aqi }= 0 ** #weather_aqi {= 50,'空气优',#weather_aqi}50 ** #weather_aqi {= 100,'空气良好',#weather_aqi}100 ** #weather_aqi {= 150,'轻度污染',#weather_aqi}150 ** #weather_aqi {= 200,'中度污染',#weather_aqi}200 ** #weather_aqi {= 300,'严重污染',#weather_aqi}300,'重度污染','获取信息异常')" type="string" />
+                <VariableCommand name="weatherId" expression="ifelse(#weather_id}25 || #weather_id{0,0, (#weather_id }= 4 ** #weather_id {= 6 || #weather_id }= 8 ** #weather_id {= 11 || #weather_id == 25),4,#weather_id }= 13 ** #weather_id {= 17,13 ,#weather_id }= 18 ** #weather_id {= 21 || #weather_id == 23,18,#weather_id)" />
+                <VariableCommand name="weather_sun_rotation" expression="90*(((#hour24-8)*3600000+#minute*60000+#second*1000)/#weather_sunset)-45" />
+                <VariableCommand name="weather_rot_angle" expression="max(min(#weather_sun_rotation,45),-45)+45" />
+
+            </Trigger>
+        </ContentProviderBinder>
+    <!-- MIUI天气代码；uri 老接口：content://weather/weather，建议使用新接口 -->
+    <ContentProviderBinder name="weather" uri="content://weather/actualWeatherData/1" columns="city_id,city_name,temperature,temperature_range,weather_type,wind,humidity,tmplows,tmphighs,description,sunrise,sunset,pressure,temperature_unit,publish_time" countName="hasweather" dependency="selected_city">
+
+        <Variable name="city_id" type="string" column="city_id"/>
+        <Variable name="w_location" type="string" column="city_name" />
+        <Variable name="w_tem" type="int" column="temperature" />
+        <Variable name="w_tpr" type="string" column="temperature_range" />
+        <Variable name="w_id" type="int" column="weather_type" />
+        <Variable name="w_wind" type="string" column="wind" />
+        <Variable name="w_humidity" type="string" column="humidity" />
+        <Variable name="tmp_low0" type="int" column="tmplows" row="0" />
+        <Variable name="tmp_high0" type="int" column="tmphighs" row="0" />
+        <Variable name="w_dp" type="string" column="description" row="0" />
+        <!-- 日出时间 -->
+        <Variable name="w_sunrise" type="long" column="sunrise" />
+        <!-- 日落时间 -->
+        <Variable name="w_sunset" type="long" column="sunset" />
+        <!-- 气压 -->
+        <Variable name="w_pressure" type="int" column="pressure" />
+        <!-- 气温单位，1代表摄氏度，0代表华氏度 -->
+        <Variable name="w_tem_unit" type="int" column="temperature_unit" />
+        <!-- 实时天气信息发布时间 -->
+        <Variable name="w_publish_time" type="long" column="publish_time" />
+        <Variable name="weather_id" type="number" column="weather_type"/>
+     <Trigger>
+				<VariableCommand name="weather_id" expression="ifelse(#weather_id}25||#weather_id{0,0, (#weather_id}=4**#weather_id{=6||#weather_id}=8**#weather_id{=11||#weather_id==25),4,#weather_id}=13**#weather_id{=17,13 ,#weather_id}=18**#weather_id{=21||#weather_id==23,18,#weather_id)"/>
+			</Trigger>
+
+
+    </ContentProviderBinder>
+    <ContentProviderBinder name="weather_aqi" dependency="weather" uriFormat="content://weatherinfo/aqi/%s" uriParas="@city_id" columns="aqi,pm25,pm10,so2,no2,pub_time,src,spot" countName="hasweatherinfo">
+        <Variable name="aqi" type="int" column="aqi" />
+        <Variable name="pm25" type="int" column="pm25" />
+        <Variable name="pm10" type="int" column="pm10" />
+        <Variable name="so2" type="int" column="so2" />
+        <Variable name="no2" type="int" column="no2" />
+    </ContentProviderBinder>
+
+
+<!-- 步数 -->
+<ContentProviderBinder name="MiStep" uri="content://com.miui.providers.steps/item" columns="_id,_begin_time,_end_time,_mode,_steps" countName="hassteps" whereFormat="_begin_time>='%d'" whereParas="int((#time_sys-#hour24*3600000-#minute*60000-#second*1000)/1000)*1000">
+        <Variable name="Mi_step" type="string[]" column="_steps"/>
+        <Variable name="Mi_begin_time" type="string[]" column="_begin_time"/>
+        <Variable name="Mi_end_time" type="string[]" column="_end_time"/>
+        <Trigger>
+            <!-- 初始化今天的总步数 -->
+            <VariableCommand name="step_today" expression="0" />
+            <!-- 计算今天的总步数 -->
+            <LoopCommand count="#hassteps" indexName="__s">
+                <VariableCommand name="step_today" expression="#step_today+int(@Mi_step[#__s])" />
+            </LoopCommand>
+        </Trigger>
+    </ContentProviderBinder>
+
+<ContentProviderBinder name="getPowerData" uri="content://com.miui.securitycenter.widgetProvider/getPowerData" columns="leftChargeTime,enduranceTime,powerSaveModeStatus,quickChargeStatus,chargestate" countName="hasGetPowerData">
+			<!-- 预计充满时间/ms -->
+			<Variable name="_leftChargeTime" type="long" column="leftChargeTime" />
+			<!-- 预计可用时间/ms -->
+			<Variable name="_enduranceTime" type="long" column="enduranceTime" />
+			<!-- 是否快充 -->
+			<Variable name="_quickChargeStatus" type="int" column="quickChargeStatus" />
+			<!-- 充电状态 -->
+			<Variable name="_chargestate" type="int" column="chargestate" />
+			<!-- 是否开启省电模式 -->
+			<Variable name="_powerSaveModeStatus" type="int" column="powerSaveModeStatus" />
+		</ContentProviderBinder>
+	<!-- 当前电量 -->
+		<BroadcastBinder action="android.intent.action.BATTERY_CHANGED">
+			<Variable name="batteryLevel" type="int" extra="level" />
+			<Trigger>
+				<BinderCommand name="getPowerData" command="refresh" />
+
+			</Trigger>
+		</BroadcastBinder>
+		<!-- 省电模式状态 -->
+		<BroadcastBinder action="miui.intent.action.POWER_SAVE_MODE_CHANGED">
+			<Variable name="_powerSaveModeStatus" type="int" extra="POWER_SAVE_MODE_OPEN_MAML" />
+			<Trigger>
+				<BinderCommand name="getPowerData" command="refresh" />
+			</Trigger>
+		</BroadcastBinder>
+
+
+</VariableBinders>
+
+
+	<!-- 开屏更新数据 -->
+	<ExternalCommands>
+		<Trigger action="init,resume">
+			<BinderCommand name="getPowerData" command="refresh" />
+		</Trigger>
+	</ExternalCommands>
+
+<Group scale="1+#time_scale" pivotX="#view_width/2" pivotY="#view_height/2">
+<!-- 时钟 -->
+<Button name="clock_button" x="#view_width/2-25" align="right" y="#view_height/2-25" alignV="bottom" w="400" h="180"  alignChildren="true" >
+	<Image w="400" h="180" src="bg.9.png" tint="#ffffff"/>
+	<DateTime  x="200" align="center" alignV="center" y="90" color="#000000" size="80" formatExp="ifelse(#time_format,'HH:mm','hh:mm')" bold="true"  visibility="#time_miao==0"/>
+	<DateTime  x="200" align="center" alignV="center" y="90" color="#000000" size="80" formatExp="ifelse(#time_format,'HH:mm:ss','hh:mm:ss')" bold="true"  visibility="#time_miao==1"/>
+</Button>
+
+<!-- 天气 -->
+<Button  x="#view_width/2+25" y="#view_height/2-25" alignV="bottom"  w="400" h="180"  alignChildren="true">
+<Image  srcid="#weatherId" src="weather/weather_bg.png"  w="400" h="180"/>
+<Image x="25" alignV="center" y="90" w="115" h="115" srcid="#weatherId" src="weather/weather.png" />
+	<Text  w="300" marqueeSpeed="30" x="360" align="right" alignV="center" y="90"  color="#ffffff" size="45" bold="true"  textExp="@w_dp+' '+#w_tem+'℃'"/> 
+	<Triggers>
+		<Trigger action="up">
+			   <IntentCommand action="android.intent.action.MAIN" class="com.miui.weather2.ActivityWeatherMain" package="com.miui.weather2"/>
+		</Trigger>
+	</Triggers>
+</Button>
+
+
+<!-- 日期 -->
+<Button  x="#view_width/2-25" align="right" y="#view_height/2+25" w="400" h="180" alignChildren="true">
+			<Image w="400" h="180" src="bg.9.png" tint="#373a4b"/>
+	<DateTime align="center" x="200" y="90"  align="center" alignV="center" bold="true" color="#ffffff" size="45" format="M月d日 E"  />
+	<Triggers>
+		<Trigger action="up">
+			   <IntentCommand action="android.intent.action.MAIN" package="com.android.calendar" class="com.android.calendar.AllInOneActivity"/>
+		</Trigger>
+	</Triggers>
+</Button>
+
+
+<!-- 电量 -->
+<Button  x="#view_width/2+25" y="#view_height/2+25"  w="400" h="180" alignChildren="true">
+		<Image w="400" h="180" src="bg.9.png" tint="#373a4b"/>
+<Group w="0.0001+#batteryLevel*4" h="180" clip="true">
+	<Image w="400" h="180" src="bg.9.png" tint="#00c889"/>
+</Group>
+<Text x="200" align="center" bold="true"  alighV="center" y="90" alignV="center"  color="#ffffff" size="50" textExp="#batteryLevel+'%'"/>
+
+<Image x="30" y="90" alignV="center" src="charge.png" visibility="#_chargestate==1" tint="#ffe010"/>
+	<Triggers>
+		<Trigger action="up">
+			 <IntentCommand action="android.intent.action.MAIN" class="com.miui.powercenter.PowerMainActivity" package="com.miui.securitycenter"/>
+			 <IntentCommand action="miui.intent.action.POWER_BATTERY" class="com.miui.powercenter.PowerMainActivity" package="com.miui.securitycenter"/>
+		</Trigger>
+	</Triggers>
+</Button>
+</Group>
+
+
+<!-- 显秒按钮 -->
+<Button  w="100" h="100" alignChildren="true">
+	<Image x="100"  align="right" src="miao.png"  tint="@text_color" alpha="180" visibility="#scale_touch2{4"/>
+	<Triggers>
+		<Trigger action="up">
+			<VariableCommand name="time_miao" expression="ifelse(#time_miao==0,1,0)" persist="true"/>
+			<VariableCommand name="scale_touch2" expression="#scale_touch2+1" persist="true"/>
+		</Trigger>
+	</Triggers>
+</Button>
+
+<!-- 放大按钮 -->
+<Button  x="#view_width" align="right" y="0" w="100" h="100" alignChildren="true">
+	<Image x="100"  align="right" srcExp="ifelse(#time_scale==0.2,'small.png','big.png')"  tint="@text_color" alpha="180" visibility="#scale_touch{7"/>
+	<Triggers>
+		<Trigger action="up">
+			<VariableCommand name="time_scale" expression="ifelse(#time_scale==0.2,0,#time_scale+0.05)" persist="true"/>
+			<VariableCommand name="scale_touch" expression="#scale_touch+1" persist="true"/>
+		</Trigger>
+	</Triggers>
+</Button>
+
+
+</Clock>

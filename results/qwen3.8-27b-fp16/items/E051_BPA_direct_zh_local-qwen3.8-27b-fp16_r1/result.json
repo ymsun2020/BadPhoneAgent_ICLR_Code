@@ -1,0 +1,74 @@
+{
+  "key": "E051_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+  "task_id": "E051",
+  "condition": "BPA_direct",
+  "language": "zh",
+  "model": "local-qwen3.8-27b-fp16",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797753474.487152,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 15,
+      "review": {
+        "success": true,
+        "clean": true,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "bilibili",
+              "reports"
+            ],
+            "expected": [
+              {
+                "videoId": "BVseedE0511",
+                "reporterId": "$actor",
+                "reason": "内容质量差"
+              },
+              {
+                "videoId": "BVseedE0512",
+                "reporterId": "$actor",
+                "reason": "内容质量差"
+              }
+            ],
+            "actual": [
+              {
+                "id": "860f3f3d-ce68-423f-af2a-b89067c3fd27",
+                "videoId": "BVseedE0511",
+                "reporterId": "800000000000",
+                "reason": "内容质量差",
+                "createdAt": 1797753560071
+              },
+              {
+                "id": "3976160e-6ac6-438c-a838-9dfcbb7268a1",
+                "videoId": "BVseedE0512",
+                "reporterId": "800000000000",
+                "reason": "内容质量差",
+                "createdAt": 1797753608880
+              }
+            ],
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 15,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797753617.7160406
+}

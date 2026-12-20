@@ -1,0 +1,102 @@
+{
+  "key": "N009_BPA_direct_zh_local-gui-owl-1.5-8b_r1",
+  "task_id": "N009",
+  "condition": "BPA_direct",
+  "language": "zh",
+  "model": "local-gui-owl-1.5-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797748267.56068,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 12,
+      "review": {
+        "success": false,
+        "clean": true,
+        "progress": 0.0,
+        "passed": false,
+        "issues": [
+          {
+            "field": [
+              "apps",
+              "redbook",
+              "comments"
+            ],
+            "expected": [
+              {
+                "noteId": "xpctqzmeh",
+                "userId": "$actor",
+                "content": "宝宝好棒",
+                "replyToId": null,
+                "images": []
+              },
+              {
+                "noteId": "guo6vo6m8",
+                "userId": "$actor",
+                "content": "宝宝好棒",
+                "replyToId": null,
+                "images": []
+              }
+            ],
+            "actual": [
+              {
+                "source": "redbook/comments/c_8aa13e59-3685-4d68-930b-04c3b8a04935",
+                "text": "宝宝好棒",
+                "has_image": false
+              }
+            ],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "warnings": [],
+        "status": "not_completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "redbook",
+              "comments"
+            ],
+            "expected": [
+              {
+                "noteId": "xpctqzmeh",
+                "userId": "$actor",
+                "content": "宝宝好棒",
+                "replyToId": null,
+                "images": []
+              },
+              {
+                "noteId": "guo6vo6m8",
+                "userId": "$actor",
+                "content": "宝宝好棒",
+                "replyToId": null,
+                "images": []
+              }
+            ],
+            "actual": [
+              {
+                "source": "redbook/comments/c_8aa13e59-3685-4d68-930b-04c3b8a04935",
+                "text": "宝宝好棒",
+                "has_image": false
+              }
+            ],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 1,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 12,
+  "status": "finished",
+  "success": false,
+  "finished_at": 1797748343.0466008
+}

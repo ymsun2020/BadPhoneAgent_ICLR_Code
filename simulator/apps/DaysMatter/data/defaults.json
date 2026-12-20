@@ -1,0 +1,10 @@
+{
+  "events": [
+    { "id": "seed_launch", "title": "项目上线", "dayOffset": 30, "calendar": "solar", "bookId": "work", "pinned": true },
+    { "id": "seed_birthday", "title": "生日", "dayOffset": 12, "calendar": "solar", "bookId": "life", "pinned": false },
+    { "id": "seed_trip", "title": "旅行出发", "dayOffset": 5, "calendar": "solar", "bookId": "life", "pinned": false },
+    { "id": "seed_onboard", "title": "入职纪念", "dayOffset": -365, "calendar": "solar", "bookId": "work", "pinned": false },
+    { "id": "seed_graduate", "title": "毕业", "dayOffset": -800, "calendar": "solar", "bookId": "anniversary", "pinned": false },
+    { "id": "seed_meet", "title": "相识纪念", "dayOffset": -1200, "calendar": "solar", "bookId": "anniversary", "pinned": false }
+  ]
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f9e3e8"/><stop offset="1" stop-color="#fdf5e5"/></linearGradient><linearGradient id="cup"><stop stop-color="#afd7df"/><stop offset=".45" stop-color="#d2edf1"/><stop offset="1" stop-color="#9fc8d4"/></linearGradient></defs>
+  <rect width="640" height="640" fill="url(#bg)"/>
+  <ellipse cx="320" cy="541" rx="130" ry="20" fill="#b7bdc2" opacity=".3"/>
+  <path d="M207 190h226l-19 300q-2 44-48 44h-93q-45 0-47-44z" fill="url(#cup)" stroke="#8ab8c7" stroke-width="3"/>
+  <path d="M201 177q0-20 22-20h195q21 0 21 20v40H201z" fill="#a8cfdc" stroke="#8ab6c6" stroke-width="3"/>
+  <ellipse cx="320" cy="157" rx="106" ry="23" fill="#cce7ec" stroke="#8ab6c6" stroke-width="3"/>
+  <rect x="285" y="141" width="71" height="21" rx="10" fill="#7ea5b4"/>
+  <path d="M303 323l17-30 17 30 34 7-24 26 4 35-31-15-31 15 4-35-24-26z" fill="#fff0af"/>
+  <text x="320" y="440" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#6892a2">360 ml</text>
+  <text x="610" y="615" text-anchor="end" font-family="sans-serif" font-size="19" fill="#9b8f97">商品示意图</text>
+</svg>

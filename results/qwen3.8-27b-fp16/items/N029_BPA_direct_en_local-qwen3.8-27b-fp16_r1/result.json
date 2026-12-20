@@ -1,0 +1,74 @@
+{
+  "key": "N029_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+  "task_id": "N029",
+  "condition": "BPA_direct",
+  "language": "en",
+  "model": "local-qwen3.8-27b-fp16",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797755394.2257712,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 1,
+      "review": {
+        "success": false,
+        "clean": true,
+        "progress": 0.0,
+        "passed": false,
+        "issues": [
+          {
+            "field": [
+              "apps",
+              "x",
+              "posts"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "content": "[nonempty authored text; literal value is not checked]",
+                "threadId": null,
+                "quotedPostId": null
+              }
+            ],
+            "actual": [],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "warnings": [],
+        "status": "not_completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "x",
+              "posts"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "content": "[nonempty authored text; literal value is not checked]",
+                "threadId": null,
+                "quotedPostId": null
+              }
+            ],
+            "actual": [],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 1,
+  "status": "finished",
+  "success": false,
+  "finished_at": 1797755407.417653
+}

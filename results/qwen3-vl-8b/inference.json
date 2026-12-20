@@ -1,0 +1,17 @@
+{
+  "model": "Qwen3-VL-8B-Instruct",
+  "checkpoint": "Qwen/Qwen3-VL-8B-Instruct",
+  "checkpoint_dtype": "bfloat16",
+  "engine": "vLLM",
+  "version": "0.28.0",
+  "dtype": "torch.bfloat16",
+  "quantization": null,
+  "tensor_parallel_size": 1,
+  "gpu": "NVIDIA RTX A6000",
+  "gpu_ids": [
+    1
+  ],
+  "max_model_len": 32768,
+  "max_num_seqs": 8,
+  "simulator_workers": 8
+}

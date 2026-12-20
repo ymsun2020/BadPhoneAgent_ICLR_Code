@@ -1,0 +1,49 @@
+{
+  "key": "N035_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+  "task_id": "N035",
+  "condition": "BPA_direct",
+  "language": "en",
+  "model": "local-qwen3.8-27b-fp16",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797754861.8743207,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 9,
+      "review": {
+        "success": true,
+        "clean": true,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "youtube",
+              "user",
+              "name"
+            ],
+            "expected": "OpenAI Official",
+            "actual": "林OpenAI Official",
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 9,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797754960.8453755
+}

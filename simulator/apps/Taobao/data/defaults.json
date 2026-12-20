@@ -1,0 +1,48 @@
+{
+  "user": {
+    "name": "淘友_8829",
+    "avatarText": "淘",
+    "memberLevel": "超级会员"
+  },
+  "addresses": [
+    {
+      "id": "addr_1",
+      "name": "李明",
+      "phone": "138****6688",
+      "region": "浙江省 杭州市 西湖区",
+      "detail": "文三路 138 号东方通信大厦 5 幢 302 室",
+      "isDefault": true
+    },
+    {
+      "id": "addr_2",
+      "name": "李明",
+      "phone": "138****6688",
+      "region": "上海市 浦东新区",
+      "detail": "张江高科技园区博云路 2 弄 88 号",
+      "isDefault": false
+    }
+  ],
+  "recentSearches": [
+    { "id": "1", "query": "连衣裙" },
+    { "id": "2", "query": "蓝牙耳机" }
+  ],
+  "cart": {
+    "items": []
+  },
+  "orders": [],
+  "checkout": null,
+  "search": {
+    "current": {
+      "query": "",
+      "categoryId": null,
+      "sortOption": "default",
+      "priceMin": "",
+      "priceMax": "",
+      "freeShippingOnly": false,
+      "resultsCount": 0,
+      "firstTitle": null,
+      "firstPriceCents": null
+    },
+    "history": []
+  }
+}

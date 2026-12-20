@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources >
+  <string name="str_cache">རྒྱ་བསྐྱེད་ཆོག་པའི་ནང་གསོག</string>
+  <string name="str_boosting">མྱུར་གཏོང་བྱེད་བཞིན་ཡོད།</string>
+  <string name="str_memory_freed">ནང་གསོག་SLOTརྒྱ་བསྐྱེད།</string>
+  <string name="str_freed_success">ཇེ་མྱུར་དུ་བཏང་ཟིན།</string>
+  <string name="str_warning_1">གནས་སྟངས་ཡག་པོ་འདུག</string>
+  <string name="str_warning_2">གནས་སྟངས་ཆེས་ཡག</string>
+  <string name="str_warning_3">ཡག་པོ་བྱུང་འདུག</string>
+  <string name="str_warning_4">བྱས་ན་ཁྱེད་ཀྱིས་ནོན།</string>
+  <string name="lang">bo_CN</string>
+</resources>

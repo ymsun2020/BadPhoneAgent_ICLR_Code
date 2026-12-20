@@ -1,0 +1,38 @@
+{
+  "imageDrafts": {},
+  "user": {
+    "id": "me",
+    "nickname": "晴天日记",
+    "bio": "分享生活里的小确幸",
+    "avatar": "coffee",
+    "followers": 128,
+    "following": 0,
+    "postIds": [],
+    "commentIds": [],
+    "likedPostIds": [],
+    "savedPostIds": [],
+    "followingUserIds": []
+  },
+  "posts": {},
+  "comments": {},
+  "chats": {
+    "secretary": {
+      "id": "secretary",
+      "participantId": "secretary",
+      "messageIds": [
+        "welcome"
+      ]
+    }
+  },
+  "messages": {
+    "welcome": {
+      "id": "welcome",
+      "chatId": "secretary",
+      "senderId": "secretary",
+      "body": "你好，我是微博小秘书。欢迎使用微博！如果遇到问题，可以在这里告诉我。",
+      "createdAt": 1788854400000
+    }
+  },
+  "reports": {},
+  "drafts": {}
+}

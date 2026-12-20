@@ -1,0 +1,3 @@
+import officialLauncherIcon from './assets/launcher-official.png';
+import type { AppManifest } from '@/os/types/manifest';
+export const manifest: AppManifest = {id:'kuaishou',packageName:'com.smile.gifmaker',displayName:'快手',displayNameEn:'Kuaishou',aliases:['kuaishou','com.smile.gifmaker'],version:'14.8.20.50289',versionCode:1,type:'plugin',icon: officialLauncherIcon, iconThemePolicy: 'brand',iconBackground:'#ff5000',designViewportWidth:412,theme:{colors:{primary:'#ff5000',primaryDark:'#ff5000',background:'#ffffff',surface:'#f5f6f8',textPrimary:'#171717',textSecondary:'#777777',border:'#eeeeee',statusBarForeground:'dark',navigationBarForeground:'dark'}}};

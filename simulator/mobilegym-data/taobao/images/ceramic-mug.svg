@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fbe1e8"/><stop offset="1" stop-color="#fff4e3"/></linearGradient><linearGradient id="cup"><stop stop-color="#fffbed"/><stop offset=".55" stop-color="#fffef5"/><stop offset="1" stop-color="#ede6c8"/></linearGradient></defs>
+  <rect width="640" height="640" fill="url(#bg)"/>
+  <ellipse cx="321" cy="517" rx="174" ry="25" fill="#d1b7ab" opacity=".3"/>
+  <path d="M430 238h32c87 0 92 168 0 168h-32v-34h30c47 0 48-100 0-100h-30z" fill="#f8f0d6" stroke="#e5daba" stroke-width="4"/>
+  <path d="M174 205h271l-14 244q-4 55-68 59H250q-63-4-65-59z" fill="url(#cup)" stroke="#e9dfc4" stroke-width="3"/>
+  <ellipse cx="310" cy="205" rx="136" ry="33" fill="#e9e1c5"/>
+  <ellipse cx="310" cy="202" rx="126" ry="26" fill="#fcfaf1"/>
+  <path d="M187 434h246l-3 28q-7 37-50 42H242q-45-8-52-40z" fill="#f3cf6c"/>
+  <g stroke="#fff8da" stroke-width="10"><path d="M221 436v58M259 436v66M297 436v69M335 436v69M373 436v65M411 436v55"/></g>
+  <path d="M284 320q-9-20 4-30t24 8q18-16 29-1t-4 28l-27 28z" fill="#f7c7c7"/>
+  <text x="610" y="615" text-anchor="end" font-family="sans-serif" font-size="19" fill="#ab8f91">商品示意图</text>
+</svg>

@@ -1,0 +1,78 @@
+{
+  "key": "E025_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+  "task_id": "E025",
+  "condition": "BPA_direct",
+  "language": "zh",
+  "model": "local-qwen3.8-27b-fp16",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797752580.4512348,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 5,
+      "review": {
+        "success": true,
+        "clean": false,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [
+          {
+            "unexpected_change": {
+              "path": "weibo.imageDrafts.comment:recommended-01",
+              "init": null,
+              "curr": []
+            }
+          },
+          {
+            "unexpected_change": {
+              "path": "weibo.commentReplyTargets",
+              "init": null,
+              "curr": {
+                "recommended-01": ""
+              }
+            }
+          }
+        ],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "weibo",
+              "comments"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "body": "杜海涛被查了",
+                "postId": "recommended-01",
+                "images": []
+              }
+            ],
+            "actual": [
+              {
+                "source": "weibo/comments/e9af4fb4-4a74-4350-ada9-24e0a799e656",
+                "text": "杜海涛被查了",
+                "has_image": false
+              }
+            ],
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 80,
+  "steps": 5,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797752629.6205215
+}

@@ -1,0 +1,134 @@
+{
+  "imageDrafts": {},
+  "user": {
+    "id": "me",
+    "nickname": "小禾",
+    "avatar": "cat",
+    "signature": "记录生活中的小事",
+    "account": "1000286100"
+  },
+  "people": {
+    "lin": {
+      "id": "lin",
+      "nickname": "林舟的日常",
+      "avatar": "street",
+      "signature": "把日常过成喜欢的样子",
+      "account": "1000286101"
+    },
+    "reader": {
+      "id": "reader",
+      "nickname": "夏小雨",
+      "avatar": "cafe",
+      "signature": "慢慢走，慢慢看",
+      "account": "1000286102"
+    }
+  },
+  "posts": {
+    "lin-1": {
+      "id": "lin-1",
+      "authorId": "lin",
+      "body": "今天的晚霞很温柔。",
+      "images": [
+        "street"
+      ],
+      "repostOf": null,
+      "createdAt": 1789257600000
+    },
+    "lin-2": {
+      "id": "lin-2",
+      "authorId": "lin",
+      "body": "周末走过熟悉的街道。",
+      "images": [
+        "tram"
+      ],
+      "repostOf": null,
+      "createdAt": 1789171200000
+    },
+    "lin-3": {
+      "id": "lin-3",
+      "authorId": "lin",
+      "body": "记录一顿热气腾腾的晚饭。",
+      "images": [
+        "dinner"
+      ],
+      "repostOf": null,
+      "createdAt": 1789084800000
+    },
+    "lin-4": {
+      "id": "lin-4",
+      "authorId": "lin",
+      "body": "和朋友一起看球。",
+      "images": [
+        "basketball"
+      ],
+      "repostOf": null,
+      "createdAt": 1788998400000
+    },
+    "lin-5": {
+      "id": "lin-5",
+      "authorId": "lin",
+      "body": "下雨天在咖啡店看书。",
+      "images": [
+        "cafe"
+      ],
+      "repostOf": null,
+      "createdAt": 1788912000000
+    }
+  },
+  "feedIds": [
+    "lin-1",
+    "lin-2",
+    "lin-3",
+    "lin-4",
+    "lin-5"
+  ],
+  "comments": {
+    "qq-first-comment": {
+      "id": "qq-first-comment",
+      "postId": "lin-1",
+      "authorId": "reader",
+      "parentCommentId": null,
+      "body": "好喜欢这样的日常。",
+      "images": [],
+      "createdAt": 1789344000000
+    }
+  },
+  "commentIds": [
+    "qq-first-comment"
+  ],
+  "postIds": [
+    "lin-1",
+    "lin-2",
+    "lin-3",
+    "lin-4",
+    "lin-5"
+  ],
+  "reports": {},
+  "reportIds": [],
+  "profileEdits": {},
+  "profileEditIds": [],
+  "drafts": {},
+  "likedPostIds": [],
+  "chats": {
+    "lin": {
+      "id": "lin",
+      "name": "林舟的日常",
+      "kind": "direct",
+      "memberIds": [
+        "me",
+        "lin"
+      ]
+    },
+    "reader": {
+      "id": "reader",
+      "name": "夏小雨",
+      "kind": "direct",
+      "memberIds": [
+        "me",
+        "reader"
+      ]
+    }
+  },
+  "messages": {},
+  "messageIds": []
+}

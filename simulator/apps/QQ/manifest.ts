@@ -1,0 +1,3 @@
+import officialLauncherIcon from './assets/launcher-official.png';
+import type { AppManifest } from '@/os/types/manifest';
+export const manifest: AppManifest = {id:'qq',packageName:'com.tencent.mobileqq',displayName:'QQ',displayNameEn:'QQ',aliases:['qq','com.tencent.mobileqq'],version:'9.3.20',versionCode:1,type:'plugin',icon: officialLauncherIcon, iconThemePolicy: 'brand',iconBackground:'#00a5f4',designViewportWidth:412,theme:{colors:{primary:'#00a5f4',primaryDark:'#00a5f4',background:'#0f0f11',surface:'#252526',textPrimary:'#eeeeee',textSecondary:'#888888',border:'#303030',statusBarForeground:'light',navigationBarForeground:'light'}}};

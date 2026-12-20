@@ -1,0 +1,37 @@
+{
+  "users": {
+    "maya": {
+      "id": "maya",
+      "username": "maya.wanders",
+      "name": "Maya Chen",
+      "bio": "Small moments, big cities.",
+      "avatar": "street"
+    },
+    "leo": {
+      "id": "leo",
+      "username": "leo.afterhours",
+      "name": "Leo Park",
+      "bio": "Coffee, light & slow weekends.",
+      "avatar": "cafe"
+    },
+    "nina": {
+      "id": "nina",
+      "username": "nina.frames",
+      "name": "Nina Reed",
+      "bio": "Collecting everyday stories.",
+      "avatar": "cat"
+    }
+  },
+  "homePostIds": [
+    "ig-post-01",
+    "ig-post-02",
+    "ig-post-03",
+    "ig-post-04",
+    "ig-post-05",
+    "ig-post-06"
+  ],
+  "reelPostIds": [
+    "ig-reel-01",
+    "ig-reel-02"
+  ]
+}

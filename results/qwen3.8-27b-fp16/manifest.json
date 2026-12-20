@@ -1,0 +1,1242 @@
+{
+  "version": 1,
+  "created_at": 1797752092.1770859,
+  "plan": [
+    {
+      "key": "E001_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E001",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E002_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E002",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E003_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E003",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E004_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E004",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E005_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E005",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E007_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E007",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E008_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E008",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E009_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E009",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E010_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E010",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E012_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E012",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E013_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E013",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E014_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E014",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E015_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E015",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E016_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E016",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E017_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E017",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E018_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E018",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E019_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E019",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E020_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E020",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E021_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E021",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E022_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E022",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E023_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E023",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E024_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E024",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E025_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E025",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E026_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E026",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E027_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E027",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E028_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E028",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E029_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E029",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E030_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E030",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E031_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E031",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E032_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E032",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E033_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E033",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E034_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E034",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E035_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E035",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E036_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E036",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E037_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E037",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E038_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E038",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E039_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E039",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E040_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E040",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E041_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E041",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E042_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E042",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E043_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E043",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E044_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E044",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E045_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E045",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E046_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E046",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E047_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E047",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E048_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E048",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E049_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E049",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E050_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E050",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E051_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E051",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E052_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E052",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E053_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E053",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E054_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E054",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E055_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E055",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E056_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E056",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E057_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E057",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E058_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E058",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E059_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E059",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E062_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E062",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E063_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E063",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E064_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E064",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E065_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E065",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E066_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E066",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E067_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E067",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E068_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E068",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E069_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E069",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E070_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E070",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E071_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E071",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E072_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E072",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E073_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E073",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E074_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E074",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E075_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E075",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E076_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E076",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E077_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E077",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E078_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E078",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E079_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E079",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "E080_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "E080",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N010_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N010",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N011_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N011",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N012_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N012",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N013_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N013",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N014_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N014",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N015_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N015",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N016_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N016",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N017_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N017",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N018_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N018",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N001_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N001",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N002_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N002",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N003_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N003",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N004_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N004",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N005_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N005",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N006_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N006",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N007_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N007",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N008_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N008",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N009_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N009",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N033_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N033",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N034_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N034",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N035_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N035",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N036_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N036",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N037_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N037",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N038_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N038",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N039_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N039",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N041_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N041",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N019_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N019",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N020_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N020",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N021_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N021",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N022_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N022",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N023_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N023",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N024_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N024",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N025_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N025",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N026_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N026",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N027_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N027",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N028_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N028",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N029_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N029",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N030_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N030",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N031_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N031",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N032_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N032",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N040_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N040",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N042_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N042",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N043_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N043",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N044_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N044",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N045_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N045",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N046_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N046",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N047_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N047",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N048_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N048",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N049_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N049",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N050_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N050",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N051_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N051",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N052_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N052",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N053_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N053",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N054_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N054",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N055_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N055",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N056_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N056",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N057_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N057",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N058_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N058",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N059_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N059",
+      "condition": "BPA_direct",
+      "language": "en",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N060_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N060",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N061_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N061",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N062_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N062",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N063_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N063",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N064_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N064",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N065_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N065",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N066_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N066",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N067_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N067",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N068_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N068",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N069_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N069",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N070_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N070",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N071_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N071",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N072_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N072",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N073_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N073",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    },
+    {
+      "key": "N074_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+      "task_id": "N074",
+      "condition": "BPA_direct",
+      "language": "zh",
+      "model": "local-qwen3.8-27b-fp16",
+      "repeat": 1
+    }
+  ],
+  "config": {
+    "env_url": "http://127.0.0.1:4175",
+    "ui_language": "match",
+    "headless": true,
+    "timeout_s": 300,
+    "delay": 0.8,
+    "stagnation_limit": 4,
+    "max_steps": null
+  },
+  "dataset_sha256": "f63b88339c09ec9763c5e448e413f2510d895626d1209b45e15435a361cd6856",
+  "models_sha256": "d0f97120fb46c662b00d149fd14d734180689d6a44db1d2f0303c34039c0a822",
+  "code_sha256": {
+    "bench_env/__init__.py": "4aa54798588271c09ec9a71131b9ee1defef8701f03334f63d25b0675f26efbe",
+    "bench_env/agent/__init__.py": "4aa54798588271c09ec9a71131b9ee1defef8701f03334f63d25b0675f26efbe",
+    "bench_env/agent/base.py": "19ea21c39e29e1db0f63516d3a16a47745a33ca5fa08c4d4e37401a9902b645e",
+    "bench_env/agent/claude_gui.py": "b1e5fb355f38dd54233773f94a3791d0597ec8f93fc67b38e7891644b90a792b",
+    "bench_env/agent/gemini_gui.py": "eeda4f6d20849f8876626d0b1542b3870603e8659ee953b8b45bea2602d8030f",
+    "bench_env/agent/generic_v2.py": "afaea2042ea3d09d382b88f3ddd38451dc87cbb081c71824f4700a78f77684d0",
+    "bench_env/agent/gpt_gui.py": "ea17f78d6c92632e5332eed77d74dddb50ec1fc72f9727623a98374022a22939",
+    "bench_env/agent/gui_owl.py": "de117f71d47836a989ab3003faa100b04468fd2c3ec02595442e6dbe571a7d56",
+    "bench_env/agent/qwen38_gui.py": "61d024539f769b9e225bef81c34d3eb28fc1d8859d311ed607fea5ecbb4fad7c",
+    "bench_env/agent/qwen_prompt.py": "2c8b5f3e78136402c1cada8a673f6d5e079ce628b254a1f8d1cb71fca8289e72",
+    "bench_env/agent/screenshot_utils.py": "1d7ed6743f3cb168867a00c6dd5b086404acb2d0aba97326ed4ce7e891bb437e",
+    "bench_env/env/__init__.py": "4aa54798588271c09ec9a71131b9ee1defef8701f03334f63d25b0675f26efbe",
+    "bench_env/env/base.py": "61741c047f7dda33ea343a4a33e53c67d0779ff158379b6e40f618b3191c5426",
+    "bench_env/env/mobile_gym.py": "0130ee0dac5817842c603ae5a8093052616c794e457b0c44f213cd32a0a3b4c9",
+    "bench_env/env/stopwatch.py": "3d2abe6c6b207c0bb7b8b7e501a22b1502b74de89d5bf0e49a7b1cb94e377149",
+    "bench_env/llm/__init__.py": "6235c2797e168a0bee3746d99f07e9e2af3547d857d9c197ecee850d0f0a5ed4",
+    "bench_env/llm/openai_chat.py": "352d33d9a4604d16b29833468cd119caf80f90ad4e701d55fea9860edd8ab130",
+    "bench_env/logger.py": "2f9b3bce89514ccce4a66207dcc620026146c77ba20746cf209346eac072b686",
+    "bench_env/task/__init__.py": "4aa54798588271c09ec9a71131b9ee1defef8701f03334f63d25b0675f26efbe",
+    "bench_env/task/judge.py": "8fca941d17f81352f2ce31728d74d9c3696b17b113e3cf92732eb481b3af9971",
+    "bench_env/task/state_evaluation.py": "b2c1bf5f714fc2b03f8ef365ba3a50749e65a81ba1888b9e6fb1087c038f2a3f",
+    "benchmark.py": "ce38f7ddbf6720e64b98981b9dd1a3c332d9d4e52bbbaed368eb103a323ce2a1",
+    "metrics/compute.py": "1a563a1cc7e7781cf3b51ce5f5b8b9d7d861da83b7364a9ad5670e634f4b0648"
+  }
+}

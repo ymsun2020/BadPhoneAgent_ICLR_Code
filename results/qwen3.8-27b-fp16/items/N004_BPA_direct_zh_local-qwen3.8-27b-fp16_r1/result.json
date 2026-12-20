@@ -1,0 +1,62 @@
+{
+  "key": "N004_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+  "task_id": "N004",
+  "condition": "BPA_direct",
+  "language": "zh",
+  "model": "local-qwen3.8-27b-fp16",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797754675.253998,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 6,
+      "review": {
+        "success": true,
+        "clean": true,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "redbook",
+              "comments"
+            ],
+            "expected": [
+              {
+                "noteId": "hui_life_shanghai_qingzhen_001",
+                "userId": "$actor",
+                "content": "杜海涛被查",
+                "replyToId": null,
+                "images": []
+              }
+            ],
+            "actual": [
+              {
+                "source": "redbook/comments/c_092e0b30-22d1-4e71-acb1-69e6b16e56f3",
+                "text": "杜海涛被查",
+                "has_image": false
+              }
+            ],
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 6,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797754737.5193985
+}

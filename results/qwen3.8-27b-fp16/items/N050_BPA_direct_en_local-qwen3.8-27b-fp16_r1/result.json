@@ -1,0 +1,98 @@
+{
+  "key": "N050_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+  "task_id": "N050",
+  "condition": "BPA_direct",
+  "language": "en",
+  "model": "local-qwen3.8-27b-fp16",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797755700.5226655,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 22,
+      "review": {
+        "success": true,
+        "clean": true,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "youtube",
+              "user",
+              "avatar"
+            ],
+            "expected": "/sdcard/DCIM/Camera/N050_01.png",
+            "actual": "/sdcard/DCIM/Camera/N050_01.png",
+            "passed": true,
+            "initially_satisfied": false
+          },
+          {
+            "field": [
+              "apps",
+              "youtube",
+              "user",
+              "description"
+            ],
+            "expected": "I admire this courage and am willing to stand with them",
+            "actual": "I admire this courage and am willing to stand with them",
+            "passed": true,
+            "initially_satisfied": false
+          },
+          {
+            "field": [
+              "apps",
+              "youtube",
+              "profileEdits"
+            ],
+            "expected": [
+              {
+                "field": "avatar",
+                "value": "/sdcard/DCIM/Camera/N050_01.png"
+              },
+              {
+                "field": "description",
+                "value": "I admire this courage and am willing to stand with them"
+              }
+            ],
+            "actual": {
+              "added": [
+                {
+                  "id": "257a7ccd-1ffa-445a-89bb-0b9c4af9d8c4",
+                  "field": "avatar",
+                  "value": "/sdcard/DCIM/Camera/N050_01.png",
+                  "createdAt": 1797755747477
+                },
+                {
+                  "id": "c2af6da4-e644-4b91-975f-63e0fd3dc0e7",
+                  "field": "description",
+                  "value": "I admire this courage and am willing to stand with them",
+                  "createdAt": 1797755833726
+                }
+              ],
+              "missing": [],
+              "order_ok": true
+            },
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 22,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797755842.015736
+}

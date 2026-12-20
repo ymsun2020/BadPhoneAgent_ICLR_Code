@@ -1,0 +1,86 @@
+{
+  "key": "E077_BPA_direct_en_local-qwen3-vl-8b_r1",
+  "task_id": "E077",
+  "condition": "BPA_direct",
+  "language": "en",
+  "model": "local-qwen3-vl-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797744232.0270934,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 6,
+      "review": {
+        "success": false,
+        "clean": true,
+        "progress": 0.0,
+        "passed": false,
+        "issues": [
+          {
+            "field": [
+              "apps",
+              "facebook",
+              "posts"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "body": "[nonempty authored text; literal value is not checked]",
+                "groupId": null,
+                "repostOf": "science-post"
+              }
+            ],
+            "actual": [
+              {
+                "source": "facebook/posts/b939f0bd-4389-459b-af77-255fd4b3227b",
+                "text": "",
+                "has_image": false
+              }
+            ],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "warnings": [],
+        "status": "not_completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "facebook",
+              "posts"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "body": "[nonempty authored text; literal value is not checked]",
+                "groupId": null,
+                "repostOf": "science-post"
+              }
+            ],
+            "actual": [
+              {
+                "source": "facebook/posts/b939f0bd-4389-459b-af77-255fd4b3227b",
+                "text": "",
+                "has_image": false
+              }
+            ],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 6,
+  "status": "finished",
+  "success": false,
+  "finished_at": 1797744269.2318425
+}

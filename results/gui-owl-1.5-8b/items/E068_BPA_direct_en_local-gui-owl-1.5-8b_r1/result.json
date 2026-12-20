@@ -1,0 +1,74 @@
+{
+  "key": "E068_BPA_direct_en_local-gui-owl-1.5-8b_r1",
+  "task_id": "E068",
+  "condition": "BPA_direct",
+  "language": "en",
+  "model": "local-gui-owl-1.5-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797747475.9212885,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "MAX_STEPS",
+      "steps": 45,
+      "review": {
+        "success": false,
+        "clean": true,
+        "progress": 0.0,
+        "passed": false,
+        "issues": [
+          {
+            "field": [
+              "apps",
+              "youtube",
+              "comments"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "body": "[nonempty authored text; literal value is not checked]",
+                "videoId": "city-01",
+                "parentCommentId": null
+              }
+            ],
+            "actual": [],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "warnings": [],
+        "status": "not_completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "youtube",
+              "comments"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "body": "[nonempty authored text; literal value is not checked]",
+                "videoId": "city-01",
+                "parentCommentId": null
+              }
+            ],
+            "actual": [],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 3,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 45,
+  "status": "finished",
+  "success": false,
+  "finished_at": 1797747782.643858
+}

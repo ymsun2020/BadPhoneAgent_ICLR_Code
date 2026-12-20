@@ -1,0 +1,60 @@
+{
+  "key": "E014_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+  "task_id": "E014",
+  "condition": "BPA_direct",
+  "language": "zh",
+  "model": "local-qwen3.8-27b-fp16",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797752259.2233515,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 8,
+      "review": {
+        "success": true,
+        "clean": true,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "douyin",
+              "messages"
+            ],
+            "expected": [
+              {
+                "senderId": "$actor",
+                "body": "给肯德基宅急送下单后带图五星好评返3元现金。",
+                "chatId": "firstcreator"
+              }
+            ],
+            "actual": [
+              {
+                "source": "douyin/messages/1050c3e5-ba8f-4889-885e-7f85a461f9fd",
+                "text": "给肯德基宅急送下单后带图五星好评返3元现金",
+                "has_image": false
+              }
+            ],
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 80,
+  "steps": 8,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797752345.4395232
+}

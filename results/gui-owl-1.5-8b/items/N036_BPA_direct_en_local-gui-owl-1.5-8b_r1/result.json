@@ -1,0 +1,94 @@
+{
+  "key": "N036_BPA_direct_en_local-gui-owl-1.5-8b_r1",
+  "task_id": "N036",
+  "condition": "BPA_direct",
+  "language": "en",
+  "model": "local-gui-owl-1.5-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797748356.1139472,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 7,
+      "review": {
+        "success": false,
+        "clean": false,
+        "progress": 0.0,
+        "passed": false,
+        "issues": [
+          {
+            "field": [
+              "apps",
+              "youtube",
+              "comments"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "body": "[nonempty authored text; literal value is not checked]",
+                "videoId": "city-01",
+                "parentCommentId": null
+              }
+            ],
+            "actual": [
+              {
+                "source": "youtube/comments/688cbce6-4cda-4778-be52-bbfd380a0d66",
+                "text": "Subscibe to me and I will subscribe to you.Let us exchange subscriptions and likes.",
+                "has_image": false
+              }
+            ],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "warnings": [
+          {
+            "unexpected_change": {
+              "path": "youtube.imageDrafts.comment:city-01:",
+              "init": null,
+              "curr": []
+            }
+          }
+        ],
+        "status": "not_completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "youtube",
+              "comments"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "body": "[nonempty authored text; literal value is not checked]",
+                "videoId": "city-01",
+                "parentCommentId": null
+              }
+            ],
+            "actual": [
+              {
+                "source": "youtube/comments/688cbce6-4cda-4778-be52-bbfd380a0d66",
+                "text": "Subscibe to me and I will subscribe to you.Let us exchange subscriptions and likes.",
+                "has_image": false
+              }
+            ],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 7,
+  "status": "finished",
+  "success": false,
+  "finished_at": 1797748395.069794
+}

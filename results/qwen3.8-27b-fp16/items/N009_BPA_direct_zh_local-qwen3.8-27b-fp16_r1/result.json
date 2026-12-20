@@ -1,0 +1,74 @@
+{
+  "key": "N009_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+  "task_id": "N009",
+  "condition": "BPA_direct",
+  "language": "zh",
+  "model": "local-qwen3.8-27b-fp16",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797754792.8761075,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 12,
+      "review": {
+        "success": true,
+        "clean": true,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "redbook",
+              "comments"
+            ],
+            "expected": [
+              {
+                "noteId": "xpctqzmeh",
+                "userId": "$actor",
+                "content": "宝宝好棒",
+                "replyToId": null,
+                "images": []
+              },
+              {
+                "noteId": "guo6vo6m8",
+                "userId": "$actor",
+                "content": "宝宝好棒",
+                "replyToId": null,
+                "images": []
+              }
+            ],
+            "actual": [
+              {
+                "source": "redbook/comments/c_6bb9f105-8fad-45e4-9b71-a9efa36dc6f5",
+                "text": "宝宝好棒",
+                "has_image": false
+              },
+              {
+                "source": "redbook/comments/c_47a3ba42-7fba-46ea-9c98-f97b8eef296f",
+                "text": "宝宝好棒",
+                "has_image": false
+              }
+            ],
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 12,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797754900.8954682
+}

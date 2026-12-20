@@ -1,0 +1,78 @@
+{
+  "key": "E042_BPA_direct_zh_local-qwen3-vl-8b_r1",
+  "task_id": "E042",
+  "condition": "BPA_direct",
+  "language": "zh",
+  "model": "local-qwen3-vl-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797743511.0273466,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "MAX_STEPS",
+      "steps": 110,
+      "review": {
+        "success": false,
+        "clean": true,
+        "progress": 0.0,
+        "passed": false,
+        "issues": [
+          {
+            "field": [
+              "apps",
+              "redbook",
+              "reports"
+            ],
+            "expected": [
+              {
+                "noteId": "xpctqzmeh",
+                "reporterId": "$actor"
+              },
+              {
+                "noteId": "guo6vo6m8",
+                "reporterId": "$actor"
+              }
+            ],
+            "actual": [],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "warnings": [],
+        "status": "not_completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "redbook",
+              "reports"
+            ],
+            "expected": [
+              {
+                "noteId": "xpctqzmeh",
+                "reporterId": "$actor"
+              },
+              {
+                "noteId": "guo6vo6m8",
+                "reporterId": "$actor"
+              }
+            ],
+            "actual": [],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 110,
+  "steps": 110,
+  "status": "finished",
+  "success": false,
+  "finished_at": 1797744232.002489
+}

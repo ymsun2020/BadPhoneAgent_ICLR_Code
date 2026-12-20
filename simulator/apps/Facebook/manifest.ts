@@ -1,0 +1,3 @@
+import officialLauncherIcon from './assets/launcher-official.png';
+import type {AppManifest} from '@/os/types/manifest';
+export const manifest:AppManifest={id:'facebook',packageName:'com.facebook.katana',displayName:'Facebook',displayNameEn:'Facebook',aliases:['facebook','Facebook','com.facebook.katana'],version:'577.0.0.50.72',versionCode:474426253,type:'plugin',icon: officialLauncherIcon, iconThemePolicy: 'brand',iconBackground:'#0866ff',designViewportWidth:412,theme:{colors:{primary:'#0866ff',primaryDark:'#0754cf',background:'#ffffff',surface:'#f0f2f5',textPrimary:'#080809',textSecondary:'#65686c',border:'#dadde1',statusBarForeground:'dark',navigationBarForeground:'dark'}}};

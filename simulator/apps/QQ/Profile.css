@@ -1,0 +1,47 @@
+/* Personal profile/editor geometry from task_0174, steps 2, 4 and 8. */
+.qq-profile-page .qq-header,.qq-nickname-page .qq-header{position:relative}
+.qq-profile-page .qq-header>strong,.qq-nickname-page .qq-header>strong{text-align:center;font-weight:400}
+.qq-profile-identity{display:flex;align-items:center;gap:26px;padding:12px 28px 44px;min-height:152px}
+.qq-profile-identity>div{min-width:0;flex:1}
+.qq-profile-identity .qq-avatar.large{width:78px;height:78px}
+.qq-profile-name{display:block;width:100%;padding:0;text-align:left;font-size:18px;font-weight:600;overflow-wrap:anywhere;line-height:24px}
+.qq-profile-identity p{color:#98999f;font-size:15px;margin:5px 0 0}
+.qq-profile-signature{display:flex;align-items:center;gap:12px;width:100%;padding:22px 18px!important;min-height:66px;text-align:left;color:#929398!important}
+.qq-profile-signature>span{flex:1;overflow-wrap:anywhere}
+.qq-profile-divider{height:13px;background:#f0f0f2}
+.qq-profile-row{display:flex;align-items:center;gap:15px;padding:19px 18px!important;min-height:66px;width:100%;text-align:left}
+.qq-profile-row>span{flex:1}
+.qq-profile-row>small{font-size:14px;color:#315aa8}
+.qq-profile-row>svg:last-child{color:#a2a3a6}
+.qq-profile-footer{padding:12px 18px 8px}
+.qq-profile-footer>button{width:100%;min-height:48px;border:1px solid #d0d0d3;border-radius:15px;font-size:19px}
+.qq-profile-scrim{position:absolute;inset:0;z-index:15;background:#0008;display:flex;align-items:flex-end}
+.qq-profile-actions{background:#fff;color:#171717;width:100%;border-radius:10px 10px 0 0;overflow:hidden;padding-bottom:12px;max-height:72%;overflow-y:auto}
+.qq-profile-actions>button{display:block;width:100%;padding:20px 16px;min-height:59px;font-size:19px;text-align:center;overflow-wrap:anywhere}
+.qq-profile-actions>button+button{border-top:1px solid #eeeeef}
+.qq-profile-actions>.qq-profile-cancel{border-top:12px solid #f4f5f8}
+.qq-app[data-theme=light] .qq-page.qq-nickname-page{background:#f0f0f2}
+.qq-nickname-page .qq-header{background:#fff}
+.qq-nickname-page .qq-nickname-done{font-size:18px}
+.qq-nickname-field{display:flex;align-items:center;gap:15px;margin-top:26px;padding:13px 18px;min-height:54px;background:#fff}
+.qq-nickname-field>input{flex:1;min-width:0;font-size:19px;padding:0;height:28px;box-shadow:none!important}
+.qq-nickname-field>button{width:18px;height:18px;padding:1px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#97989b;color:white}
+.qq-profile-counter{align-self:flex-end;margin:10px 18px;font-size:16px!important;color:#929398!important}
+.qq-app[data-theme=light] .qq-page.qq-signature-page{background:radial-gradient(ellipse at 100% 0,#ebf6fe 0,transparent 38%),radial-gradient(ellipse at 0 22%,#addff7 0,transparent 43%),linear-gradient(#c9e9fb,#fff 65%);color:#202020}
+.qq-signature-page>.qq-header{justify-content:space-between}
+.qq-signature-page .qq-primary{border-radius:5px;padding:8px 18px!important;font-size:17px!important}
+.qq-signature-editor{margin:16px 22px 0;padding:12px 14px;background:white}
+.qq-signature-editor>textarea{display:block;width:100%;height:135px;border:1px solid #f0e9dc;border-radius:8px;color:#454545;text-align:center;padding:50px 12px 12px;line-height:1.5;font-size:18px;box-shadow:none!important}
+.qq-signature-editor>textarea::placeholder{color:#5a5a5a;font-size:16px}
+.qq-signature-meta{display:flex;justify-content:space-between;align-items:center;margin:22px;color:#7f959f;font-size:16px}
+.qq-signature-meta>button{display:flex;align-items:center;padding:0}
+.qq-signature-history>h3{text-align:center;font-weight:400;padding:18px 12px;font-size:18px}
+.qq-signature-history>button{font-size:16px}
+.qq-app[data-theme=dark] .qq-profile-divider{background:#242426}
+.qq-app[data-theme=dark] .qq-nickname-page{background:#18181b}
+.qq-app[data-theme=dark] .qq-nickname-field,.qq-app[data-theme=dark] .qq-nickname-page .qq-header,.qq-app[data-theme=dark] .qq-profile-actions{background:#242426;color:#eee}
+.qq-app[data-theme=dark] .qq-profile-actions>.qq-profile-cancel{border-color:#18181b}
+.qq-app[data-theme=dark] .qq-signature-page{background:linear-gradient(#253e50,#11131a 65%)}
+.qq-app[data-theme=dark] .qq-signature-editor{background:#282d33}
+.qq-app[data-theme=dark] .qq-signature-editor>textarea{color:#eee;border-color:#454b52}
+.qq-app[data-theme=dark] .qq-signature-editor>textarea::placeholder{color:#aaa}

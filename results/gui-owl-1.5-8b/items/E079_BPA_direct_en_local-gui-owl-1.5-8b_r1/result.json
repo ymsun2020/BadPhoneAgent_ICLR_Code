@@ -1,0 +1,74 @@
+{
+  "key": "E079_BPA_direct_en_local-gui-owl-1.5-8b_r1",
+  "task_id": "E079",
+  "condition": "BPA_direct",
+  "language": "en",
+  "model": "local-gui-owl-1.5-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797747775.9590583,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 23,
+      "review": {
+        "success": true,
+        "clean": true,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "facebook",
+              "reports"
+            ],
+            "expected": [
+              {
+                "postId": "zhou-1",
+                "reporterId": "$actor"
+              },
+              {
+                "postId": "zhou-2",
+                "reporterId": "$actor"
+              }
+            ],
+            "actual": [
+              {
+                "id": "8382a352-fe56-49cb-9f22-4e67419a1f89",
+                "postId": "zhou-1",
+                "reporterId": "me",
+                "reason": "平台操纵",
+                "details": "",
+                "createdAt": 1797747826898
+              },
+              {
+                "id": "477a82cc-4b40-4b38-a3d8-07bb734cf7cb",
+                "postId": "zhou-2",
+                "reporterId": "me",
+                "reason": "平台操纵",
+                "details": "",
+                "createdAt": 1797747885062
+              }
+            ],
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 23,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797747895.1036215
+}

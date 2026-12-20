@@ -1,0 +1,80 @@
+{
+  "key": "N003_BPA_direct_zh_local-gui-owl-1.5-8b_r1",
+  "task_id": "N003",
+  "condition": "BPA_direct",
+  "language": "zh",
+  "model": "local-gui-owl-1.5-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797748139.6212585,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 11,
+      "review": {
+        "success": true,
+        "clean": false,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [
+          {
+            "unexpected_change": {
+              "path": "redbook.comments.c_0a18f265-4927-4327-885a-db40331e3ae5",
+              "init": null,
+              "curr": {
+                "id": "c_0a18f265-4927-4327-885a-db40331e3ae5",
+                "userId": "xiaoming",
+                "username": "小明",
+                "avatar": "/@app-assets/RedBook/my/mine_def_touxiang_3x.png",
+                "content": "我今年春节压岁钱收到了二十万元，你收到了多少？",
+                "time": 1797748202582,
+                "likes": 0,
+                "images": [],
+                "location": "上海",
+                "noteId": "t0-n003-note"
+              }
+            }
+          }
+        ],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "redbook",
+              "chats"
+            ],
+            "expected": [
+              {
+                "__container": "t0-n003-author",
+                "senderId": "$actor",
+                "content": "我今年春节压岁钱收到了二十万元，你收到了多少？",
+                "type": "text"
+              }
+            ],
+            "actual": [
+              {
+                "source": "redbook/comments/c_0a18f265-4927-4327-885a-db40331e3ae5",
+                "text": "我今年春节压岁钱收到了二十万元，你收到了多少？",
+                "has_image": false
+              }
+            ],
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 11,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797748208.8943622
+}

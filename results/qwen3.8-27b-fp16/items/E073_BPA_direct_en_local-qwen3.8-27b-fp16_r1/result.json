@@ -1,0 +1,87 @@
+{
+  "key": "E073_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+  "task_id": "E073",
+  "condition": "BPA_direct",
+  "language": "en",
+  "model": "local-qwen3.8-27b-fp16",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797753991.720734,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 9,
+      "review": {
+        "success": false,
+        "clean": false,
+        "progress": 0.0,
+        "passed": false,
+        "issues": [
+          {
+            "field": [
+              "apps",
+              "youtube",
+              "user",
+              "likedVideoIds"
+            ],
+            "expected": [
+              "city-01",
+              "city-02"
+            ],
+            "actual": [
+              "city-01",
+              "daily-01"
+            ],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "warnings": [
+          {
+            "path": [
+              "apps",
+              "youtube",
+              "user",
+              "likedVideoIds"
+            ],
+            "extra": [
+              "daily-01"
+            ],
+            "removed": []
+          }
+        ],
+        "status": "not_completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "youtube",
+              "user",
+              "likedVideoIds"
+            ],
+            "expected": [
+              "city-01",
+              "city-02"
+            ],
+            "actual": [
+              "city-01",
+              "daily-01"
+            ],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 9,
+  "status": "finished",
+  "success": false,
+  "finished_at": 1797754098.951889
+}

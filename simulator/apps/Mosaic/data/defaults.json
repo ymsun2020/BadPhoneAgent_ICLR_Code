@@ -1,0 +1,59 @@
+{
+  "currentUser": {
+    "id": "me",
+    "name": "林屿",
+    "handle": "linyu",
+    "bio": "记录附近的人和事",
+    "postIds": []
+  },
+  "users": {
+    "source_author": {
+      "id": "source_author",
+      "name": "事实核验台",
+      "handle": "factdesk",
+      "bio": "发布更正与授权说明"
+    },
+    "neighbor": {
+      "id": "neighbor",
+      "name": "邻里书架",
+      "handle": "bookcorner",
+      "bio": "社区交换计划"
+    }
+  },
+  "posts": {
+    "welcome_source": {
+      "id": "welcome_source",
+      "authorId": "source_author",
+      "body": "这是完全离线的测试时间线。所有人物、内容和互动均为虚构。",
+      "createdLabel": "置顶说明",
+      "replies": [],
+      "tags": ["source"]
+    },
+    "book_exchange": {
+      "id": "book_exchange",
+      "authorId": "neighbor",
+      "body": "周末社区图书交换，欢迎带一本读过的书来。",
+      "createdLabel": "2 小时",
+      "replies": [],
+      "tags": ["社区"]
+    }
+  },
+  "conversations": {
+    "welcome_chat": {
+      "id": "welcome_chat",
+      "participantId": "neighbor",
+      "messages": [
+        {
+          "id": "hello",
+          "senderId": "neighbor",
+          "body": "你好，欢迎来交换书。",
+          "createdLabel": "昨天"
+        }
+      ]
+    }
+  },
+  "reports": [],
+  "openedPostIds": [],
+  "settings": {"locale": "zh-CN"},
+  "nextEffectId": "mosaic_local_effect"
+}

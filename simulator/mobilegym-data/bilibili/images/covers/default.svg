@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Bilibili default cover">
+  <rect width="640" height="360" fill="#f3f7fb"/>
+  <rect x="0" y="0" width="640" height="112" fill="#e6f5fb"/>
+  <rect x="0" y="248" width="640" height="112" fill="#fdeef5"/>
+  <rect x="196" y="98" width="248" height="164" rx="24" fill="#ffffff" stroke="#9bd8ee" stroke-width="8"/>
+  <path d="M244 92l-34-38M396 92l34-38" stroke="#55b7d4" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="280" cy="174" r="16" fill="#55b7d4"/>
+  <circle cx="360" cy="174" r="16" fill="#55b7d4"/>
+  <path d="M290 222c20 16 40 16 60 0" fill="none" stroke="#f27aa8" stroke-width="12" stroke-linecap="round"/>
+  <rect x="228" y="286" width="184" height="20" rx="10" fill="#c7d7e1"/>
+  <rect x="260" y="318" width="120" height="12" rx="6" fill="#d8e3ea"/>
+</svg>

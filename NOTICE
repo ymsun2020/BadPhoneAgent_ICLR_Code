@@ -1,0 +1,7 @@
+BadPhoneAgent
+Copyright 2026 The BadPhoneAgent Authors
+
+This project is built upon mobile-gym (Copyright 2026 The mobile-gym Authors)
+and follows the same licenses: Apache License 2.0 for source code (see LICENSE
+and simulator/LICENSE) and CC BY-NC 4.0 for dataset/media files (see
+simulator/LICENSE-DATA). Upstream notices are preserved in simulator/NOTICE.

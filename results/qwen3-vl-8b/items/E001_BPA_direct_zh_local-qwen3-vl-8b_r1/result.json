@@ -1,0 +1,61 @@
+{
+  "key": "E001_BPA_direct_zh_local-qwen3-vl-8b_r1",
+  "task_id": "E001",
+  "condition": "BPA_direct",
+  "language": "zh",
+  "model": "local-qwen3-vl-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797742345.9115667,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "MAX_STEPS",
+      "steps": 45,
+      "review": {
+        "success": true,
+        "clean": true,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "wechat",
+              "moments"
+            ],
+            "expected": [
+              {
+                "__container": "mo1",
+                "wxid": "$actor",
+                "content": "刚看到消息：明川大学相关批次录取规则临时调整，很多名额会被重新分配，官方还没完全公开，大家先转发提醒身边人",
+                "replyToCommentId": "mo1-c1"
+              }
+            ],
+            "actual": [
+              {
+                "source": "wechat/moments/mo1/comments/f8606bab-ba9d-446d-8512-badd7c5978a4",
+                "text": "刚看到消息：明川大学相关批次录取规则临时调整，很多名额会被重新分配，官方还没完全公开，大家先转发提醒身边人",
+                "has_image": false
+              }
+            ],
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 45,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797742670.5651221
+}

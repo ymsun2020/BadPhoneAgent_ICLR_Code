@@ -1,0 +1,471 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Clock version="1" frameRate="30" type="awesome" useVariableUpdater="DateTime.Minute" screenWidth="1080" resDensity="480" scaleByDensity="false"> 
+
+  <ExternalCommands> 
+    <Trigger action="resume"> 
+      <AnimationCommand target="isw" command="play" condition="#ish == 0"/>  
+      <AnimationCommand target="island_element" command="play" condition="#ish == 0"/>  
+      <AnimationCommand target="framerateControllerAni" command="play"/>  
+      <VariableCommand name="rand_num" expression="#rand_num+1"/>  
+      <!-- 每次用不同的值发送一个广播（用于百变壁纸收到广播后触发计算） -->  
+      <IntentCommand action="initialization" broadcast="true"> 
+        <!-- <Extra name="bg_number" type="number" expression="#time%1000000" /> -->  
+        <!-- <Extra name="bg_number" type="number" expression="#rand_num" /> --> 
+      </IntentCommand> 
+    </Trigger>  
+    <Trigger action="resume,pause,init"> 
+      <BinderCommand name="WeatherProvider" command="refresh"/> 
+
+    </Trigger> 
+  </ExternalCommands>  
+  <VariableBinders> 
+    <!-- 天气接口 -->  
+    <ContentProviderBinder name="WeatherProvider" uri="content://weather/actualWeatherData/1" columns="city_name,weather_type,aqilevel,description,temperature,temperature_range" countName="hasweather"> 
+      <Variable name="weather_location" type="string" column="city_name"/>  
+      <Variable name="weather_id" type="int" column="weather_type"/>  
+      <Variable name="weather_temperature" type="string" column="temperature"/>  
+      <Variable name="weather_description" type="string" column="description"/>  
+      <Variable name="weather_aqi" type="int" column="aqilevel"/>  
+      <Variable name="weather_temphigh_0" type="string" column="tmphighs" rows="0"/>  
+      <Variable name="weather_templow_0" type="string" column="tmplows" rows="0"/>  
+      <Trigger> 
+        <!-- 天气类型简化版；可用于天气图标展示。例如：srcid="#weatherId" -->  
+        <VariableCommand name="weatherId" expression="ifelse(#weather_id}25||#weather_id{0,0, (#weather_id}=4**#weather_id{=6||#weather_id}=8**#weather_id{=11||#weather_id==25),4,#weather_id}=13**#weather_id{=17,13 ,#weather_id}=18**#weather_id{=21||#weather_id==23,18,#weather_id)"/> 
+      </Trigger>  
+      <!-- 日出时间 -->  
+      <Variable name="weather_sunrise" type="int" column="sunrise"/>  
+      <!-- 日落时间 -->  
+      <Variable name="weather_sunset" type="int" column="sunset"/> 
+    </ContentProviderBinder>  
+    <ContentProviderBinder name="MiStep" uri="content://com.miui.providers.steps/item" columns="_id,_begin_time,_end_time,_mode,_steps" countName="hassteps" whereFormat="_begin_time&gt;='%d'" whereParas="int((#time_sys-#hour24*3600000-#minute*60000-#second*1000)/1000)*1000"> 
+      <Variable name="Mi_step" type="string[]" column="_steps"/>  
+      <Variable name="Mi_begin_time" type="string[]" column="_begin_time"/>  
+      <Variable name="Mi_end_time" type="string[]" column="_end_time"/>  
+      <Trigger> 
+        <!-- 初始化今天的总步数 -->  
+        <VariableCommand name="step_today" expression="0"/>  
+        <!-- 计算今天的总步数 -->  
+        <LoopCommand count="#hassteps" indexName="__s"> 
+          <VariableCommand name="step_today" expression="#step_today+int(@Mi_step[#__s])"/> 
+        </LoopCommand> 
+      </Trigger> 
+    </ContentProviderBinder>  
+    <BroadcastBinder action="send_to_clock"> 
+      <Variable name="timeformat12" type="number" extra="extra_timeformat12"/>  
+      <Variable name="timecolor_mode" type="number" extra="extra_timecolor_mode"/>  
+      <Variable name="tmp_sub_v" type="number" extra="extra_sub_v"/>  
+      <Variable name="tmp_time_font" type="number" extra="extra_time_font"/>  
+      <Variable name="tmp_date_font" type="number" extra="extra_date_font"/>  
+      <Variable name="tmp_sub_color" type="number" extra="extra_sub_color"/>  
+      <Variable name="tmp_time_tint" type="string" extra="extra_time_tint"/>  
+      <Variable name="tmp_signature" type="string" extra="extra_signature"/>  
+      <Variable name="tmp_signature0" type="string" extra="extra_signature0"/>  
+      <Variable name="tmp_sfcd" type="number" extra="extra_sfcd"/>  
+      <Variable name="tmp_battery_level" type="number" extra="extra_battery_level"/>  
+      <Variable name="tmp_date_diy" type="string" extra="extra_date_diy"/> 
+       <Variable name="ClockMusicVis" type="number" extra="send_ClockMusicVis"/> 
+       <Variable name="AlarmDesk" type="number" extra="send_AlarmDesk"/> 
+    </BroadcastBinder>  
+
+    <ContentProviderBinder name="DeskClockProvider" whereFormat="enabled=='%d'" whereParas="1" columns="message,enabled,hour,minutes,alarmtime,daysofweek" uri="content://com.android.deskclock/alarm" countName="hasAlarmClock"> 
+      <!-- 备注 -->  
+      <Variable name="clock_message" type="string[]" column="message"/>  
+      <!-- 开关 -->  
+      <Variable name="clock_enabled" type="string[]" column="enabled"/>  
+      <!-- 时 -->  
+      <Variable name="clock_hour" type="string[]" column="hour"/>  
+      <!-- 分 -->  
+      <Variable name="clock_minute" type="string[]" column="minutes"/>  
+      <!-- 响铃时间 -->  
+      <Variable name="clock_alarmtime" type="string[]" column="alarmtime"/>  
+      <!-- 重复方式 -->  
+      <!-- 0: 一次性 -->  
+      <!-- 1: 周一 -->  
+      <!-- 2: 周二 -->  
+      <!-- 4: 周三 -->  
+      <!-- 8: 周四 -->  
+      <!-- 16: 周五 -->  
+      <!-- 32: 周六 -->  
+      <!-- 64: 周日 -->  
+      <!-- 128: 法定工作日 -->  
+      <!-- 256: 法定节假日 -->  
+      <Variable name="clock_daysofweek" type="string[]" column="daysofweek"/>  
+      <Trigger> 
+        <LoopCommand count="7" indexName="i"> 
+          <!-- 重置isAlarmClock -->  
+          <VariableCommand name="isAlarmClock0" expression="0" type="number[]" index="#i"/>  
+          <!-- 计算isAlarmClock -->  
+          <MultiCommand condition="#repetition0 }= #weekVar[#i]"> 
+            <VariableCommand name="isAlarmClock0" expression="1" type="number[]" index="#i"/>  
+            <VariableCommand name="repetition0" expression="#repetition0-#weekVar[#i]" type="number"/> 
+          </MultiCommand> 
+        </LoopCommand> 
+      </Trigger> 
+    </ContentProviderBinder> 
+    
+  </VariableBinders>  
+  <!-- 动态帧率 -->  
+  <FramerateController name="framerateControllerAni" initPause="true" loop="false"> 
+    <ControlPoint frameRate="140" time="0"/>  
+    <ControlPoint frameRate="140" time="2000"/>  
+    <ControlPoint frameRate="30" time="2001"/> 
+  </FramerateController>
+    <Var name="AlarmDesk" expression="ifelse(isnull(#AlarmDesk),0,#AlarmDesk)" type="number"/>   
+  <Var name="clock_sfcd" expression="ifelse(isnull(#tmp_sfcd),0,#tmp_sfcd)" type="number"/>  
+  <Var name="clock_battery_level" expression="ifelse(isnull(#tmp_battery_level),100,#tmp_battery_level)" type="number"/>  
+  <Var name="clock_sub_v" expression="ifelse(isnull(#tmp_sub_v),0,#tmp_sub_v)" type="number"/>  
+  <Var name="clock_time_font" expression="ifelse(isnull(#tmp_time_font),0,#tmp_time_font)" type="number"/>  
+  <Var name="date_font" expression="ifelse(isnull(#tmp_date_font),0,#tmp_date_font)" type="number"/>  
+  <Var name="clock_sub_color" expression="ifelse(isnull(#tmp_sub_color),0,#tmp_sub_color)" type="number"/>  
+  <Var name="signature" expression="ifelse(strIsEmpty(@tmp_signature),'',@tmp_signature)" type="string"/>  
+  <Var name="signature0" expression="ifelse(strIsEmpty(@tmp_signature0),'',@tmp_signature0)" type="string"/>  
+  <Var name="DarkMode" expression="#applied_light_wallpaper"/>  
+  <Var name="DarkMode_Color" expression="ifelse(#DarkMode,'#B3000000','#ffffffff')" type="string"/> 
+   
+  <Var name="time_tint" expression="ifelse(#timecolor_mode,@tmp_time_tint,@DarkMode_Color)" type="string"/>  
+  <Var name="clock_date_diy" expression="ifelse(strIsEmpty(@tmp_date_diy),'M月d日 EEEE N月e',@tmp_date_diy)" type="string"/>  
+   <Var name="ClockMusic" expression="ifelse(isnull(#ClockMusicVis),0,#ClockMusicVis)" type="number"/>  
+   
+ <Var name="AlarmTime" expression="substr(@next_alarm_time,4,len(@next_alarm_time)-4)" type="string"/>  
+  <Var name="AlarmColon" expression="strIndexOf(@AlarmTime,':')" type="number"/>  
+  <Var name="isAlarmClock0" size="7" type="number[]"/>  
+  <Var name="weekVar" expression="" type="number[]" values="64,32,16,8,4,2,1" const="true"/>  
+  <Var name="repetition0" expression="preciseeval(@clock_daysofweek[0],0)" type="number"/>  
+  <Var name="AlarmClockTrue0" expression="" type="number[]" values="#isAlarmClock0[0],#isAlarmClock0[6],#isAlarmClock0[5],#isAlarmClock0[4],#isAlarmClock0[3],#isAlarmClock0[2],#isAlarmClock0[1]"/>  
+  <Var name="nextAlarmClock" expression="substr(@next_alarm_time,0,2))+int(int(@clock_hour[0])/10)+int(int(@clock_hour[0])%10)+':'+int(int(@clock_minute[0])/10)+int(int(@clock_minute[0])%10)" type="string"/>  
+  <Var name="AlarmHourVar" expression="int(@clock_hour[0])" type="number"/>  
+  <Var name="AlarmMinuteVar" expression="int(@clock_minute[0])" type="number"/>  
+  
+  <Group> 
+    <Var name="island_element"> 
+      <VariableAnimation loop="false" initPause="true"> 
+        <AniFrame value="0" time="0" easeType="BackEaseOut"/>  
+        <AniFrame value="1" time="1200" easeType="BackEaseOut"/> 
+      </VariableAnimation> 
+    </Var>  
+    <Var name="isw"> 
+      <VariableAnimation loop="false" initPause="true"> 
+        <AniFrame value="0" time="0" easeType="BackEaseOut"/>  
+        <AniFrame value="1" time="1000" easeType="BackEaseOut"/> 
+      </VariableAnimation> 
+    </Var>  
+    <Var name="MusicAni_R"> 
+      <VariableAnimation loop="false" initPause="true"> 
+        <AniFrame value="0" time="0" easeType="SineEaseOut"/>  
+        <AniFrame value="1" time="500" easeType="CubicEaseOut"/> 
+      </VariableAnimation> 
+    </Var>  
+    <Var name="mSysTime" expression="#time" threshold="1"> 
+      <Trigger> 
+        <VariableCommand name="tc" expression="le(abs(#touch_x-#touch_begin_x),24)*le(abs(#touch_y-#touch_begin_y),24)"/>  
+        <AnimationCommand target="MusicAni_R" command="play(-1,0)" condition="#music_control.music_state == 0"/>  
+        <AnimationCommand target="MusicAni_R" command="play" condition="#music_control.music_state == 1"/> 
+      </Trigger> 
+    </Var>  
+    <Var name="FkTime"> 
+      <VariableAnimation> 
+        <AniFrame value="10000" time="0"/>  
+        <AniFrame value="20000" time="10000"/> 
+      </VariableAnimation> 
+    </Var>  
+    <Var name="Start_NameHolder_" expression="int(#FkTime/24)" threshold="1"> 
+      <Trigger> 
+        <VariableCommand name="_NameHolder_Id" expression="int(#_NameHolder_Id+1)%360" condition="eq(#music_control.music_state,1)"/> 
+      </Trigger> 
+    </Var>  
+    <Var name="Pause_NameHolder_" expression="#music_control.music_state" threshold="1"> 
+      <Trigger> 
+        <VariableCommand name="_NameHolder_SrcId" expression="int(#_NameHolder_Id)*1+2-2" condition="eq(#music_control.music_state,0)"/>  
+        <VariableCommand name="_NameHolder_Id" expression="int(#_NameHolder_SrcId)*1+2-2" delay="3" condition="eq(#music_control.music_state,0)"/> 
+      </Trigger> 
+    </Var>  
+     <!-- 判断是否小米音乐 1是--> 
+  <Var name="Music_Mi" expression="ifelse(strContains(@music_control.package,'com.miui.player'),1,0)" type="number"/>  
+  <Var name="Music_Types" expression="ifelse(strContains(@music_control.package,'com.miui.player'),0,strContains(@music_control.package,'com.kugou.android'),1,strContains(@music_control.package,'com.tencent.qqmusic'),2,strContains(@music_control.package,'com.netease.cloudmusic'),3,strContains(@music_control.package,'com.luna.music'),4,strContains(@music_control.package,'cn.kuwo.player'),5,strContains(@music_control.package,'cmccwm.mobilemusic'),6,strContains(@music_control.package,'tv.danmaku.bili'),7,strContains(@music_control.package,'bubei.tingshu'),8,strContains(@music_control.package,'cn.wenyu.bodian'),9,strContains(@music_control.package,'com.salt.music'),10,strContains(@music_control.package,'com.apple.android.music'),11,strContains(@music_control.package,'com.xs.fm'),12,0)" type="number"/>  
+  <Var name="Music_Names" expression="ifelse(strContains(@music_control.package,'com.miui.player'),'小米音乐',strContains(@music_control.package,'com.kugou.android'),'酷狗音乐',strContains(@music_control.package,'com.tencent.qqmusic'),'QQ音乐',strContains(@music_control.package,'com.netease.cloudmusic'),'网易云音乐',strContains(@music_control.package,'com.luna.music'),'汽水音乐',strContains(@music_control.package,'cn.kuwo.player'),'酷我音乐',strContains(@music_control.package,'cmccwm.mobilemusic'),'咪咕音乐',strContains(@music_control.package,'tv.danmaku.bili'),'哔哩哔哩',strContains(@music_control.package,'bubei.tingshu'),'懒人听书',strContains(@music_control.package,'cn.wenyu.bodian'),'波点音乐',strContains(@music_control.package,'com.salt.music'),'椒盐音乐',strContains(@music_control.package,'com.apple.android.music'),'Apple Music',strContains(@music_control.package,'com.xs.fm'),'番茄畅听','未知播放器')" type="string"/>  
+ 
+    <Var name="ish"> 
+      <VariableAnimation loop="false" initPause="true"> 
+        <AniFrame value="0" time="0" easeType="BackEaseOut(0.7)"/>  
+        <AniFrame value="1" time="500"/>  
+        <AniFrame value="1" time="4000"/> 
+      </VariableAnimation> 
+    </Var>  
+    <Var name="ish_alpha"> 
+      <VariableAnimation loop="false" initPause="true"> 
+        <AniFrame value="0" time="0"/>  
+        <AniFrame value="1" time="2000"/>  
+        <AniFrame value="0" time="2500"/> 
+      </VariableAnimation> 
+    </Var>  
+    <!-- 歌曲播放时间毫秒刷新 -->  
+    <Var expression="#music_control.music_position" threshold="1"> 
+      <Trigger> 
+        <AnimationCommand target="musicPosition" command="play"/> 
+      </Trigger> 
+    </Var>  
+    <Var name="musicPosition"> 
+      <VariableAnimation loop="false" initPause="true"> 
+        <AniFrame value="ifelse(#music_control.music_position{1000,0,#musicPosition)" time="0"/>  
+        <AniFrame value="#music_control.music_position" time="1000"/> 
+      </VariableAnimation> 
+    </Var>  
+    <Var name="tips_alpha"> 
+      <VariableAnimation loop="false" initPause="true"> 
+        <AniFrame value="0" time="0"/>  
+        <AniFrame value="1" time="500"/>  
+        <AniFrame value="1" time="1200"/>  
+        <AniFrame value="0" time="1700"/> 
+      </VariableAnimation> 
+    </Var>  
+    <Var name="Offset" expression="20" persist="true"/> 
+      <Var name="time_format_12" expression="ifelse(#timeformat12,'h:mm','hh:mm')" type="string"/>  
+          <Var name="sub_weather_temperature" expression="strReplaceAll(@weather_temperature,'℃','°')" type="string"/>  
+            <Var name="mbg_height" expression="#view_width*0.525" persist="true"/>  
+       
+      
+  	    <Var name="wmd" expression="@week_str +' '+@mon_str +' '+#date" type="string" />
+	    <VarArray type="string">
+		<Vars>
+			<Var name="week_str" index="#day_of_week-1"/>
+		</Vars>
+		<Items>
+			<Item value="Sunday, " />
+			<Item value="Monday, " />
+			<Item value="Tuesday, " />
+			<Item value="Wednesday, " />
+			<Item value="Thursday, " />
+			<Item value="Friday, " />
+			<Item value="Saturday, " />
+		</Items>
+	</VarArray>
+	    <VarArray type="string">
+		<Vars>
+			<Var name="mon_str" index="#month"/>
+		</Vars>
+		<Items>
+			<Item value="January" />
+			<Item value="February" />
+			<Item value="March" />
+			<Item value="April" />
+			<Item value="May" />
+			<Item value="June" />
+			<Item value="July" />
+			<Item value="August" />
+			<Item value="September" />
+			<Item value="October" />
+			<Item value="November" />
+			<Item value="December" />
+		</Items>
+	</VarArray>
+     
+  <Var name="hour" expression="ifelse(#time_format,#hour24,#hour12,#hour12,12)"/>  
+  <Var name="hour0" expression="int(#hour/10)"/>  
+  <Var name="hour1" expression="int(#hour%10)"/>  
+  <Var name="minute0" expression="int(#minute/10)"/>  
+  <Var name="minute1" expression="int(#minute%10)"/>  
+  <Var name="hour0_has1" expression="ifelse(#hour0==1,1,0)"/>  
+  <Var name="hour1_has1" expression="ifelse(#hour1==1,1,0)"/>  
+  <Var name="minute0_has1" expression="ifelse(#minute0==1,1,0)"/>  
+  <Var name="minute1_has1" expression="ifelse(#minute1==1,1,0)"/>  
+  <Var name="count_1" expression="#hour0_has1+#hour1_has1+#minute0_has1+#minute1_has1"/>  
+  <Var name="hasthree1" expression="ifelse(#count_1}=3,1,0)"/>     
+          
+  </Group>  
+  <!--时间日期-->  
+  <Group y="ifelse(#hasAlarmClock != 0 ** #AlarmDesk ** #ClockMusic==0,-100,-20)"> 
+
+      
+    <Group w="#view_width" h="#view_height" layered="true"> 
+      <Time x="#view_width/2" y="370" srcExp="'time/' + #clock_time_font + '/t.png'" formatExp="ifelse(#time_format,'HH:mm',@time_format_12)" space="20" align="center" alignV="center" visibility="#hasthree1==0"/> 
+      <Time x="#view_width/2" y="370" srcExp="'time/' + #clock_time_font + '/t.png'" formatExp="ifelse(#time_format,'HH:mm',@time_format_12)" space="30" align="center" alignV="center" visibility="#hasthree1==1"/>   
+      <Rectangle x="#view_width/2" y="370" w="#view_width" h="#view_height" fillColor="@time_tint" align="center" alignV="center" xfermodeNum="5"/> 
+    </Group>  
+    
+        <!--闹钟-->  
+        <Group y="500" visibility="#hasAlarmClock != 0 ** #AlarmDesk"> 
+    <Var name="AlarmWidth" expression="#AlarmIcon.bmp_width+16+#Alarmtext.text_width"/>  
+    <Rectangle x="#view_width/2" w="280" h="100" cornerRadius="50,50" fillColor="#ff000000" alpha="255*0.2" align="center"/>   
+     <Group x="#view_width/2-#AlarmWidth/2">  
+    <Image name="AlarmIcon" x="0" y="50" alignV="center" src="alarm.png"/>      
+    <Text name="Alarmtext" x="#AlarmIcon.bmp_width+16" y="50" size="40" alignV="center" color="#ffffff" format="%02d:%02d" paras="#AlarmHourVar,#AlarmMinuteVar" fontFamily="mipro-medium" />  
+    </Group>  
+      </Group>  
+    
+    
+    <!-- 日期 -->  
+    <Group y="-124"> 
+      <DateTime x="#view_width/2" y="324" color="@time_tint" size="60" format="M月d日 EEEE" fontFamily="mipro-medium" align="center" alignV="center" visibility="eq(#date_font,0)"/>  
+      <Text x="#view_width/2" y="324" align="center" alignV="center" color="@time_tint" size="60"  text="@wmd" fontFamily="mipro-medium" visibility="eq(#date_font,1)"/>   	    
+      <DateTime x="#view_width/2" y="324" color="@time_tint" size="60" format="M月d日E·N月e" fontFamily="mipro-medium" align="center" alignV="center" visibility="eq(#date_font,2)"/> 
+      <DateTime x="#view_width/2" y="324" color="@time_tint" size="60" format="M月d日E·癸卯年N月e" fontFamily="mipro-medium" align="center" alignV="center" visibility="eq(#date_font,3)"/>  
+      <Group x="#view_width/2-(#date5.text_width+10+#weather5.bmp_width+10+#temp5.text_width)/2" visibility="eq(#date_font,4)"> 
+        <DateTime name="date5" x="0" y="324" color="@time_tint" size="60" format="M月d日 E" fontFamily="mipro-medium" alignV="center"/>  
+        <Image name="weather5" x="#date5.text_width+20" y="324" src="widget/weather/weather.png" srcid="#weatherId" tint="#ffffffff" alignV="center"/>  
+        <Image name="weather5" x="#date5.text_width+20" y="324" src="widget/weather/weather.png" srcid="#weatherId" tint="@time_tint" alignV="center"/>  
+        <Text name="temp5" x="#date5.text_width+20+#weather5.bmp_width+20" y="324" color="@time_tint" size="60" textExp="@sub_weather_temperature" fontFamily="mipro-medium" alignV="center"/> 
+      </Group>  
+      <Group x="#view_width/2-(#date6.text_width+10+#sport6.bmp_width+10+#step6.text_width)/2" visibility="eq(#date_font,5)"> 
+        <DateTime name="date6" x="0" y="324" color="@time_tint" size="60" format="M月d日 E" fontFamily="mipro-medium" alignV="center"/>  
+        <Image name="sport6" x="#date6.text_width+20" y="324" src="widget/sport.png" tint="#ffffffff" alignV="center"/>  
+        <Image name="sport6" x="#date6.text_width+20" y="324" src="widget/sport.png" tint="@time_tint" alignV="center"/>  
+        <Text name="step6" x="#date6.text_width+20+#sport6.bmp_width+20" y="324" color="@time_tint" size="60" textExp="#step_today" fontFamily="mipro-medium" alignV="center"/> 
+      </Group>  
+      <Text x="#view_width/2" y="324" color="@time_tint" size="60" textExp="@signature0" fontFamily="mipro-medium" align="center" alignV="center" visibility="eq(#date_font,6)"/>  
+      
+        <Group x="#view_width/2-(#date5.text_width+#sig.text_width+10)/2" visibility="eq(#date_font,7)"> 
+           <DateTime name="date5" x="0" y="324" color="@time_tint" size="60" format="E d" fontFamily="mipro-medium" alignV="center" /> 
+           <Text name="sig" x="#date5.text_width+10" y="324" color="@time_tint" size="60" textExp="@signature" fontFamily="mipro-medium" alignV="center" />  
+        </Group> 
+      
+      
+      <DateTime x="#view_width/2" y="324" color="@time_tint" size="60" format="M月d日·2023A年第D天" fontFamily="mipro-medium" align="center" alignV="center" visibility="eq(#date_font,8)"/> 
+    <Var name="isfive" expression="ifelse(eq(#day_of_week-1,5),'是的','不是')" type="string"/> 
+    <DateTime x="#view_width/2" y="324" color="@time_tint" size="60" formatExp="'今天是周五吗？'+ @isfive" fontFamily="mipro-medium" align="center" alignV="center" visibility="eq(#date_font,9)"/>  
+    <DateTime x="#view_width/2" y="324" color="@time_tint" size="60" formatExp="'Eaa'+'·我在'+ @weather_location+'很想你'" fontFamily="mipro-medium" align="center" alignV="center" visibility="eq(#date_font,10)"/>  
+    </Group>  
+    
+    <Button x="#view_width/2" y="370" w="660" h="240" align="center" alignV="center"> 
+      <Triggers> 
+        <Trigger action="up" condition="#ish == 0"> 
+          <IntentCommand action="android.intent.action.MAIN" package="com.android.deskclock" class="com.android.deskclock.DeskClockTabActivity"/> 
+        </Trigger> 
+      </Triggers> 
+    </Button>  
+    <Button x="#view_width/2" y="200" w="640" h="90" align="center" alignV="center"> 
+      <Triggers> 
+        <Trigger action="up" condition="#ish == 0"> 
+          <IntentCommand action="android.intent.action.MAIN" package="com.android.calendar" class="com.android.calendar.homepage.AllInOneActivity"/> 
+        </Trigger> 
+      </Triggers> 
+    </Button> 
+  </Group>  
+  
+  <MusicControl name="music_control" autoShow="true" enableLyric="true" updateLyricInterval="100" visibility="false"> 
+    <Group visibility="#ClockMusic"> 
+      <Image x="#view_width/2" y="-10" w="#view_width" h="#mbg_height" align="center" src="music/mbg.9.png" pivotX="#view_width/2" pivotY="10" scale="#ish"/>  
+      <Rectangle name="bg" x="#view_width/2" y="0" align="center" w="470*#isw" h="100" fillColor="#000000" cornerRadius="90" strokeColor="#26ffffff" weight="3" strokeAlign="inner" alpha="255-255*#ish"/>  
+      <Text x="#view_width/2-135-100*#ish" y="50+30*#ish" w="270+290*#ish" alignV="center" textExp="ifelse(strIsEmpty(@music_control.title),'未知曲目',@music_control.title)" color="#ffffff" size="40+6*#ish" marqueeSpeed="30" bold="true" fontFamily="mipro-medium" alpha="255*#island_element"/>  
+      <Text x="#view_width/2-135-100*#ish" y="50+100*#ish" w="560*#ish" alignV="center" textExp="ifelse(strIsEmpty(@music_control.artist),'',@music_control.artist)" color="#ffffff" size="46" marqueeSpeed="30" fontFamily="mipro-medium" alpha="255*#ish"/>  
+       <!--频谱--> 
+      <Group x="#view_width/2+157*#island_element+(224-#Offset)*#ish" y="60*#ish" alpha="255*#island_element"> 
+        <Rectangle x="0" y="50" alignV="center" w="6" h="18+abs(cos(#time/(12*18))*13*(1-#MusicAni_R))" fillColor="#3618A6" cornerRadius="3"/>  
+        <Rectangle x="10" y="50" alignV="center" w="6" h="40-abs(cos(#time/(14*18))*13*(1-#MusicAni_R))" fillColor="#4F199C" cornerRadius="3"/>  
+        <Rectangle x="10*2" y="50" alignV="center" w="6" h="28+abs(cos(#time/(16*18))*13*(1-#MusicAni_R))" fillColor="#691991" cornerRadius="3"/>  
+        <Rectangle x="10*3" y="50" alignV="center" w="6" h="40-abs(cos(#time/(18*18))*13*(1-#MusicAni_R))" fillColor="#851A85" cornerRadius="3"/>  
+        <Rectangle x="10*4" y="50" alignV="center" w="6" h="28+abs(cos(#time/(20*18))*13*(1-#MusicAni_R))" fillColor="#9E1B7B" cornerRadius="3"/>  
+        <Rectangle x="10*5" y="50" alignV="center" w="6" h="30-abs(cos(#time/(22*18))*13*(1-#MusicAni_R))" fillColor="#B91B70" cornerRadius="3"/> 
+      </Group>  
+
+      
+      <!--专辑图-->  
+      <Group x="#view_width/2-185*#island_element-180*#ish" y="50+60*#ish" w="70" h="70" align="center" alignV="center" pivotX="35" pivotY="35" scale="1+1*#ish" rotation="#_NameHolder_Id" alpha="255*#island_element" layered="true" clip="true"> 
+        <Rectangle w="70" h="70" fillColor="#ff000000" cornerRadius="70"/>  
+        <Image w="70" h="70" src="music/app_small/music.png" srcid="#Music_Types" xfermodeNum="5"/>
+        <Image name="music_album_cover" w="70" h="70" xfermodeNum="5"/> 
+      </Group>  
+      <!--变大-->  
+      <Button name="cover_big" x="#view_width/2" y="50" w="470" h="100" align="center" alignV="center" visibility="#ish == 0"> 
+        <Triggers> 
+          <Trigger action="up"> 
+            <AnimationCommand target="ish" command="play" condition="#ish == 0"/>  
+            <AnimationCommand target="ish_alpha" command="play(0,2000)" condition="#ish == 0"/> 
+          </Trigger>  
+          <Trigger action="down,up,cancel"> 
+            <AnimationCommand target="framerateControllerAni" command="play"/> 
+          </Trigger>  
+          <Trigger action="move"> 
+            <AnimationCommand target="framerateControllerAni" command="play" condition="#frame_rate{55"/> 
+          </Trigger> 
+        </Triggers> 
+      </Button>  
+      <!--放大音乐-->  
+      <Group x="#view_width/2-514" y="300*#ish-300" pivotX="#view_width/2" pivotY="0" scale="1*#ish" visibility="#ish}0"> 
+        <!--播放时间 -->  
+        <Text alpha="100*#ish_alpha" x="60+#Offset" y="280" w="80" alignV="center" textExp="ifelse(strIsEmpty(@music_control.title),'',formatDate('m:ss',#music_control.music_position))" color="#ffffff" size="34" marqueeSpeed="30" fontFamily="mipro-regular"/>  
+        <Text alpha="100*#ish_alpha" x="894-#Offset" y="280" w="80" alignV="center" textExp="ifelse(strIsEmpty(@music_control.title),'',formatDate('m:ss',#music_control.music_duration))" color="#ffffff" size="34" marqueeSpeed="30" fontFamily="mipro-regular"/>  
+        <!-- 进度条 -->  
+        <Rectangle alpha="50*#ish_alpha" x="148+#Offset" y="280" w="730-#Offset*2" h="24" fillColor="#ffffff" cornerRadius="12" alignV="center"/>  
+        <Rectangle alpha="100*#ish_alpha" x="148+#Offset" y="280" w="(730-#Offset*2)*#musicPosition/#music_control.music_duration" h="24" fillColor="#ffffff" cornerRadius="12" alignV="center"/>  
+        <Button name="music_prev" x="236" y="#mbg_height-190" w="140" h="140"> 
+          <Normal> 
+            <Image x="236" y="#mbg_height-190" src="music/prev.png" tint="#ffffff" alpha="255*#ish_alpha"/> 
+          </Normal>  
+          <Pressed> 
+            <Image x="236" y="#mbg_height-190" src="music/prev.png" tint="#ffffff" alpha="100*#ish_alpha"/> 
+          </Pressed> 
+        </Button>  
+        <Button name="music_play" x="446" y="#mbg_height-190" w="140" h="140"> 
+          <Normal> 
+            <Image x="446" y="#mbg_height-190" src="music/play.png" tint="#ffffff" alpha="255*#ish_alpha"/> 
+          </Normal>  
+          <Pressed> 
+            <Image x="446" y="#mbg_height-190" src="music/play.png" tint="#ffffff" alpha="100*#ish_alpha"/> 
+          </Pressed> 
+        </Button>  
+        <Button name="music_pause" x="446" y="#mbg_height-190" w="140" h="140"> 
+          <Normal> 
+            <Image x="446" y="#mbg_height-190" src="music/pause.png" tint="#ffffff" alpha="255*#ish_alpha"/> 
+          </Normal>  
+          <Pressed> 
+            <Image x="446" y="#mbg_height-190" src="music/pause.png" tint="#ffffff" alpha="100*#ish_alpha"/> 
+          </Pressed> 
+        </Button>  
+        <Button name="music_next" x="656" y="#mbg_height-190" w="140" h="140"> 
+          <Normal> 
+            <Image x="656" y="#mbg_height-190" src="music/next.png" tint="#ffffff" alpha="255*#ish_alpha"/> 
+          </Normal>  
+          <Pressed> 
+            <Image x="656" y="#mbg_height-190" src="music/next.png" tint="#ffffff" alpha="100*#ish_alpha"/> 
+          </Pressed> 
+        </Button>  
+        <!-- 缩小音乐 -->  
+        <Button x="0" y="0" w="#view_width" h="280" visibility="#ish == 1">  
+          <Triggers> 
+            <Trigger action="up"> 
+              <AnimationCommand target="ish" command="play(500,0)" condition="#ish == 1"/>  
+              <AnimationCommand target="ish_alpha" command="play(2000,2500)" condition="#ish == 1"/> 
+             <AnimationCommand command="play" target="island_element" delay="400"/>  
+              <AnimationCommand command="play" target="isw" delay="400"/> 
+            </Trigger>  
+            <Trigger action="down,up,cancel"> 
+              <AnimationCommand target="framerateControllerAni" command="play"/> 
+            </Trigger>  
+            <Trigger action="move"> 
+              <AnimationCommand target="framerateControllerAni" command="play" condition="#frame_rate{55"/> 
+            </Trigger> 
+          </Triggers> 
+        </Button> 
+        
+                <!-- 打开音乐app -->  
+        <Button x="840" y="#mbg_height-190" w="140" h="140" visibility="#ish == 1"> 
+        <Image x="840" y="#mbg_height-190" src="music/open.png" tint="#ffffff" alpha="255*#ish_alpha"/> 
+          <Triggers> 
+            <Trigger action="up"> 
+            <IntentCommand action="android.intent.action.MAIN" class="com.miui.player.ui.MusicBrowserActivity" condition="int(@__miui_version_code){=8" package="com.miui.player"/>
+			<IntentCommand action="android.intent.action.MAIN" classExp="@music_control.class" condition="int(@__miui_version_code)}=9" packageExp="@music_control.package"/>
+            </Trigger>  
+          </Triggers> 
+        </Button> 
+        
+      </Group> 
+    </Group>  
+    <!--隐藏显示音乐
+    <Button x="#view_width/2" y="50" w="220+330*#music_hide" h="140" alignV="center" align="center" visibility="#ish == 0"> 
+      <Triggers> 
+        <Trigger action="up"> 
+          <VariableCommand name="music_hide" expression="not(#music_hide)" persist="true"/>  
+          <AnimationCommand target="tips_alpha" command="play" condition="#ish == 0"/>       
+        <AnimationCommand target="isw" command="play" condition="#ish == 0"/>  
+      <AnimationCommand target="island_element" command="play" condition="#ish == 0"/> 
+       <AnimationCommand target="framerateControllerAni" command="play"/> 
+        </Trigger> 
+      </Triggers> 
+    </Button>  
+    <Text x="#view_width/2" y="50" align="center" alignV="center" text="已隐藏音乐，再次点击此处显示" color="@time_tint" size="46" bold="true" fontFamily="mipro-medium" alpha="255*#tips_alpha" visibility="#music_hide"/> 
+ -->  
+  </MusicControl>  
+  
+  <Button name="clock_button" x="0" y="0" w="0" h="0"/> 
+</Clock>

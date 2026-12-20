@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Clock version="1" frameRate="60" screenWidth="1440" resDensity="480" scaleByDensity="false" type="awesome" useVariableUpdater="Battery,DateTime.Day,DateTime.Hour,DateTime.Minute,DateTime.Second">
+	<Button name="clock_button" x="0" y="0" width="1" height="1"/>
+	<VariableBinders>
+		<BroadcastBinder action="broadcast_set">
+			<Variable name="zmsz" type="int" extra="zmszzl"/>
+		</BroadcastBinder>
+		<BroadcastBinder action="initialization">
+			<Variable name="word" type="string" extra="sz_word"/>
+			<Variable name="touxiang" type="string" extra="sz_touxiang"/>
+		</BroadcastBinder>
+		<ContentProviderBinder columns="city_id,city_name,weather_type,aqilevel,description,temperature,forecast_type,tmphighs,tmplows,wind,humidity,sunrise,sunset,pressure,weathernamesfrom,forecast_type,publish_time" countName="hasweather" name="WeatherProvider" uri="content://weather/actualWeatherData/1">
+					<Variable name="weather_temperature_range" type="string" column="temperature_range"/>
+		      <Variable column="temperature" name="qssddwd" type="int"/>
+			<Variable column="city_id" name="weather_city_id" type="string"/>
+			<Variable column="city_name" name="weather_location" type="string"/>
+			<Variable column="weather_type" name="weather_id" type="int"/>
+			<Variable column="temperature" name="weather_temperature" type="string"/>
+			<Variable name="weather_temperature" type="int" column="temperature" row="0"/>
+			<Variable column="aqilevel" name="weather_aqi" type="int"/>
+			<Variable column="sunrise" name="weather_sunrise" type="int"/>
+			<Variable column="sunset" name="weather_sunset" type="int"/>
+			<Variable column="forecast_type" name="weather_forecast_type" type="int"/>
+			<Variable column="wind" name="weather_wind" type="string"/>
+			<Variable column="pressure" name="weather_pressure" type="int"/>
+			<Variable column="humidity" name="weather_humidity" type="int"/>
+			<Variable column="weather_type" name="weather_type" type="string[]"/>
+			<Variable column="description" name="weather_description" type="string"/>
+			<Variable column="weathernamesfrom" name="weather_weathernamesfrom" type="string[]"/>
+			<Variable column="tmphighs" name="weather_temphigh" type="string[]"/>
+			<Variable column="tmplows" name="weather_templow" type="string[]"/>
+			<Variable column="publish_time" name="weather_publish_time" type="string"/>
+			<Trigger>
+				<VariableCommand expression="ifelse(#weather_aqi }= 0 ** #weather_aqi {= 50,&apos;空气质量：优质&apos;,#weather_aqi}50 ** #weather_aqi {= 100,&apos;空气质量：良好&apos;,#weather_aqi}100 ** #weather_aqi {= 150,&apos;空气质量：轻度污染&apos;,#weather_aqi}150 ** #weather_aqi {= 200,&apos;空气质量：中度污染&apos;,#weather_aqi}200 ** #weather_aqi {= 300,&apos;空气质量：严重污染&apos;,#weather_aqi}300,&apos;空气质量：重度污染&apos;,&apos;获取信息异常&apos;)" name="weather_air_quality" type="string"/>
+				<VariableCommand expression="ifelse(#weather_id}25 || #weather_id{0,0, (#weather_id }= 4 ** #weather_id {= 6 || #weather_id }= 8 ** #weather_id {= 11 || #weather_id == 25),4,#weather_id }= 13 ** #weather_id {= 17,13 ,#weather_id }= 18 ** #weather_id {= 21 || #weather_id == 23,18,#weather_id)" name="weatherId"/>
+				<VariableCommand expression="90*(((#hour24-8)*3600000+#minute*60000+#second*1000)/#weather_sunset)-45" name="weather_sun_rotation"/>
+				<VariableCommand expression="max(min(#weather_sun_rotation,45),-45)+45" name="weather_rot_angle"/>
+			</Trigger>
+		</ContentProviderBinder>
+		<ContentProviderBinder columns="aqi,pm25,pm10,so2,no2" countName="hasweatherinfo" dependency="WeatherProvider" uriFormat="content://weatherinfo/aqi/%s" uriParas="@weather_city_id">
+			<Variable column="pm25" name="weather_pm25" type="int"/>
+			<Variable column="no2" name="weather_no2" type="int"/>
+			<Variable column="pm10" name="weather_pm10" type="int"/>
+			<Variable column="so2" name="weather_so2" type="int"/>
+		</ContentProviderBinder>
+		<ContentProviderBinder columns="status" countName="hasResult" name="CountService" uriFormat="content://com.miui.maml.provider/analytics/%s" uriParas="@countParas"/>
+	</VariableBinders>
+	<Var name="touxiang" expression="ifelse(strContains(@touxiang,'com.android.fileexplorer'),strReplaceAll(@touxiang,'content://com.android.fileexplorer.myprovider/external_files/','file:///sdcard/'),strContains(@touxiang,'com.miui.gallery'),strReplaceAll(@touxiang,'content://com.miui.gallery.open/raw/%2Fstorage%2Femulated%2F0%2F','file:///sdcard/'),@touxiang)" type="string" const="true"/>
+	<Var name="why" expression="ifelse(ge(#hour24,0)*le(#hour24,4),'夜深了 !',ge(#hour24,5)*le(#hour24,8),'早晨好 !',ge(#hour24,9)*le(#hour24,11),'上午好 !',ge(#hour24,12)*le(#hour24,13),'中午好 !',ge(#hour24,14)*le(#hour24,17),'下午好 !',ge(#hour24,18)*le(#hour24,19),'傍晚好 !',ge(#hour24,20)*le(#hour24,23),'夜晚好 ',' ')" type="string"/>
+		<VarArray type="string">
+<Vars>
+<Var name="week" index="#day_of_week-1"/>
+</Vars>
+<Items>
+<Item value="周日 "/>
+<Item value="周一 "/>
+<Item value="周二 "/>
+<Item value="周三 "/>
+<Item value="周四 "/>
+<Item value="周五 "/>
+<Item value="周六 "/>
+</Items>
+</VarArray>
+	<Var name="color" expression="ifelse(eq(#applied_light_wallpaper,0),'#ffffff','#000000')" type="string"/>
+	<Var name="haha" expression="ifelse(eq(#applied_light_wallpaper,0),'white','black')" type="string"/>
+	<Group visibility="not(#applied_light_wallpaper)">
+		<Group visibility="eq(#zmsz,0)">
+			<!-- 时钟2-->
+					<Group name="sz2">
+				<Button x="130" y="460" width="350" height="200">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.android.deskclock" class="com.android.deskclock.DeskClockTabActivity"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="130" y="350" align="left" alignV="center" w="350" h="250">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.android.calendar" class="com.android.calendar.AllInOneActivity"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="730" y="130"  w="576" h="530">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.miui.weather2" class="com.miui.weather2.ActivityWeatherMain"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				
+
+				<Image x="55" y="130" w="576" h="530" src="sz4/card_calendar_bg_rect.png"/>
+				<Text x="132" y="200" color="#F97384" size="50" fontFamily="mipro-demibold" textExp="@week+@why"/>
+					<DateTime x="130" y="350" align="left" alignV="center" color="#000000" size="140" format="dd" alpha="200" fontFamily="mipro-medium"/>
+
+	   <DateTime x="130" y="460"  color="#F97384" size="40" format="农历NNNN"  fontFamily="mipro-demibold"/>
+	       <DateTime x="130" y="510" color="#000000" size="75" fontFamily="mipro-demibold" alpha="190"  formatExp="ifelse(#time_format,'HH时mm分','hh时mm分')"/>
+				<Var name="is_rain" expression="ge(#weather_id,4)*le(#weather_id,11)"/>
+				<Var name="is_fog" expression="eq(#weather_id,3)+eq(#weather_id,24)"/>
+				<Var name="is_snow" expression="ge(#weather_id,12)*le(#weather_id,17)"/>
+				<Var name="is_dust" expression="ge(#weather_id,18)*le(#weather_id,21)+eq(#weather_id,23)"/>
+				<Var name="icon_suffix" expression="ifelse(isnull(#weather_id),1,gt(#weather_id,24),1,#weather_id)"/>
+				<Var name="icon_index" expression="ifelse(#is_rain,4,#is_snow,12,#is_dust,18,#is_fog,3,#icon_suffix)"/>
+				<Image x="730" y="130"  w="576" h="530" srcExp="'sz4/weather/weather_'+ #icon_index + '.png'"/>
+				
+						<Text name="loca"		size="50" x="800" y="200" color="#ffffff" textExp="@weather_location" fontFamily="mipro-demibold" alpha="244"/>
+				<Image x="800+#loca.text_width+15" y="220"   srcExp="'sz4/weather/gps.png'"/> 
+			    <Text format="%d°" paras="#qssddwd" align="left" alignV="center" size="140" x="800" y="350" color="#ffffff"  fontFamily="mipro-normol"/>
+					<Text  size="45" x="800" y="482" color="#ffffff" textExp="@weather_description" fontFamily="mipro-demibold" alpha="244"/>
+				<Text  size="47" x="800" y="547" color="#ffffff" textExp="@weather_temperature_range" fontFamily="mipro-demibold" alpha="244"/>
+			</Group>
+			</Group>
+		<Group visibility="eq(#zmsz,2)">
+			<!-- 时钟3-->
+			<Group name="sz3">
+				<Button x="85" y="235" width="350" height="80">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.android.deskclock" class="com.android.deskclock.DeskClockTabActivity"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="724" y="350" w="554" h="324">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.android.calendar" class="com.android.calendar.AllInOneActivity"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="85" y="350" w="554" h="324">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.miui.weather2" class="com.miui.weather2.ActivityWeatherMain"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="#view_width-205" y="190" align="center" alignV="center" w="200" h="200">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.VIEW" class="com.android.thememanager.activity.ThemeTabActivity" package="com.android.thememanager" uri="theme://zhuti.xiaomi.com/list?i.REQUEST_DYNAMIC_FRAGMENT_TYPE=0&amp;S.REQUEST_RESOURCE_CODE=theme&amp;S.REQUEST_RELATED_TITLE=黑黑菌&amp;pageUrl1=&amp;listUrl1=samedesign%3fcategory%3dCompound%26designer%3d黑黑菌&amp;pageKey1=Designer&amp;miref=Test&amp;miback=true"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="85" y="70" w="550" h="120">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.VIEW" class="com.android.thememanager.activity.ThemeTabActivity" package="com.android.thememanager" uri="theme://zhuti.xiaomi.com/list?i.REQUEST_DYNAMIC_FRAGMENT_TYPE=0&amp;S.REQUEST_RESOURCE_CODE=theme&amp;S.REQUEST_RELATED_TITLE=黑黑菌&amp;pageUrl1=&amp;listUrl1=samedesign%3fcategory%3dCompound%26designer%3d黑黑菌&amp;pageKey1=Designer&amp;miref=Test&amp;miback=true"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Image x="#view_width-205" y="190" align="center" alignV="center" src="sz1/profile/tx_bg.png"/>
+				<Group x="#view_width-205" y="190" align="center" alignV="center" w="201" h="201" >
+					<!-- 头像 -->
+					<Image x="0" y="0" src="sz1/profile/tx.png"/>
+					<Image w="201" h="201" x="0" y="0" src="@touxiang" srcType="Uri">
+						<Mask x="0" y="0" src="sz1/profile/tx_mask.png"/>
+					</Image>
+				</Group>
+				<Text name="dbjs1" x="85" y="70" size="90" color="#FFFFFF" textExp="ifelse(len(@word),@word,'Hi，Welcome！')" fontFamily="mipro-demibold"/>
+				<Time space="0" src="sz1/num/86/n.png" x="85" y="235" name="time86"/>
+				<Image x="85+#time86.bmp_width+20" y="235" src="sz1/num/86/ampm.png" srcid="#ampm"/>
+				<Image x="724" y="350"  w="554" h="324" src="sz1/calbj.png"/>
+				<Text x="800" y="390" color="#F97384" size="50" fontFamily="mipro-demibold" text="今天是："/>
+				<DateTime x="800" y="509" align="left" alignV="center" color="#000000" size="59" format="M月d日 E" alpha="200" fontFamily="mipro-demibold"/>
+				<DateTime x="940" y="740" align="left" alignV="bottom" color="#F97384" size="220" format="dd" alpha="50" fontFamily="mipro-regular"/>
+				<DateTime x="800" y="589" align="left" alignV="center" color="#000000" size="52" format="NNNN" alpha="135" fontFamily="mipro-demibold"/>
+				<Var name="is_rain" expression="ge(#weather_id,4)*le(#weather_id,11)"/>
+				<Var name="is_fog" expression="eq(#weather_id,3)+eq(#weather_id,24)"/>
+				<Var name="is_snow" expression="ge(#weather_id,12)*le(#weather_id,17)"/>
+				<Var name="is_dust" expression="ge(#weather_id,18)*le(#weather_id,21)+eq(#weather_id,23)"/>
+				<Var name="icon_suffix" expression="ifelse(isnull(#weather_id),1,gt(#weather_id,24),1,#weather_id)"/>
+				<Var name="icon_index" expression="ifelse(#is_rain,4,#is_snow,12,#is_dust,18,#is_fog,3,#icon_suffix)"/>
+				<Image x="85" y="350" w="554" h="324" srcExp="'sz1/weather/weather_'+ #icon_index + '.png'"/>
+				<Text size="40" x="143" y="390" color="#ffffff" textExp="@weather_location+' '+@weather_description" fontFamily="mipro-demibold" alpha="204"/>
+			
+				  <Text format="%d°" paras="#qssddwd" size="100" x="143" y="440" color="#ffffff"  fontFamily="mipro-medium"/>
+		
+			</Group>
+		</Group>
+		<Group visibility="eq(#zmsz,1)">
+			<!--时钟1-->
+			<Group name="sz1">
+				<Image x="85" y="25" w="554" h="324" src="sz1/calbj.png"/>
+				<Button x="163" y="75" width="350" height="50">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.android.deskclock" class="com.android.deskclock.DeskClockTabActivity"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="143" y="160" w="300" h="160">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.android.calendar" class="com.android.calendar.AllInOneActivity"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="704" y="25" w="544" h="324">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.miui.weather2" class="com.miui.weather2.ActivityWeatherMain"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="105" y="410" w="283" h="275">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.android.settings" class="com.miui.securitycenter.Main"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<DateTime x="143" y="75" color="#F97384" size="48" fontFamily="mipro-demibold" formatExp="ifelse(#time_format,'现在是:HH时mm分','现在是:hh时mm分')"/>
+				<DateTime x="143" y="184" align="left" alignV="center" color="#000000" size="59" format="M月d日 E" alpha="200" fontFamily="mipro-demibold"/>
+				<DateTime x="284" y="415" align="left" alignV="bottom" color="#F97384" size="220" format="dd" alpha="50" fontFamily="mipro-regular"/>
+				<DateTime x="143" y="264" align="left" alignV="center" color="#000000" size="52" format="NNNN" alpha="135" fontFamily="mipro-demibold"/>
+				<Var name="is_rain" expression="ge(#weather_id,4)*le(#weather_id,11)"/>
+				<Var name="is_fog" expression="eq(#weather_id,3)+eq(#weather_id,24)"/>
+				<Var name="is_snow" expression="ge(#weather_id,12)*le(#weather_id,17)"/>
+				<Var name="is_dust" expression="ge(#weather_id,18)*le(#weather_id,21)+eq(#weather_id,23)"/>
+				<Var name="icon_suffix" expression="ifelse(isnull(#weather_id),1,gt(#weather_id,24),1,#weather_id)"/>
+				<Var name="icon_index" expression="ifelse(#is_rain,4,#is_snow,12,#is_dust,18,#is_fog,3,#icon_suffix)"/>
+				<Image x="724" y="25" w="554" h="324"  srcExp="'sz1/weather/weather_'+ #icon_index + '.png'"/>
+				<Text size="40" x="770" y="65" color="#ffffff" textExp="@weather_location+' '+@weather_description" fontFamily="mipro-demibold" alpha="204"/>
+
+							  <Text format="%d°" paras="#qssddwd" size="100" x="770" y="115" color="#ffffff"  fontFamily="mipro-medium"/>
+				<Image x="85" y="410" w="293" h="275" src="sz2/battery/card_battery_bg.png"/>
+				<Text color="#ffffff" size="48" bold="true" x="124" y="470" format="%d%%" paras="#battery_level" fontFamily="mipro-demibold"/>
+				<Image x="150" y="560" w="169" h="96" src="sz2/battery/battery_bg.png"/>
+				<Image x="330" y="401" src="sz2/battery/battery_charging.png" visibility="eq(#battery_state,1)+eq(#battery_state,3)"/>
+				<Group x="159" y="571.5" w="140" h="74" clip="true">
+					<Image x="0-(100-#battery_level)/100*140" y="0" w="140" h="74" src="sz2/battery/battery_bar.png">
+						<Mask x="0" y="0" w="140" h="74" src="sz2/battery/battery_bar.png" align="absolute"/>
+					</Image>
+				</Group>
+				<MusicControl name="music_control" defAlbumCover="music/default_cover.png" enableLyric="true" autoShow="false" updateLyricInterval="80">
+					<Image x="460" y="410" w="819" h="277" src="music/card_music_bg.png"/>
+					<Text name="music_track" textExp="ifelse(len(@music_control.title),@music_control.title,'MUSIC')" fontFamily="mipro-demibold" x="730" y="480" w="400" size="35" color="#f97384" marqueeSpeed="50"/>
+					<Text name="music_artist" textExp="ifelse(len(@music_control.artist),@music_control.artist,'ARTIST')" fontFamily="mipro-demibold" x="730" y="540" w="357" size="26" color="#000000" alpha="140" marqueeSpeed="50"/>
+					<Image name="music_album_cover" x="506" y="458" w="185" h="185">
+						<Mask w="185" h="185" src="music/mask.png"/>
+					</Image>
+					Button name="music_prev" x="839" y="553" w="98" h="98">
+						Normal>
+							Image x="839" y="553" w="98" h="98" src="music/prev.png"/>
+						/Normal>
+						Pressed>
+							Image x="839" y="553" w="105" h="105" src="music/prev.png"/>
+						/Pressed>
+					/Button>
+					<Button name="music_play" x="916" y="488" w="200" h="140">
+						<Normal>
+							<Image x="916" y="488" w="200" h="140" src="music/play.png"/>
+						</Normal>
+						<Pressed>
+							<Image x="916" y="488" w="200" h="140" src="music/play.png"/>
+						</Pressed>
+					</Button>
+					<Button name="music_pause" x="916" y="488" w="200" h="140">
+						<Normal>
+							<Image x="916" y="488" w="200" h="140" src="music/pause.png"/>
+						</Normal>
+						<Pressed>
+							<Image x="916" y="488" w="200" h="140" src="music/pause.png"/>
+						</Pressed>
+					</Button>
+					<Button name="music_next" x="1156" y="533" w="44" h="60">
+						<Normal>
+							<Image x="1150" y="533" w="34" h="50" src="music/next.png"/>
+						</Normal>
+						<Pressed>
+							<Image x="1150" y="533" w="34" h="50" src="music/next.png"/>
+						</Pressed>
+					</Button>
+					Rectangle x="908" y="487" w="237" h="23" fillColor="#F45967" cornerRadius="11.5"/>
+					Rectangle x="908" y="487" w="(#music_control.music_position/#music_control.music_duration)*237" h="23" fillColor="#7987E8" cornerRadius="11.5"/>
+					Circle r="20" strokeColor="#332F70" x="908+(#music_control.music_position/#music_control.music_duration)*237" y="498" alignV="center" fillColor="#332F70"/>
+					<Button x="486" y="458" w="185" h="185" alignChildren="true">
+						<Triggers>
+							<Trigger action="up">
+
+		 <IntentCommand action="android.intent.action.MAIN" class="com.miui.player.ui.MusicBrowserActivity" condition="eq(#yyy,0)" package="com.miui.player"/>
+  <IntentCommand action="android.intent.action.MAIN" class="com.netease.cloudmusic.activity.LoadingActivity" condition="eq(#yyy,1)" package="com.netease.cloudmusic"/>
+          <IntentCommand action="android.intent.action.MAIN" class="com.tencent.qqmusic.activity.AppStarterActivity" condition="eq(#yyy,2)" package="com.tencent.qqmusic"/>
+         
+          <IntentCommand action="android.intent.action.MAIN" class="fm.xiami.main.SplashActivity" condition="eq(#yyy,3)" package="fm.xiami.main"/>
+         <IntentCommand action="android.intent.action.MAIN" class="com.kugou.android.app.splash.SplashActivity" condition="eq(#yyy,4)" package="com.kugou.android"/>
+		 	<IntentCommand action="android.intent.action.MAIN" package="cn.kuwo.player" class="cn.kuwo.player.activities.EntryActivity" condition="eq(#yyy,5)"/>
+			<IntentCommand action="android.intent.action.MAIN" package="com.apple.android.music" class="com.apple.android.music.onboarding.activities.SplashActivity" condition="eq(#yyy,6)"/>
+								<ExternCommand command="unlock"/>
+							</Trigger>
+						</Triggers>
+					</Button>
+				</MusicControl>
+			</Group>
+		</Group>
+		<Group visibility="eq(#zmsz,3)">
+		<!--时钟4-->
+			<Group name="sz4">
+				<Button x="75" y="231" width="230" height="80">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.android.deskclock" class="com.android.deskclock.DeskClockTabActivity"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="75+#time92.bmp_width" y="231" w="200" h="80">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.android.calendar" class="com.android.calendar.AllInOneActivity"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="75" y="352" w="200" h="70">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.miui.weather2" class="com.miui.weather2.ActivityWeatherMain"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="75" y="70" w="600" h="120">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.VIEW" class="com.android.thememanager.activity.ThemeTabActivity" package="com.android.thememanager" uri="theme://zhuti.xiaomi.com/list?i.REQUEST_DYNAMIC_FRAGMENT_TYPE=0&amp;S.REQUEST_RESOURCE_CODE=theme&amp;S.REQUEST_RELATED_TITLE=黑黑菌&amp;pageUrl1=&amp;listUrl1=samedesign%3fcategory%3dCompound%26designer%3d黑黑菌&amp;pageKey1=Designer&amp;miref=Test&amp;miback=true"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Text name="dbjs1" x="75" y="70" size="95" color="#ffffff" textExp="ifelse(len(@word),@word,'Hi，Welcome！')" fontFamily="mipro-demibold"/>
+				<Time space="0" src="sz3/num/92/n.png" x="75" y="231" name="time92"/>
+				<Image x="75+#time92.bmp_width" y="231" w="27" h="78" src="sz3/num/92/n_dot1.png"/>
+				<Image x="75+#time92.bmp_width+27" y="261" w="100" h="48" src="sz3/num/50/w.png" srcid="#day_of_week"/>
+				<Group x="75+#time92.bmp_width+27+100+18" y="261-2">
+					<ImageNumber name="month50" x="0" y="0" src="sz3/num/50/n.png" number="#month+1"/>
+					<Image x="#month50.bmp_width" y="0" w="19" h="51" src="sz3/num/50/n_p.png"/>
+					<ImageNumber x="#month50.bmp_width+19" y="0" src="sz3/num/50/n.png" number="#date"/>
+				</Group>
+				<Text x="75" y="352" color="#ffffff" alpha="204" size="58" textExp="@weather_description+' '+@weather_temperature" fontFamily="mipro-demibold"/>
+			</Group>
+		</Group>
+	</Group>
+	<Group visibility="#applied_light_wallpaper">
+		<Group visibility="eq(#zmsz,0)">
+			<!-- 时钟2-->
+					<Group name="sz2">
+				<Button x="130" y="460" width="350" height="200">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.android.deskclock" class="com.android.deskclock.DeskClockTabActivity"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="130" y="350" align="left" alignV="center" w="350" h="250">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.android.calendar" class="com.android.calendar.AllInOneActivity"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="730" y="130"  w="576" h="530">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.miui.weather2" class="com.miui.weather2.ActivityWeatherMain"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				
+
+				<Image x="55" y="130" w="576" h="530" src="dark/sz4/card_calendar_bg_rect.png"/>
+				<Text x="132" y="200" color="#F97384" size="50" fontFamily="mipro-demibold" textExp="@week+@why"/>
+					<DateTime x="130" y="350" align="left" alignV="center" color="#000000" size="140" format="dd" alpha="200" fontFamily="mipro-medium"/>
+	   Text x="130" y="460"  color="#F97384" size="40"  text="NOW TIME" fontFamily="mipro-demibold"/
+	   	   <DateTime x="130" y="460"  color="#F97384" size="40" format="农历NNNN"  fontFamily="mipro-demibold"/>
+	       <DateTime x="130" y="510" color="#000000" size="75" fontFamily="mipro-demibold" alpha="190"  formatExp="ifelse(#time_format,'HH时mm分','hh时mm分')"/>
+				<Var name="is_rain" expression="ge(#weather_id,4)*le(#weather_id,11)"/>
+				<Var name="is_fog" expression="eq(#weather_id,3)+eq(#weather_id,24)"/>
+				<Var name="is_snow" expression="ge(#weather_id,12)*le(#weather_id,17)"/>
+				<Var name="is_dust" expression="ge(#weather_id,18)*le(#weather_id,21)+eq(#weather_id,23)"/>
+				<Var name="icon_suffix" expression="ifelse(isnull(#weather_id),1,gt(#weather_id,24),1,#weather_id)"/>
+				<Var name="icon_index" expression="ifelse(#is_rain,4,#is_snow,12,#is_dust,18,#is_fog,3,#icon_suffix)"/>
+				<Image x="730" y="130"  w="576" h="530" srcExp="'sz4/weather/weather_'+ #icon_index + '.png'"/>
+				
+						<Text name="loca"		size="50" x="800" y="200" color="#ffffff" textExp="@weather_location" fontFamily="mipro-demibold" alpha="244"/>
+				<Image x="800+#loca.text_width+15" y="220"   srcExp="'sz4/weather/gps.png'"/> 
+			    <Text format="%d°" paras="#qssddwd" align="left" alignV="center" size="140" x="800" y="350" color="#ffffff"  fontFamily="mipro-normol"/>
+					<Text  size="45" x="800" y="482" color="#ffffff" textExp="@weather_description" fontFamily="mipro-demibold" alpha="244"/>
+				<Text  size="47" x="800" y="547" color="#ffffff" textExp="@weather_temperature_range" fontFamily="mipro-demibold" alpha="244"/>
+			</Group>
+			</Group>
+		<Group visibility="eq(#zmsz,2)">
+				<!-- 时钟3-->
+			<Group name="sz3">
+				<Button x="85" y="235" width="350" height="80">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.android.deskclock" class="com.android.deskclock.DeskClockTabActivity"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="724" y="350" w="554" h="324">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.android.calendar" class="com.android.calendar.AllInOneActivity"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="85" y="350" w="554" h="324">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.miui.weather2" class="com.miui.weather2.ActivityWeatherMain"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="#view_width-205" y="190" align="center" alignV="center" w="200" h="200">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.VIEW" class="com.android.thememanager.activity.ThemeTabActivity" package="com.android.thememanager" uri="theme://zhuti.xiaomi.com/list?i.REQUEST_DYNAMIC_FRAGMENT_TYPE=0&amp;S.REQUEST_RESOURCE_CODE=theme&amp;S.REQUEST_RELATED_TITLE=黑黑菌&amp;pageUrl1=&amp;listUrl1=samedesign%3fcategory%3dCompound%26designer%3d黑黑菌&amp;pageKey1=Designer&amp;miref=Test&amp;miback=true"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="85" y="70" w="550" h="120">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.VIEW" class="com.android.thememanager.activity.ThemeTabActivity" package="com.android.thememanager" uri="theme://zhuti.xiaomi.com/list?i.REQUEST_DYNAMIC_FRAGMENT_TYPE=0&amp;S.REQUEST_RESOURCE_CODE=theme&amp;S.REQUEST_RELATED_TITLE=黑黑菌&amp;pageUrl1=&amp;listUrl1=samedesign%3fcategory%3dCompound%26designer%3d黑黑菌&amp;pageKey1=Designer&amp;miref=Test&amp;miback=true"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Image x="#view_width-205" y="190" align="center" alignV="center" src="dark/sz1/profile/tx_bg.png"/>
+				<Group x="#view_width-205" y="190" align="center" alignV="center" w="200" h="200" >
+					<!-- 头像 -->
+					<Image x="0" y="0" src="dark/sz1/profile/tx.png"/>
+					<Image w="210" h="210" x="0" y="0" src="@touxiang" srcType="Uri">
+						<Mask x="0" y="0" src="dark/sz1/profile/tx_mask.png"/>
+					</Image>
+				</Group>
+				<Text name="dbjs1" x="85" y="70" size="90" color="#656666" textExp="ifelse(len(@word),@word,'Hi，Welcome！')" fontFamily="mipro-demibold"/>
+				<Time space="0" src="dark/sz1/num/86/n.png" x="85" y="235" name="time86"/>
+				<Image x="85+#time86.bmp_width+20" y="235" src="dark/sz1/num/86/ampm.png" srcid="#ampm"/>
+				<Image x="724" y="350" w="554" h="324" src="dark/sz1/calbj.png"/>
+				<Text x="800" y="390" color="#F97384" size="50" fontFamily="mipro-demibold" text="今天是："/>
+				<DateTime x="800" y="509" align="left" alignV="center" color="#000000" size="59" format="M月d日 E" alpha="200" fontFamily="mipro-demibold"/>
+				<DateTime x="920" y="740" align="left" alignV="bottom" color="#F97384" size="220" format="dd" alpha="50" fontFamily="mipro-regular"/>
+				<DateTime x="800" y="589" align="left" alignV="center" color="#000000" size="52" format="农历NNNN" alpha="135" fontFamily="mipro-demibold"/>
+				<Var name="is_rain" expression="ge(#weather_id,4)*le(#weather_id,11)"/>
+				<Var name="is_fog" expression="eq(#weather_id,3)+eq(#weather_id,24)"/>
+				<Var name="is_snow" expression="ge(#weather_id,12)*le(#weather_id,17)"/>
+				<Var name="is_dust" expression="ge(#weather_id,18)*le(#weather_id,21)+eq(#weather_id,23)"/>
+				<Var name="icon_suffix" expression="ifelse(isnull(#weather_id),1,gt(#weather_id,24),1,#weather_id)"/>
+				<Var name="icon_index" expression="ifelse(#is_rain,4,#is_snow,12,#is_dust,18,#is_fog,3,#icon_suffix)"/>
+				<Image x="85" y="350" w="554" h="324" srcExp="'sz1/weather/weather_'+ #icon_index + '.png'"/>
+				<Text size="40" x="143" y="390" color="#ffffff" textExp="@weather_location+' '+@weather_description" fontFamily="mipro-demibold" alpha="204"/>
+
+								  <Text format="%d°" paras="#qssddwd" size="100" x="143" y="440" color="#ffffff"  fontFamily="mipro-medium"/>
+			</Group>
+		</Group>
+		<Group visibility="eq(#zmsz,1)">
+			<!--时钟1-->
+			<Group name="sz1">
+				<Image x="85" y="25" w="554" h="324" src="dark/sz1/calbj.png"/>
+				<Button x="163" y="75" width="350" height="50">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.android.deskclock" class="com.android.deskclock.DeskClockTabActivity"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="143" y="160" w="300" h="160">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.android.calendar" class="com.android.calendar.AllInOneActivity"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="704" y="25" w="544" h="324">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.miui.weather2" class="com.miui.weather2.ActivityWeatherMain"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="105" y="410" w="283" h="275">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.android.settings" class="com.miui.securitycenter.Main"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<DateTime x="143" y="75" color="#F97384" size="48" fontFamily="mipro-demibold" formatExp="ifelse(#time_format,'现在是:HH时mm分','现在是:hh时mm分')"/>
+				<DateTime x="143" y="184" align="left" alignV="center" color="#000000" size="59" format="M月d日 E" alpha="200" fontFamily="mipro-demibold"/>
+				<DateTime x="284" y="415" align="left" alignV="bottom" color="#F97384" size="220" format="dd" alpha="50" fontFamily="mipro-regular"/>
+				<DateTime x="143" y="264" align="left" alignV="center" color="#000000" size="52" format="NNNN" alpha="135" fontFamily="mipro-demibold"/>
+				<Var name="is_rain" expression="ge(#weather_id,4)*le(#weather_id,11)"/>
+				<Var name="is_fog" expression="eq(#weather_id,3)+eq(#weather_id,24)"/>
+				<Var name="is_snow" expression="ge(#weather_id,12)*le(#weather_id,17)"/>
+				<Var name="is_dust" expression="ge(#weather_id,18)*le(#weather_id,21)+eq(#weather_id,23)"/>
+				<Var name="icon_suffix" expression="ifelse(isnull(#weather_id),1,gt(#weather_id,24),1,#weather_id)"/>
+				<Var name="icon_index" expression="ifelse(#is_rain,4,#is_snow,12,#is_dust,18,#is_fog,3,#icon_suffix)"/>
+				<Image x="724" y="25" w="554" h="324"  srcExp="'sz1/weather/weather_'+ #icon_index + '.png'"/>
+				<Text size="40" x="770" y="65" color="#ffffff" textExp="@weather_location+' '+@weather_description" fontFamily="mipro-demibold" alpha="204"/>
+
+							  <Text format="%d°" paras="#qssddwd" size="100" x="770" y="115" color="#ffffff"  fontFamily="mipro-medium"/>
+				<Image x="85" y="410" w="293" h="275" src="sz2/battery/card_battery_bg.png"/>
+				<Text color="#ffffff" size="48" bold="true" x="124" y="470" format="%d%%" paras="#battery_level" fontFamily="mipro-demibold"/>
+				<Image x="150" y="560" w="169" h="96" src="sz2/battery/battery_bg.png"/>
+				<Image x="330" y="401" src="sz2/battery/battery_charging.png" visibility="eq(#battery_state,1)+eq(#battery_state,3)"/>
+				<Group x="159" y="571.5" w="140" h="74" clip="true">
+					<Image x="0-(100-#battery_level)/100*140" y="0" w="140" h="74" src="sz2/battery/battery_bar.png">
+						<Mask x="0" y="0" w="140" h="74" src="sz2/battery/battery_bar.png" align="absolute"/>
+					</Image>
+				</Group>
+				<MusicControl name="music_control" defAlbumCover="music/default_cover.png" enableLyric="true" autoShow="false" updateLyricInterval="80">
+					<Image x="460" y="410" w="819" h="277" src="dark/music/card_music_bg.png"/>
+					<Text name="music_track" textExp="ifelse(len(@music_control.title),@music_control.title,'MUSIC')" fontFamily="mipro-demibold" x="730" y="480" w="400" size="35" color="#f97384" marqueeSpeed="50"/>
+					<Text name="music_artist" textExp="ifelse(len(@music_control.artist),@music_control.artist,'ARTIST')" fontFamily="mipro-demibold" x="730" y="540" w="357" size="26" color="#000000" alpha="140" marqueeSpeed="50"/>
+					<Image name="music_album_cover" x="506" y="458" w="185" h="185">
+						<Mask w="185" h="185" src="music/mask.png"/>
+					</Image>
+					Button name="music_prev" x="839" y="553" w="98" h="98">
+						Normal>
+							Image x="839" y="553" w="98" h="98" src="music/prev.png"/>
+						/Normal>
+						Pressed>
+							Image x="839" y="553" w="105" h="105" src="music/prev.png"/>
+						/Pressed>
+					/Button>
+					<Button name="music_play" x="916" y="488" w="200" h="140">
+						<Normal>
+							<Image x="916" y="488" w="200" h="140" src="music/play.png"/>
+						</Normal>
+						<Pressed>
+							<Image x="916" y="488" w="200" h="140" src="music/play.png"/>
+						</Pressed>
+					</Button>
+					<Button name="music_pause" x="916" y="488" w="200" h="140">
+						<Normal>
+							<Image x="916" y="488" w="200" h="140" src="music/pause.png"/>
+						</Normal>
+						<Pressed>
+							<Image x="916" y="488" w="200" h="140" src="music/pause.png"/>
+						</Pressed>
+					</Button>
+					<Button name="music_next" x="1156" y="533" w="44" h="60">
+						<Normal>
+							<Image x="1150" y="533" w="34" h="50" src="music/next.png"/>
+						</Normal>
+						<Pressed>
+							<Image x="1150" y="533" w="34" h="50" src="music/next.png"/>
+						</Pressed>
+					</Button>
+					Rectangle x="908" y="487" w="237" h="23" fillColor="#F45967" cornerRadius="11.5"/>
+					Rectangle x="908" y="487" w="(#music_control.music_position/#music_control.music_duration)*237" h="23" fillColor="#7987E8" cornerRadius="11.5"/>
+					Circle r="20" strokeColor="#332F70" x="908+(#music_control.music_position/#music_control.music_duration)*237" y="498" alignV="center" fillColor="#332F70"/>
+					<Button x="486" y="458" w="185" h="185" alignChildren="true">
+						<Triggers>
+							<Trigger action="up">
+						
+		 <IntentCommand action="android.intent.action.MAIN" class="com.miui.player.ui.MusicBrowserActivity" condition="eq(#yyy,0)" package="com.miui.player"/>
+  <IntentCommand action="android.intent.action.MAIN" class="com.netease.cloudmusic.activity.LoadingActivity" condition="eq(#yyy,1)" package="com.netease.cloudmusic"/>
+          <IntentCommand action="android.intent.action.MAIN" class="com.tencent.qqmusic.activity.AppStarterActivity" condition="eq(#yyy,2)" package="com.tencent.qqmusic"/>
+         
+          <IntentCommand action="android.intent.action.MAIN" class="fm.xiami.main.SplashActivity" condition="eq(#yyy,3)" package="fm.xiami.main"/>
+         <IntentCommand action="android.intent.action.MAIN" class="com.kugou.android.app.splash.SplashActivity" condition="eq(#yyy,4)" package="com.kugou.android"/>
+		 	<IntentCommand action="android.intent.action.MAIN" package="cn.kuwo.player" class="cn.kuwo.player.activities.EntryActivity" condition="eq(#yyy,5)"/>
+			<IntentCommand action="android.intent.action.MAIN" package="com.apple.android.music" class="com.apple.android.music.onboarding.activities.SplashActivity" condition="eq(#yyy,6)"/>
+								<ExternCommand command="unlock"/>
+							</Trigger>
+						</Triggers>
+					</Button>
+				</MusicControl>
+			</Group>
+		</Group>
+		<Group visibility="eq(#zmsz,3)">
+				<!--时钟4-->
+			<Group name="sz4">
+				<Button x="75" y="231" width="230" height="80">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.android.deskclock" class="com.android.deskclock.DeskClockTabActivity"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="75+#time92.bmp_width" y="231" w="200" h="80">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.android.calendar" class="com.android.calendar.AllInOneActivity"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="75" y="352" w="200" h="70">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.MAIN" package="com.miui.weather2" class="com.miui.weather2.ActivityWeatherMain"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Button x="75" y="70" w="600" h="120">
+					<Triggers>
+						<Trigger action="up">
+							<IntentCommand action="android.intent.action.VIEW" class="com.android.thememanager.activity.ThemeTabActivity" package="com.android.thememanager" uri="theme://zhuti.xiaomi.com/list?i.REQUEST_DYNAMIC_FRAGMENT_TYPE=0&amp;S.REQUEST_RESOURCE_CODE=theme&amp;S.REQUEST_RELATED_TITLE=黑黑菌&amp;pageUrl1=&amp;listUrl1=samedesign%3fcategory%3dCompound%26designer%3d黑黑菌&amp;pageKey1=Designer&amp;miref=Test&amp;miback=true"/>
+						</Trigger>
+					</Triggers>
+				</Button>
+				<Text name="dbjs1" x="75" y="70" size="95" color="#656666" textExp="ifelse(len(@word),@word,'Hi，Welcome！')" fontFamily="mipro-demibold"/>
+				<Time space="0" src="dark/sz3/num/92/n.png" x="75" y="231" name="time92"/>
+				<Image x="75+#time92.bmp_width" y="231" w="27" h="78" src="dark/sz3/num/92/n_dot1.png"/>
+				<Image x="75+#time92.bmp_width+27" y="261" w="100" h="48" src="dark/sz3/num/50/w.png" srcid="#day_of_week"/>
+				<Group x="75+#time92.bmp_width+27+100+18" y="261-2">
+					<ImageNumber name="month50" x="0" y="0" src="dark/sz3/num/50/n.png" number="#month+1"/>
+					<Image x="#month50.bmp_width" y="0" w="19" h="51" src="dark/sz3/num/50/n_p.png"/>
+					<ImageNumber x="#month50.bmp_width+19" y="0" src="dark/sz3/num/50/n.png" number="#date"/>
+				</Group>
+				<Text x="75" y="352" color="#656666" alpha="204" size="58" textExp="@weather_description+' '+@weather_temperature" fontFamily="mipro-demibold"/>
+			</Group>
+		</Group>
+	</Group>
+</Clock>

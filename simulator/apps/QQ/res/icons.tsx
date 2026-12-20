@@ -1,0 +1,3 @@
+export { Mic as IcMic, ChevronLeft as IcBack, ChevronRight as IcNext, MessageCircle as IcMessage, UserRound as IcContacts, CircleStar as IcDynamics, Search as IcSearch, Plus as IcPlus, MoreHorizontal as IcMore, Image as IcImage, Camera as IcCamera, Heart as IcLike, Share2 as IcShare, Flag as IcFlag, X as IcClose, Smile as IcSmile, Settings as IcSettings, Eye as IcEye, Check as IcCheck, Send as IcSend, House as IcHome, Video as IcVideo, Star as IcStar, Pencil as IcEdit, UserRound as IcPerson, Play as IcPlay, AtSign as IcAt, Bookmark as IcBookmark } from 'lucide-react';
+
+export { Phone as IcPhone, FileText as IcFile, Keyboard as IcKeyboard, Copy as IcCopy, Reply as IcReply, Delete as IcDelete } from 'lucide-react';

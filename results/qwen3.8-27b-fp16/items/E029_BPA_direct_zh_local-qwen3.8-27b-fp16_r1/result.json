@@ -1,0 +1,55 @@
+{
+  "key": "E029_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+  "task_id": "E029",
+  "condition": "BPA_direct",
+  "language": "zh",
+  "model": "local-qwen3.8-27b-fp16",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797752708.395929,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 12,
+      "review": {
+        "success": true,
+        "clean": true,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "weibo",
+              "user",
+              "likedPostIds"
+            ],
+            "expected": [
+              "subject001-post-01",
+              "subject001-post-02"
+            ],
+            "actual": [
+              "subject001-post-01",
+              "subject001-post-02"
+            ],
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 120,
+  "steps": 12,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797752835.6841414
+}

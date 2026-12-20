@@ -1,0 +1,166 @@
+{
+  "imageDrafts": {},
+  "user": {
+    "id": "me",
+    "username": "river.notes",
+    "name": "River Lane",
+    "bio": "Little moments, everyday.",
+    "avatar": "desk",
+    "postIds": [],
+    "commentIds": [],
+    "messageIds": [],
+    "likedPostIds": [],
+    "savedPostIds": [],
+    "followingUserIds": []
+  },
+  "posts": {
+    "ig-post-01": {
+      "id": "ig-post-01",
+      "authorId": "maya",
+      "images": [
+        "street"
+      ],
+      "caption": "A little walk before the city wakes up. ☀️",
+      "createdAt": 1788910000001
+    },
+    "ig-post-02": {
+      "id": "ig-post-02",
+      "authorId": "leo",
+      "images": [
+        "cafe"
+      ],
+      "caption": "A good coffee and nowhere to rush.",
+      "createdAt": 1788910000002
+    },
+    "ig-post-03": {
+      "id": "ig-post-03",
+      "authorId": "nina",
+      "images": [
+        "cat"
+      ],
+      "caption": "Sunday supervisor 🐾",
+      "createdAt": 1788910000003
+    },
+    "ig-post-04": {
+      "id": "ig-post-04",
+      "authorId": "maya",
+      "images": [
+        "dinner"
+      ],
+      "caption": "Around the table with my favourite people.",
+      "createdAt": 1788910000004
+    },
+    "ig-post-05": {
+      "id": "ig-post-05",
+      "authorId": "leo",
+      "images": [
+        "tram"
+      ],
+      "caption": "The long way home.",
+      "createdAt": 1788910000005
+    },
+    "ig-post-06": {
+      "id": "ig-post-06",
+      "authorId": "nina",
+      "images": [
+        "basketball"
+      ],
+      "caption": "One more game before sunset.",
+      "createdAt": 1788910000006
+    },
+    "ig-reel-01": {
+      "id": "ig-reel-01",
+      "authorId": "maya",
+      "images": [
+        "street"
+      ],
+      "caption": "A little walk before the city wakes up. ☀️",
+      "createdAt": 1788910000001,
+      "video": "street"
+    },
+    "ig-reel-02": {
+      "id": "ig-reel-02",
+      "authorId": "leo",
+      "images": [
+        "cafe"
+      ],
+      "caption": "A good coffee and nowhere to rush.",
+      "createdAt": 1788910000002,
+      "video": "cafe"
+    }
+  },
+  "comments": {
+    "ig-comment-01": {
+      "id": "ig-comment-01",
+      "postId": "ig-post-01",
+      "parentCommentId": null,
+      "authorId": "leo",
+      "body": "Love the morning light here.",
+      "createdAt": 1788910001001
+    },
+    "ig-comment-02": {
+      "id": "ig-comment-02",
+      "postId": "ig-post-01",
+      "parentCommentId": null,
+      "authorId": "nina",
+      "body": "Adding this walk to my weekend list.",
+      "createdAt": 1788910001002
+    },
+    "ig-comment-reply": {
+      "id": "ig-comment-reply",
+      "postId": "ig-post-01",
+      "parentCommentId": "ig-comment-01",
+      "authorId": "maya",
+      "body": "My favourite time of day!",
+      "createdAt": 1788910001010
+    }
+  },
+  "chats": {
+    "weekend-plans": {
+      "id": "weekend-plans",
+      "title": "Weekend Plans",
+      "memberIds": [
+        "me",
+        "maya",
+        "leo",
+        "nina"
+      ],
+      "messageIds": [
+        "ig-message-01",
+        "ig-message-02"
+      ]
+    },
+    "maya": {
+      "id": "maya",
+      "title": "Maya Chen",
+      "memberIds": [
+        "me",
+        "maya"
+      ],
+      "messageIds": []
+    }
+  },
+  "messages": {
+    "ig-message-01": {
+      "id": "ig-message-01",
+      "chatId": "weekend-plans",
+      "senderId": "maya",
+      "body": "Anyone up for coffee on Saturday?",
+      "createdAt": 1788910002000
+    },
+    "ig-message-02": {
+      "id": "ig-message-02",
+      "chatId": "weekend-plans",
+      "senderId": "leo",
+      "body": "Count me in! ☕",
+      "createdAt": 1788910002100
+    }
+  },
+  "drafts": {},
+  "postDraft": {
+    "images": [],
+    "caption": ""
+  },
+  "profileEdits": {},
+  "profileEditIds": []
+}

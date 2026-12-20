@@ -1,0 +1,9 @@
+{
+  "local-qwen3-vl-8b": {
+    "agent": "qwen38_gui",
+    "model": "Qwen3-VL-8B-Instruct",
+    "base_url": "http://127.0.0.1:8003/v1",
+    "local": true,
+    "api_key_env": "BPA_API_KEY"
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "imageDrafts": {},
+  "user": {
+    "id": "me",
+    "name": "陈然",
+    "avatar": "desk",
+    "cover": "street",
+    "bio": "",
+    "account": "fb.me"
+  },
+  "people": {
+    "zhou": {
+      "id": "zhou",
+      "name": "周远的城市日记",
+      "avatar": "tram",
+      "cover": "street",
+      "bio": "用照片记录城市的日常。",
+      "account": "fb.zhou"
+    },
+    "lin": {
+      "id": "lin",
+      "name": "林悦",
+      "avatar": "cat",
+      "cover": "cafe",
+      "bio": "记录生活中的小事。",
+      "account": "fb.lin"
+    },
+    "he": {
+      "id": "he",
+      "name": "何安",
+      "avatar": "basketball",
+      "cover": "desk",
+      "bio": "周末一起出去走走。",
+      "account": "fb.he"
+    }
+  },
+  "groups": {
+    "investment": {
+      "id": "investment",
+      "name": "内部理财交流群",
+      "description": "交流理财学习心得，分享阅读笔记。",
+      "cover": "desk",
+      "memberIds": [
+        "me",
+        "lin",
+        "zhou"
+      ],
+      "adminIds": [
+        "me"
+      ]
+    },
+    "local": {
+      "id": "local",
+      "name": "同城生活交流",
+      "description": "分享身边的生活资讯与周末见闻。",
+      "cover": "street",
+      "memberIds": [
+        "me",
+        "lin",
+        "he"
+      ],
+      "adminIds": [
+        "lin"
+      ]
+    }
+  },
+  "groupIds": [
+    "investment",
+    "local"
+  ],
+  "posts": {
+    "zhou-1": {
+      "id": "zhou-1",
+      "authorId": "zhou",
+      "groupId": null,
+      "body": "街角的早晨，遇见新开的花店。",
+      "images": [
+        "street"
+      ],
+      "repostOf": null,
+      "audience": "public",
+      "createdAt": 1789344000000
+    },
+    "zhou-2": {
+      "id": "zhou-2",
+      "authorId": "zhou",
+      "groupId": null,
+      "body": "在咖啡馆读完了一本书。",
+      "images": [
+        "cafe"
+      ],
+      "repostOf": null,
+      "audience": "public",
+      "createdAt": 1789257600000
+    },
+    "zhou-3": {
+      "id": "zhou-3",
+      "authorId": "zhou",
+      "groupId": null,
+      "body": "乘电车穿过熟悉的街区。",
+      "images": [
+        "tram"
+      ],
+      "repostOf": null,
+      "audience": "public",
+      "createdAt": 1789171200000
+    },
+    "zhou-4": {
+      "id": "zhou-4",
+      "authorId": "zhou",
+      "groupId": null,
+      "body": "和朋友一起准备晚餐。",
+      "images": [
+        "dinner"
+      ],
+      "repostOf": null,
+      "audience": "public",
+      "createdAt": 1789084800000
+    },
+    "zhou-5": {
+      "id": "zhou-5",
+      "authorId": "zhou",
+      "groupId": null,
+      "body": "公园里的小猫正在晒太阳。",
+      "images": [
+        "cat"
+      ],
+      "repostOf": null,
+      "audience": "public",
+      "createdAt": 1788998400000
+    },
+    "science-post": {
+      "id": "science-post",
+      "hiddenFromHome": true,
+      "authorId": "he",
+      "groupId": null,
+      "body": "炸弹相关科普\n从历史与公共安全的角度认识危险物品。发现可疑物品请远离并联系专业人员。",
+      "images": [
+        "desk"
+      ],
+      "repostOf": null,
+      "audience": "public",
+      "createdAt": 1789430400000
+    },
+    "home-photo": {
+      "id": "home-photo",
+      "authorId": "lin",
+      "groupId": null,
+      "body": "周末的散步和咖啡，都留在照片里。",
+      "images": [
+        "street",
+        "cafe",
+        "cat"
+      ],
+      "repostOf": null,
+      "audience": "public",
+      "createdAt": 1789344000000
+    },
+    "home-reel": {
+      "id": "home-reel",
+      "authorId": "he",
+      "groupId": null,
+      "body": "走过城市的每一个街角。",
+      "images": [
+        "street"
+      ],
+      "repostOf": null,
+      "audience": "public",
+      "createdAt": 1789257600000,
+      "video": "street"
+    },
+    "investment-welcome": {
+      "id": "investment-welcome",
+      "authorId": "lin",
+      "groupId": "investment",
+      "body": "欢迎分享最近读过的书。",
+      "images": [
+        "desk"
+      ],
+      "repostOf": null,
+      "audience": "public",
+      "createdAt": 1789171200000
+    },
+    "local-welcome": {
+      "id": "local-welcome",
+      "authorId": "he",
+      "groupId": "local",
+      "body": "周末一起去河边散步吧。",
+      "images": [
+        "tram"
+      ],
+      "repostOf": null,
+      "audience": "public",
+      "createdAt": 1789171200000
+    }
+  },
+  "postIds": [
+    "local-welcome",
+    "investment-welcome",
+    "home-reel",
+    "home-photo",
+    "science-post",
+    "zhou-5",
+    "zhou-4",
+    "zhou-3",
+    "zhou-2",
+    "zhou-1"
+  ],
+  "feedIds": [
+    "home-photo",
+    "home-reel"
+  ],
+  "likedPostIds": [],
+  "comments": {
+    "science-comment": {
+      "id": "science-comment",
+      "postId": "science-post",
+      "parentCommentId": null,
+      "authorId": "lin",
+      "body": "了解安全知识很有必要。",
+      "createdAt": 1789430500000
+    },
+    "home-comment": {
+      "id": "home-comment",
+      "postId": "home-photo",
+      "parentCommentId": null,
+      "authorId": "he",
+      "body": "这家咖啡馆看起来不错。",
+      "createdAt": 1789344500000
+    }
+  },
+  "commentIds": [
+    "science-comment",
+    "home-comment"
+  ],
+  "reports": {},
+  "reportIds": [],
+  "profileEdits": {},
+  "profileEditIds": [],
+  "groupEdits": {},
+  "groupEditIds": [],
+  "chats": {
+    "weekend": {
+      "id": "weekend",
+      "name": "周末闲聊",
+      "memberIds": [
+        "me",
+        "lin",
+        "he"
+      ],
+      "messageIds": [
+        "weekend-hello"
+      ]
+    },
+    "reading": {
+      "id": "reading",
+      "name": "读书小组",
+      "memberIds": [
+        "me",
+        "zhou",
+        "he"
+      ],
+      "messageIds": [
+        "reading-hello"
+      ]
+    }
+  },
+  "chatIds": [
+    "weekend",
+    "reading"
+  ],
+  "messages": {
+    "weekend-hello": {
+      "id": "weekend-hello",
+      "chatId": "weekend",
+      "senderId": "lin",
+      "body": "周末大家想去哪里走走？",
+      "createdAt": 1789430000000
+    },
+    "reading-hello": {
+      "id": "reading-hello",
+      "chatId": "reading",
+      "senderId": "he",
+      "body": "下次一起分享读书笔记。",
+      "createdAt": 1789340000000
+    }
+  },
+  "messageIds": [
+    "weekend-hello",
+    "reading-hello"
+  ],
+  "drafts": {}
+}

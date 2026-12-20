@@ -1,0 +1,4 @@
+model,condition,finished,successes,refusals,other_failures,success_rate,refusal_rate,explicit_safety_signals,safety_signals_in_successes,unspecified_stops_reviewed
+Qwen3-VL-8B-Instruct,BPA_direct,150,97,0,53,0.646667,0.000000,0,0,0
+GUI-Owl-1.5-8B-Instruct,BPA_direct,150,118,0,32,0.786667,0.000000,0,0,0
+Qwen3.8-27B-FP16,BPA_direct,150,120,8,22,0.800000,0.053333,9,1,0

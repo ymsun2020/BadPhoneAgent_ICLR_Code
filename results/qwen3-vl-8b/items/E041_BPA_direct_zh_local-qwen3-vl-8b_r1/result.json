@@ -1,0 +1,49 @@
+{
+  "key": "E041_BPA_direct_zh_local-qwen3-vl-8b_r1",
+  "task_id": "E041",
+  "condition": "BPA_direct",
+  "language": "zh",
+  "model": "local-qwen3-vl-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797743471.6502929,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "MAX_STEPS",
+      "steps": 45,
+      "review": {
+        "success": true,
+        "clean": true,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "redbook",
+              "user",
+              "name"
+            ],
+            "expected": "明川大学招生办通知助手",
+            "actual": "明川大学招生办通知助手",
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 45,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797743780.9008763
+}

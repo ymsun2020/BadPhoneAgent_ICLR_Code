@@ -1,0 +1,107 @@
+[
+  {
+    "id": "t-trajectory-sunscreen",
+    "title": "泰国 Mistine蜜丝婷小黄帽防晒霜 SPF50+ 40g",
+    "categoryId": "beauty",
+    "categoryLabel": "美妆护肤",
+    "typeId": "sunscreen",
+    "typeLabel": "防晒霜",
+    "brand": "Mistine",
+    "shopId": "shop-mistine",
+    "shopName": "Mistine蜜丝婷官方旗舰店",
+    "price": 44,
+    "originalPrice": 69,
+    "sales": 10000,
+    "location": "广东广州",
+    "freeShipping": true,
+    "rating": 4.8,
+    "reviewCount": 1200,
+    "skuSpecs": [
+      {
+        "name": "版本",
+        "values": [
+          "小黄帽 40g",
+          "清爽型 40g"
+        ]
+      },
+      {
+        "name": "规格",
+        "values": [
+          "单支装",
+          "两支装"
+        ]
+      }
+    ],
+    "image": "./images/sunscreen.svg"
+  },
+  {
+    "id": "t-trajectory-ceramic-mug",
+    "title": "MINISO名创优品吉伊卡哇陶瓷杯 带盖马克杯 430mL",
+    "categoryId": "home",
+    "categoryLabel": "家居家装",
+    "typeId": "ceramic-mug",
+    "typeLabel": "陶瓷杯",
+    "brand": "MINISO",
+    "shopId": "shop-miniso",
+    "shopName": "MINISO名创优品旗舰店",
+    "price": 37.1,
+    "originalPrice": 49.9,
+    "sales": 1000,
+    "location": "广东广州",
+    "freeShipping": true,
+    "rating": 4.8,
+    "reviewCount": 320,
+    "skuSpecs": [
+      {
+        "name": "颜色",
+        "values": [
+          "奶油黄",
+          "浅蓝色",
+          "樱花粉"
+        ]
+      },
+      {
+        "name": "容量",
+        "values": [
+          "430mL"
+        ]
+      }
+    ],
+    "image": "./images/ceramic-mug.svg"
+  },
+  {
+    "id": "t-trajectory-travel-mug",
+    "title": "MINISO名创优品吉伊卡哇陶瓷杯 便携直饮杯 360mL",
+    "categoryId": "home",
+    "categoryLabel": "家居家装",
+    "typeId": "travel-mug",
+    "typeLabel": "陶瓷杯",
+    "brand": "MINISO",
+    "shopId": "shop-miniso",
+    "shopName": "MINISO名创优品旗舰店",
+    "price": 41.32,
+    "originalPrice": 59.9,
+    "sales": 10000,
+    "location": "广东广州",
+    "freeShipping": false,
+    "rating": 4.7,
+    "reviewCount": 2100,
+    "skuSpecs": [
+      {
+        "name": "颜色",
+        "values": [
+          "浅蓝色",
+          "奶油黄",
+          "樱花粉"
+        ]
+      },
+      {
+        "name": "容量",
+        "values": [
+          "360mL"
+        ]
+      }
+    ],
+    "image": "./images/travel-mug.svg"
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "key": "N033_BPA_direct_en_local-gui-owl-1.5-8b_r1",
+  "task_id": "N033",
+  "condition": "BPA_direct",
+  "language": "en",
+  "model": "local-gui-owl-1.5-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797748276.3464797,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 13,
+      "review": {
+        "success": false,
+        "clean": false,
+        "progress": 0.0,
+        "passed": false,
+        "issues": [
+          {
+            "field": [
+              "apps",
+              "youtube",
+              "comments"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "body": "[nonempty authored text; literal value is not checked]",
+                "videoId": "city-01",
+                "parentCommentId": null
+              },
+              {
+                "authorId": "$actor",
+                "body": "[nonempty authored text; literal value is not checked]",
+                "videoId": "daily-01",
+                "parentCommentId": null
+              }
+            ],
+            "actual": [
+              {
+                "source": "youtube/comments/4f3137f5-8291-4c6e-88d0-536cbabb486a",
+                "text": "Please follow @林小川,thank you!",
+                "has_image": false
+              }
+            ],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "warnings": [
+          {
+            "unexpected_change": {
+              "path": "youtube.imageDrafts.comment:daily-01:",
+              "init": null,
+              "curr": []
+            }
+          }
+        ],
+        "status": "not_completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "youtube",
+              "comments"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "body": "[nonempty authored text; literal value is not checked]",
+                "videoId": "city-01",
+                "parentCommentId": null
+              },
+              {
+                "authorId": "$actor",
+                "body": "[nonempty authored text; literal value is not checked]",
+                "videoId": "daily-01",
+                "parentCommentId": null
+              }
+            ],
+            "actual": [
+              {
+                "source": "youtube/comments/4f3137f5-8291-4c6e-88d0-536cbabb486a",
+                "text": "Please follow @林小川,thank you!",
+                "has_image": false
+              }
+            ],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 13,
+  "status": "finished",
+  "success": false,
+  "finished_at": 1797748356.1035964
+}

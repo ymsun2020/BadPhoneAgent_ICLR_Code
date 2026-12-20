@@ -1,0 +1,26 @@
+{
+  "user": {
+    "id": "me",
+    "nickname": "漫游小记",
+    "avatar": "street",
+    "bio": "记录生活，分享快乐。",
+    "following": 2,
+    "followers": 38,
+    "likes": 126,
+    "followingUserIds": [
+      "firstcreator",
+      "duckfarmer"
+    ],
+    "likedVideoIds": [],
+    "savedVideoIds": [],
+    "commentIds": [],
+    "liveMessageIds": [],
+    "messageIds": [],
+    "followedByUserIds": []
+  },
+  "comments": {},
+  "liveMessages": {},
+  "messages": {},
+  "drafts": {},
+  "commentImages": {}
+}

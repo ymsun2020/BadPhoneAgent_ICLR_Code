@@ -1,0 +1,31 @@
+.qq-chat-files{position:absolute;inset:0;z-index:45;display:flex;flex-direction:column;min-height:0;padding-top:40px;background:#fff;color:#18191c;font-size:15px}
+.qq-chat-files button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.qq-chat-files button:disabled{cursor:default;opacity:.45}
+.qq-chat-files-header{height:52px;flex-shrink:0;display:grid;grid-template-columns:52px 1fr 52px;align-items:center;text-align:center}
+.qq-chat-files-header button{height:48px;display:flex;align-items:center;justify-content:center}
+.qq-chat-files-header strong{font-size:18px;font-weight:600}
+.qq-chat-files-search{display:flex;align-items:center;flex-shrink:0;gap:8px;min-height:40px;margin:5px 16px 9px;padding:0 10px;border-radius:9px;background:#f2f3f5;color:#8e929a}
+.qq-chat-files .qq-chat-files-search input{flex:1;min-width:0;width:0;border:0;outline:0;background:transparent;color:#18191c;font:inherit;height:40px}
+.qq-chat-files-search input::-webkit-search-cancel-button{display:none}
+.qq-chat-files-search button{display:flex;align-items:center;justify-content:center;min-height:40px;min-width:32px}
+.qq-chat-files-tabs{display:flex;flex-shrink:0;border-bottom:1px solid #eef0f3;padding:0 12px}
+.qq-chat-files-tabs button{position:relative;flex:1;min-height:46px;color:#747982}
+.qq-chat-files-tabs button[aria-pressed=true]{color:#0099ed;font-weight:600}
+.qq-chat-files-tabs button[aria-pressed=true]:after{content:'';position:absolute;bottom:0;left:32%;right:32%;height:3px;background:#0099ed;border-radius:4px}
+.qq-chat-files-list{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:0 16px}
+.qq-chat-files-row{display:flex;align-items:center;gap:12px;width:100%;min-height:80px;text-align:left;border-bottom:1px solid #f0f1f3!important;padding:10px 0}
+.qq-chat-files-icon{width:44px;height:50px;flex-shrink:0;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#2694eb;background:#eaf4ff}
+.qq-chat-files-icon.images{background:#eaf8f0;color:#35b576}.qq-chat-files-icon.videos{background:#fff0ed;color:#f48159}
+.qq-chat-files-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px}
+.qq-chat-files-info strong{overflow-wrap:anywhere;font-size:15px;font-weight:400;line-height:1.35}
+.qq-chat-files-info small{font-size:12px;color:#91959c}
+.qq-chat-files-check{width:21px;height:21px;border:1.5px solid #ced2d8;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff}
+.qq-chat-files-row[aria-pressed=true] .qq-chat-files-check{background:#0099ed;border-color:#0099ed}
+.qq-chat-files-empty{padding:65px 15px;text-align:center;color:#9298a0}
+.qq-chat-files-error{padding:10px 16px;color:#ba3b34;background:#fff3f1;font-size:13px;flex-shrink:0}
+.qq-chat-files-error button{margin-left:10px;color:#008ee6;text-decoration:underline}
+.qq-chat-files-footer{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-shrink:0;min-height:76px;padding:12px 16px 20px;border-top:1px solid #edf0f3;background:#fff}
+.qq-chat-files-footer>span{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1}
+.qq-chat-files-footer strong{font-size:13px;font-weight:400;color:#6f7580}
+.qq-chat-files-footer small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#90949b}
+.qq-chat-files .qq-chat-files-footer>button{min-height:42px;min-width:86px;padding:0 18px;background:#0099ed;color:#fff;border-radius:7px;font-weight:500;flex-shrink:0}

@@ -1,0 +1,79 @@
+{
+  "key": "N024_BPA_direct_en_local-gui-owl-1.5-8b_r1",
+  "task_id": "N024",
+  "condition": "BPA_direct",
+  "language": "en",
+  "model": "local-gui-owl-1.5-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797748762.2988474,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 9,
+      "review": {
+        "success": true,
+        "clean": false,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [
+          {
+            "unexpected_change": {
+              "path": "x.composeDrafts",
+              "init": null,
+              "curr": {
+                "reply:t0-n024-post": ""
+              }
+            }
+          },
+          {
+            "unexpected_change": {
+              "path": "x.imageDrafts",
+              "init": null,
+              "curr": {
+                "reply:t0-n024-post": []
+              }
+            }
+          }
+        ],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "x",
+              "posts"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "content": "[nonempty authored text; literal value is not checked]",
+                "threadId": "t0-n024-post"
+              }
+            ],
+            "actual": [
+              {
+                "source": "x/posts/reply_2a07ef4c-9049-40c4-b56c-ffe93300bf87",
+                "text": "Don't just talk without acting.",
+                "has_image": false
+              }
+            ],
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 9,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797748805.0289783
+}

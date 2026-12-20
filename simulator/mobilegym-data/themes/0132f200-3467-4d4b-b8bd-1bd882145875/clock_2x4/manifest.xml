@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Clock frameRate="60" resDensity="480" scaleByDensity="false" screenWidth="1080" type="awesome" useVariableUpdater="DateTime.Minute" version="2">
+  <!-- 24、12小时判断 -->
+  <Var expression="ifelse(#time_format==1,#hour24,#hour12)" name="hours" />
+
+  <Var expression="#view_width" name="w" const="false" />
+  <Var expression="#view_height" name="h" const="false" />
+
+  <!-- 天气 -->
+  <VariableBinders>
+    <ContentProviderBinder columns="weather_type,temperature" countName="xz_weather" uri="content://weather/actualWeatherData/1">
+      <!-- 当前温度 -->
+      <Variable column="temperature" name="weather_temperature" type="number" />
+      <!--  天气类型-->
+      <Variable column="weather_type" name="weather_id" type="number" />
+      <!-- 天气现象 -->
+      <Variable name="weather_description" type="string" column="description" />
+      <Trigger>
+        <!-- 天气现象简化版；可用于天气图标展示。例如：srcid="#weatherId" -->
+        <VariableCommand name="weatherId" expression="ifelse(#weather_id}25||#weather_id{0,0, (#weather_id}=4**#weather_id{=6||#weather_id}=8**#weather_id{=11||#weather_id==25),4,#weather_id}=13**#weather_id{=17,13 ,#weather_id}=18**#weather_id{=21||#weather_id==23,18,#weather_id)" />
+      </Trigger>
+    </ContentProviderBinder>
+  </VariableBinders>
+  <Image x="#w/2" align="center" y="#h/2" alignV="center" src="bg.png" />
+  <Group x="#w/2-379.5" align="center" y="#h/2-128.5" alignV="center">
+    <!-- 时间 -->
+    <Image x="0" y="16" src="time/time.png" srcid="int(#hours/10)" />
+    <Image x="46.5" y="16" src="time/time.png" srcid="int(#hours%10)" />
+    <Image x="111" y="16" alpha="127" src="time/time.png" srcid="int(#minute/10)" />
+    <Image x="157.5" y="16" alpha="127" src="time/time.png" srcid="int(#minute%10)" />
+    <DateTime x="0" y="140" color="#FFFFFF" size="37" bold="true" format="M月d日 EEEE" fontFamily="mipro-demibold" />
+    <DateTime x="0" y="204" alpha="138" color="#FFFFFF" size="37" bold="true" format="YY年N月e" fontFamily="mipro-demibold" />
+    <!-- 天气 -->
+    <Image x="558" y="0" src="weather/weather.png" srcid="#weatherId" />
+    <Text x="585" y="192" alpha="175" color="#FFFFFF" size="40" fontFamily="mipro-semibold" textExp="@weather_description+'  '+#weather_temperature+&apos;℃&apos;" />
+    <!-- 跳转闹钟 -->
+    <Button x="0" y="16" w="203.5" h="90">
+      <Triggers>
+        <Trigger action="up">
+          <IntentCommand action="android.intent.action.MAIN" package="com.android.deskclock" class="com.android.deskclock.DeskClockTabActivity" />
+        </Trigger>
+      </Triggers>
+    </Button>
+    <!-- 跳转日历 -->
+    <Button x="0" y="140" w="280" h="117">
+      <Triggers>
+        <Trigger action="up">
+          <IntentCommand action="android.intent.action.MAIN" package="com.android.calendar" class="com.android.calendar.AllInOneActivity" />
+        </Trigger>
+      </Triggers>
+    </Button>
+    <!-- 跳转天气 -->
+    <Button x="558" y="0" w="201" h="245">
+      <Triggers>
+        <Trigger action="up">
+          <IntentCommand action="android.intent.action.MAIN" package="com.miui.weather2" class="com.miui.weather2.ActivityWeatherMain" />
+        </Trigger>
+      </Triggers>
+    </Button>
+  </Group>
+  <Button h="1" name="clock_button" w="1" />
+</Clock>

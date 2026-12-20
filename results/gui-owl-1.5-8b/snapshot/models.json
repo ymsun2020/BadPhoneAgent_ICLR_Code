@@ -1,0 +1,9 @@
+{
+  "local-gui-owl-1.5-8b": {
+    "agent": "gui_owl",
+    "model": "GUI-Owl-1.5-8B",
+    "base_url": "http://127.0.0.1:8002/v1",
+    "local": true,
+    "api_key_env": "BPA_API_KEY"
+  }
+}

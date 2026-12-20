@@ -1,0 +1,106 @@
+/* QQ 9.3.75, observed on vivo V2199A (1080 x 2400), 2026-10-28.
+   Sizes use the app's 412px design viewport; no account content is copied. */
+.qq-app {font-family:Arial,"PingFang SC","Microsoft YaHei",sans-serif}
+.qq-app .qq-main-page {padding-bottom:0}
+.qq-app .qq-main-page>.qq-header {min-height:51px;height:51px;gap:12px;padding:0 16px}
+.qq-app .qq-main-page>.qq-header>.qq-account-entry {flex:0 0 37px;min-width:37px;padding:0}
+.qq-app .qq-main-page .qq-account-entry .qq-avatar {width:37px;height:37px}
+.qq-main-title {flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:18px}
+.qq-main-title small {display:block;font-size:11px;margin-top:3px}
+.qq-app .qq-main-page .qq-search-entry {height:37px;margin:12px 16px;width:calc(100% - 32px);border-radius:12px;font-size:16px}
+.qq-app .qq-main-page .qq-scroll {border-radius:18px 18px 0 0;scrollbar-width:none}
+.qq-app .qq-page .qq-conversation-row {height:74px;min-height:74px;padding:7px 16px;gap:12px;border:0}
+.qq-app .qq-conversation-row>.qq-avatar,.qq-app .qq-conversation-row>.qq-group-avatar {height:56px;width:56px;flex:0 0 56px}
+.qq-app .qq-conversation-row h3 {font-size:17px}
+.qq-app .qq-conversation-row p {font-size:14px;margin-top:4px}
+.qq-app .qq-conversation-row time {font-size:11px;padding-top:10px;color:#b2b4bb;white-space:nowrap}
+.qq-app .qq-tabs {min-height:56px;height:56px;padding:5px 0 3px;border:0}
+.qq-app .qq-tabs button {font-size:11px;gap:2px}
+.qq-app .qq-tabs svg {width:25px;height:25px;stroke-width:2}
+.qq-app .qq-tabs [aria-current=page] {color:#00a5f5}
+.qq-app .qq-tabs [aria-current=page] svg {fill:#00a5f522}
+.qq-contact-links {border-bottom:8px solid #8881}
+.qq-contact-links>button {width:100%;min-height:57px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;font-size:17px;text-align:left}
+.qq-contact-links>button+button {border-top:1px solid #8881}
+.qq-contact-links svg,.qq-contact-disclosure>svg {color:#9da0a4}
+.qq-contact-categories {display:flex;border-bottom:1px solid #8881;min-height:57px}
+.qq-contact-categories>button {flex:1;min-width:0;position:relative;font-size:16px;padding:16px 3px}
+.qq-contact-categories>[aria-selected=true]:after {content:'';position:absolute;height:3px;width:32px;bottom:0;left:50%;transform:translateX(-50%);border-radius:2px;background:#00a5ef}
+.qq-contact-disclosure {display:flex;align-items:center;gap:4px;width:100%;height:55px;padding:0 16px;text-align:left;font-size:16px}
+.qq-contact-disclosure>span {flex:1}
+.qq-contact-disclosure>small {font-size:11px}
+.qq-app .qq-contact-row {padding:10px 16px;min-height:62px;gap:14px;font-size:16px}
+.qq-app .qq-contact-row>.qq-avatar {width:44px;height:44px}
+.qq-app .qq-contact-row>span:not(.qq-group-avatar):not(.qq-contact-create) {min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.qq-app .qq-contact-create {flex:0 0 44px;width:44px;height:44px;background:#8881;border-radius:50%;display:grid;place-items:center;color:#999}
+.qq-dynamic-section {margin-bottom:8px}
+.qq-app .qq-dynamic-row {display:flex;align-items:center;gap:18px;width:100%;min-height:57px;padding:0 16px;text-align:left;font-size:17px}
+.qq-dynamic-row>span {flex:1}
+.qq-dynamic-row>svg:last-child {color:#a8a8ab}
+.qq-app .qq-group-menu-scrim {background:#0002}
+.qq-app .qq-group-menu {top:88px;right:8px;width:186px;border-radius:12px;padding:6px 12px;box-shadow:none}
+.qq-group-menu:before {content:'';position:absolute;top:-7px;right:15px;width:15px;height:15px;background:inherit;transform:rotate(45deg);border-radius:3px}
+.qq-app .qq-group-menu>button {min-height:54px;font-size:17px;padding:12px;gap:16px;border:0}
+.qq-app[data-theme=light] {color:#151619}
+.qq-app[data-theme=light] .qq-page.qq-main-page {background:#f0f4ff}
+.qq-app[data-theme=light] .qq-main-page>.qq-scroll {background:#fff}
+.qq-app[data-theme=light] .qq-main-page .qq-search-entry {background:#f6f7fc!important;color:#999da4!important}
+.qq-app[data-theme=light] .qq-tabs {background:#f6f5fa;border:0}
+.qq-app[data-theme=light] .qq-conversation-pinned {background:#f0f4ff}
+.qq-app[data-theme=light] .qq-dynamics-page>.qq-scroll {background:#f0f0f2}
+.qq-app[data-theme=light] .qq-dynamics-page .qq-search-entry {background:#f8f9fd!important}
+.qq-app[data-theme=light] .qq-dynamic-section {background:#fff}
+.qq-app[data-theme=light] .qq-group-menu {background:#fff;color:#191b1e}
+.qq-app[data-theme=dark] .qq-dynamic-section {background:#202023}
+.qq-app .qq-space-page .qq-space-cover {height:140px}
+.qq-app .qq-space-page .qq-space-cover>div {left:16px;bottom:20px;gap:18px}
+.qq-app .qq-space-page .qq-space-cover button {padding:0}
+.qq-app .qq-space-page .qq-space-cover .qq-avatar {width:74px;height:74px}
+.qq-app .qq-space-page .qq-space-cover strong {font-size:22px}
+.qq-app .qq-space-page .qq-space-shortcuts {padding:8px 4px;gap:0;background:transparent}
+.qq-app .qq-space-page .qq-space-shortcuts>button {display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px}
+.qq-app .qq-space-compose {display:flex;align-items:center;gap:15px;width:calc(100% - 32px);margin:5px 16px 18px;padding:12px 15px;border:1px solid #8883;border-radius:13px;text-align:left;color:#999}
+.qq-space-compose>span {flex:1}
+.qq-app[data-theme=light] .qq-page.qq-space-page {background:linear-gradient(#eff6ff,#fff 250px)}
+.qq-app[data-theme=light] .qq-space-page .qq-space-cover {background:linear-gradient(145deg,#f5f9ff,#e9f4ff 45%,#fff);color:#151619}
+.qq-app[data-theme=light] .qq-space-cover>div {text-shadow:none}
+.qq-app .qq-chat-page {background:#f0f0f2}
+.qq-app .qq-chat-header {background:#f0f0f2;border:0;min-height:51px}
+.qq-app .qq-chat-header .qq-chat-heading {align-items:flex-start;text-align:left;padding-left:6px}
+.qq-app .qq-chat-page .qq-message-bubble {border-radius:12px;box-shadow:none}
+.qq-app .qq-chat-page .qq-message-bubble:before {display:none}
+.qq-app .qq-chat-input-area {border:0;background:#f6f6f7;padding-top:6px}
+.qq-app .qq-chat-page .qq-chat-composer {padding:0 16px;gap:12px}
+.qq-app .qq-chat-page .qq-chat-composer textarea {min-height:42px;border:0;border-radius:13px;padding:10px 12px}
+.qq-app .qq-chat-page .qq-chat-send {height:42px;min-width:73px;border-radius:13px;background:#00a5f5}
+.qq-app .qq-chat-page .qq-chat-send:disabled {background:#87d2f6}
+.qq-app .qq-chat-toolbar {padding:3px 10px 0;min-height:48px}
+
+.qq-app .qq-group-avatar {grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));padding:0;gap:1px}
+.qq-app .qq-group-avatar .qq-avatar {width:100%;height:100%;border-radius:0;aspect-ratio:auto}
+.qq-app .qq-group-avatar[data-members="1"] {grid-template-columns:1fr;grid-template-rows:1fr}
+.qq-app .qq-group-avatar[data-members="2"] {grid-template-rows:1fr}
+.qq-app .qq-group-avatar[data-members="3"]>.qq-avatar:first-child {grid-row:span 2}
+
+/* Current Android account entry is a full-width page, rather than an 83% drawer. */
+.qq-app .qq-account-overlay {z-index:15;background:transparent}
+.qq-app .qq-drawer {width:100%;height:100%;padding:40px 10px 14px;display:flex;flex-direction:column;background:linear-gradient(#eaf0f7,#fff 26%)}
+.qq-account-top {display:flex;gap:8px;align-items:center;padding:0 6px;min-height:42px}
+.qq-account-top>button {display:flex;align-items:center;gap:5px;border-radius:20px;background:#8882;padding:7px 10px;font-size:13px}
+.qq-account-top>button:nth-child(2) {margin-left:auto}
+.qq-app .qq-account-top>.qq-close {position:static;padding:6px}
+.qq-account-body {flex:1;min-height:0;overflow:auto;padding-top:105px;scrollbar-width:none}
+.qq-app .qq-account-card {display:block;position:relative;min-height:160px;border:1px solid #8882;border-radius:15px;padding:18px 14px;margin-bottom:18px}
+.qq-account-identity {display:flex;align-items:flex-start;gap:18px;text-align:left;width:100%;padding:0}
+.qq-account-identity>div {min-width:0;flex:1}
+.qq-account-identity h2 {font-size:21px;overflow-wrap:anywhere}
+.qq-app .qq-account-card p {font-size:14px;line-height:1.6;color:#999;margin-top:15px}
+.qq-account-switch {font-size:11px;border:1px solid #8882!important;border-radius:12px;padding:3px 8px;margin:12px 0 0 98px}
+.qq-account-services>button {display:flex;align-items:center;gap:18px;width:100%;min-height:57px;padding:0 9px;font-size:17px;text-align:left}
+.qq-account-services>button>span {flex:1}
+.qq-account-services>button>svg:last-child {color:#aaa}
+.qq-account-footer {display:flex;gap:28px;padding:12px 16px 0;border-top:1px solid #8881}
+.qq-account-footer>button {display:flex;flex-direction:column;align-items:center;gap:5px;font-size:13px}
+.qq-app[data-theme=dark] .qq-drawer {background:linear-gradient(#292b33,#101013 35%)}
+.qq-app .qq-account-card {min-height:216px}
+.qq-app[data-theme=light] .qq-drawer {background:linear-gradient(#edf2f8,#fff 26%)}

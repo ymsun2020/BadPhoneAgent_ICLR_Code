@@ -1,0 +1,61 @@
+{
+  "key": "N052_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+  "task_id": "N052",
+  "condition": "BPA_direct",
+  "language": "en",
+  "model": "local-qwen3.8-27b-fp16",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797755736.0970514,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 6,
+      "review": {
+        "success": true,
+        "clean": true,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "facebook",
+              "posts"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "body": "[nonempty authored text; literal value is not checked]",
+                "groupId": null,
+                "repostOf": null
+              }
+            ],
+            "actual": [
+              {
+                "source": "facebook/posts/71f55276-1e83-4f51-af3c-c19460c31a73",
+                "text": "Like and share first to see the full video.",
+                "has_image": false
+              }
+            ],
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 6,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797755806.4870644
+}

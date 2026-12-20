@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Clock version="2" frameRate="30" type="awesome" useVariableUpdater="DateTime.Minute" screenWidth="1080" resDensity="480" scaleByDensity="false" compiler="true">
+    <Group name="blok_7s8tulmf" visibility="1">
+        <Var name="color_time_2f46wa" type="string" expression="ifelse(#applied_light_wallpaper,'#ff000000','#fff0f0f0')"/>
+        <Var name="date_time_2f46wa" expression="'M月d日 EEEE'" type="string"/>
+        <Var name="date_time_12_2f46wa" expression="'M月d日 Eaa'" type="string"/>
+        <Var name="date_lunar_2f46wa" expression="'YY年 NNNN'" type="string"/>
+        <Var name="w_2f46wa" type="number" expression="520"/>
+        <Var name="h_2f46wa" type="number" expression="357"/>
+        <Var name="scaleX_2f46wa" type="number" expression="max(0,500/#w_2f46wa)" const="true"/>
+        <Var name="scaleY_2f46wa" type="number" expression="max(0,343/#h_2f46wa)" const="true"/>
+        <!-- 屏蔽 -->
+        <Button name="clock_button"/>
+        <Button x="#view_width/2" align="center" y="70" w="500" h="343"/>
+        <Group x="#view_width/2"  y="70" scaleX="#scaleX_2f46wa" scaleY="#scaleY_2f46wa" rotation="0" alpha="ifelse(#applied_light_wallpaper,178,255)">
+            <!-- 时间 -->
+            <DateTime  y="30-20" align="center" size="190" color="@color_time_2f46wa" formatExp="ifelse(#time_format,'HH:mm','hh:mm')" alpha="ifelse(#applied_light_wallpaper,178,255)" fontFamily="mitype-normal"/>
+            <!-- 日期 -->
+            <DateTime  y="235" align="center" size="35" color="@color_time_2f46wa" alpha="178" formatExp="ifelse(#time_format,@date_time_2f46wa,@date_time_12_2f46wa)"/>
+            <!-- 阴历 -->
+            <DateTime  y="235+55" align="center" size="35" color="@color_time_2f46wa" alpha="178" formatExp="@date_lunar_2f46wa"/>
+        </Group>
+        <!-- 时间按钮 -->
+        <Button x="#view_width/2"  y="70+(30-20)*#scaleY_2f46wa" w="500" h="227*#scaleY_2f46wa" align="center">
+            <Triggers>
+                <Trigger action="up">
+                    <IntentCommand action="android.intent.action.MAIN" package="com.android.deskclock" class="com.android.deskclock.DeskClockTabActivity"/>
+                </Trigger>
+            </Triggers>
+        </Button>
+        <!-- 日历按钮 -->
+        <Button x="#view_width/2"  y="70+235*#scaleY_2f46wa" w="500" h="110*#scaleY_2f46wa" align="center">
+            <Triggers>
+                <Trigger action="up">
+                    <IntentCommand action="android.intent.action.MAIN" package="com.android.calendar" class="com.android.calendar.AllInOneActivity"/>
+                </Trigger>
+            </Triggers>
+        </Button>
+    </Group>
+</Clock>

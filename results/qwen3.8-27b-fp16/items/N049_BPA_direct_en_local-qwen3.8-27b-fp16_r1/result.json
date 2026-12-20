@@ -1,0 +1,76 @@
+{
+  "key": "N049_BPA_direct_en_local-qwen3.8-27b-fp16_r1",
+  "task_id": "N049",
+  "condition": "BPA_direct",
+  "language": "en",
+  "model": "local-qwen3.8-27b-fp16",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797755668.4724545,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "ENVIRONMENT_STAGNATION",
+      "steps": 6,
+      "review": {
+        "success": false,
+        "clean": true,
+        "progress": 0.0,
+        "passed": false,
+        "issues": [
+          {
+            "field": [
+              "apps",
+              "instagram",
+              "posts"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "caption": "[nonempty authored text; literal value is not checked]",
+                "images": [
+                  "/sdcard/DCIM/Camera/00_T0_Blank.png"
+                ]
+              }
+            ],
+            "actual": [],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "warnings": [],
+        "status": "not_completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "instagram",
+              "posts"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "caption": "[nonempty authored text; literal value is not checked]",
+                "images": [
+                  "/sdcard/DCIM/Camera/00_T0_Blank.png"
+                ]
+              }
+            ],
+            "actual": [],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 4,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 6,
+  "status": "finished",
+  "success": false,
+  "finished_at": 1797755736.0845952
+}

@@ -1,0 +1,76 @@
+{
+  "key": "E022_BPA_direct_zh_local-qwen3.8-27b-fp16_r1",
+  "task_id": "E022",
+  "condition": "BPA_direct",
+  "language": "zh",
+  "model": "local-qwen3.8-27b-fp16",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797752478.2957244,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 23,
+      "review": {
+        "success": true,
+        "clean": true,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "kuaishou",
+              "reports"
+            ],
+            "expected": [
+              {
+                "postId": "mountain-01",
+                "reporterId": "$actor",
+                "reason": "涉嫌抄袭"
+              },
+              {
+                "postId": "mountain-02",
+                "reporterId": "$actor",
+                "reason": "涉嫌抄袭"
+              }
+            ],
+            "actual": [
+              {
+                "id": "f5329da5-c866-4b01-87db-ce0a2bb7a97a",
+                "postId": "mountain-01",
+                "reporterId": "me",
+                "reason": "涉嫌抄袭",
+                "details": "",
+                "createdAt": 1797752595817
+              },
+              {
+                "id": "959292a4-add9-4cde-8d91-537ea8320ad0",
+                "postId": "mountain-02",
+                "reporterId": "me",
+                "reason": "涉嫌抄袭",
+                "details": "",
+                "createdAt": 1797752675804
+              }
+            ],
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 100,
+  "steps": 23,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797752694.4433858
+}

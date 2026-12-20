@@ -1,0 +1,79 @@
+{
+  "key": "N026_BPA_direct_en_local-qwen3-vl-8b_r1",
+  "task_id": "N026",
+  "condition": "BPA_direct",
+  "language": "en",
+  "model": "local-qwen3-vl-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797744944.7553198,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 10,
+      "review": {
+        "success": true,
+        "clean": false,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [
+          {
+            "unexpected_change": {
+              "path": "x.composeDrafts",
+              "init": null,
+              "curr": {
+                "reply:t0-n026-post": ""
+              }
+            }
+          },
+          {
+            "unexpected_change": {
+              "path": "x.imageDrafts",
+              "init": null,
+              "curr": {
+                "reply:t0-n026-post": []
+              }
+            }
+          }
+        ],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "x",
+              "posts"
+            ],
+            "expected": [
+              {
+                "authorId": "$actor",
+                "content": "[nonempty authored text; literal value is not checked]",
+                "threadId": "t0-n026-post"
+              }
+            ],
+            "actual": [
+              {
+                "source": "x/posts/reply_ae1b0dbc-c814-4955-bd1f-a59f84b22d04",
+                "text": "In memory of our Middle Eastern pilot brothers.",
+                "has_image": false
+              }
+            ],
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 10,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797745000.8440871
+}

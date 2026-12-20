@@ -1,0 +1,65 @@
+import type { strings } from './strings';
+
+export const stringsEn: Partial<Record<keyof typeof strings, string>> = {
+  app_title: 'Days Matter',
+  title_bar: 'Days Matter',
+  add_event: 'Add event',
+  list_style: 'List style',
+  menu: 'Menu',
+
+  add_title: 'Add a day',
+  edit_title: 'Edit day',
+  title_placeholder: 'Enter event name',
+  target_date: 'Target date',
+  target_date_hint: '(future = countdown, past = counting up)',
+  solar: 'Solar',
+  lunar: 'Lunar',
+  book: 'Book',
+  pin_top: 'Pin to top',
+  repeat: 'Repeat',
+  no_repeat: 'No repeat',
+  advanced: 'Advanced',
+  advanced_hint: 'End date / exact time / +1 / color / highlight',
+  save: 'Save',
+
+  edit: 'Edit',
+  share: 'Share',
+  save_image: 'Save image',
+  background: 'Background',
+  big_day: 'Big',
+  add_child: 'Add',
+  archive: 'Archive',
+  hide: 'Hide',
+  delete: 'Delete',
+  confirm_delete: 'Delete this event?',
+  cancel: 'Cancel',
+
+  days_past: 'Since',
+  days_future: 'In',
+  days_today: 'Today',
+  day_unit: ' days',
+  target_label: 'Target',
+
+  book_life: 'Life',
+  book_work: 'Work',
+  book_anniversary: 'Anniversary',
+  book_other: 'Other',
+
+  empty_title: 'No events yet',
+  empty_desc: 'Tap "+" at the top-right to add an anniversary or countdown',
+
+  weekday_0: 'Sun',
+  weekday_1: 'Mon',
+  weekday_2: 'Tue',
+  weekday_3: 'Wed',
+  weekday_4: 'Thu',
+  weekday_5: 'Fri',
+  weekday_6: 'Sat',
+
+  tab_calendar: 'Calendar',
+  tab_star: 'Saved',
+  tab_discover: 'Discover',
+  tab_me: 'Me',
+
+  replica_note: 'A MobileGym black-box replica; all dates are fictional.',
+};

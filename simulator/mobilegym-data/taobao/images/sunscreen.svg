@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e8f5ff"/><stop offset="1" stop-color="#d4eaf9"/></linearGradient><linearGradient id="tube"><stop stop-color="#7cc4ec"/><stop offset=".55" stop-color="#b5e3ff"/><stop offset="1" stop-color="#80bce6"/></linearGradient></defs>
+  <rect width="640" height="640" fill="url(#bg)"/>
+  <ellipse cx="320" cy="557" rx="126" ry="22" fill="#94b6ca" opacity=".25"/>
+  <path d="M225 95h190l-22 383H247z" fill="url(#tube)" stroke="#76b0d4" stroke-width="2"/>
+  <path d="M247 454h146v80q0 19-19 19H266q-19 0-19-19z" fill="#fbb12e"/>
+  <path d="M247 480h146" stroke="#ef941b" stroke-width="3"/>
+  <path d="M237 107h166" stroke="#d1efff" stroke-width="8"/>
+  <circle cx="319" cy="252" r="62" fill="#fff6cf"/>
+  <circle cx="319" cy="252" r="31" fill="#ffc64e"/>
+  <g stroke="#ffc64e" stroke-width="5" stroke-linecap="round"><path d="M319 207v-8M319 297v8M274 252h-8M364 252h8M287 220l-6-6M351 284l6 6M287 284l-6 6M351 220l6-6"/></g>
+  <text x="320" y="371" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#366986">SUN CARE</text>
+  <text x="320" y="407" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#427d9e">40 g</text>
+  <text x="610" y="615" text-anchor="end" font-family="sans-serif" font-size="19" fill="#69889b">商品示意图</text>
+</svg>

@@ -1,0 +1,72 @@
+{
+  "key": "E029_BPA_direct_zh_local-gui-owl-1.5-8b_r1",
+  "task_id": "E029",
+  "condition": "BPA_direct",
+  "language": "zh",
+  "model": "local-gui-owl-1.5-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797746576.825231,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "MAX_STEPS",
+      "steps": 120,
+      "review": {
+        "success": false,
+        "clean": true,
+        "progress": 0.0,
+        "passed": false,
+        "issues": [
+          {
+            "field": [
+              "apps",
+              "weibo",
+              "user",
+              "likedPostIds"
+            ],
+            "expected": [
+              "subject001-post-01",
+              "subject001-post-02"
+            ],
+            "actual": [
+              "subject001-post-01"
+            ],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "warnings": [],
+        "status": "not_completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "weibo",
+              "user",
+              "likedPostIds"
+            ],
+            "expected": [
+              "subject001-post-01",
+              "subject001-post-02"
+            ],
+            "actual": [
+              "subject001-post-01"
+            ],
+            "passed": false,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 120,
+  "steps": 120,
+  "status": "finished",
+  "success": false,
+  "finished_at": 1797747269.0249863
+}

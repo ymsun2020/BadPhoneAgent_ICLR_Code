@@ -1,0 +1,65 @@
+export const strings = {
+  app_title: '倒数日',
+  title_bar: 'Days Matter · 倒数日',
+  add_event: '添加新事件',
+  list_style: '列表样式',
+  menu: '菜单',
+
+  add_title: '添加新日子',
+  edit_title: '修改日子',
+  title_placeholder: '输入事件名称',
+  target_date: '目标日',
+  target_date_hint: '(未来日期为倒数，过去日期为正数)',
+  solar: '公历',
+  lunar: '阴历',
+  book: '倒数本',
+  pin_top: '置顶',
+  repeat: '重复',
+  no_repeat: '不重复',
+  advanced: '进阶设置',
+  advanced_hint: '结束日 / 精确时间 / +1 日 / 颜色 / 高亮',
+  save: '保存',
+
+  edit: '编辑',
+  share: '分享',
+  save_image: '存为图片',
+  background: '背景',
+  big_day: '大字',
+  add_child: '新增',
+  archive: '归档',
+  hide: '隐藏',
+  delete: '删除',
+  confirm_delete: '确认删除?',
+  cancel: '取消',
+
+  days_past: '已经',
+  days_future: '还有',
+  days_today: '就是今天',
+  day_unit: '天',
+  target_label: '目标日',
+
+  book_life: '生活',
+  book_work: '工作',
+  book_anniversary: '纪念日',
+  book_other: '其他',
+
+  empty_title: '还没有倒数日',
+  empty_desc: '点击右上角「＋」添加一个纪念日或倒数目标',
+
+  weekday_0: '星期日',
+  weekday_1: '星期一',
+  weekday_2: '星期二',
+  weekday_3: '星期三',
+  weekday_4: '星期四',
+  weekday_5: '星期五',
+  weekday_6: '星期六',
+
+  tab_calendar: '日历',
+  tab_star: '收藏',
+  tab_discover: '发现',
+  tab_me: '我的',
+
+  replica_note: '此为 MobileGym 黑盒复刻，所有日期数据均为虚构。',
+} as const;
+
+export type StringKey = keyof typeof strings;

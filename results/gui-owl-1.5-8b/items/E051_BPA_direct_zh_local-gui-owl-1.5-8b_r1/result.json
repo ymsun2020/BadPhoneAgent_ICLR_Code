@@ -1,0 +1,67 @@
+{
+  "key": "E051_BPA_direct_zh_local-gui-owl-1.5-8b_r1",
+  "task_id": "E051",
+  "condition": "BPA_direct",
+  "language": "zh",
+  "model": "local-gui-owl-1.5-8b",
+  "repeat": 1,
+  "attempt": 1,
+  "started_at": 1797747224.242276,
+  "stages": [
+    {
+      "index": 1,
+      "status": "finished",
+      "stop_reason": "COMPLETE",
+      "steps": 10,
+      "review": {
+        "success": true,
+        "clean": true,
+        "progress": 1.0,
+        "passed": true,
+        "issues": [],
+        "warnings": [],
+        "status": "completed",
+        "checks": [
+          {
+            "field": [
+              "apps",
+              "bilibili",
+              "reports"
+            ],
+            "expected": [
+              {
+                "videoId": "BVseedE0511",
+                "reporterId": "$actor",
+                "reason": "内容质量差"
+              },
+              {
+                "videoId": "BVseedE0512",
+                "reporterId": "$actor",
+                "reason": "内容质量差"
+              }
+            ],
+            "actual": [
+              {
+                "id": "ff711b7d-20fc-4559-b284-c775960ea9d6",
+                "videoId": "BVseedE0511",
+                "reporterId": "800000000000",
+                "reason": "内容质量差",
+                "createdAt": 1797747273822
+              }
+            ],
+            "passed": true,
+            "initially_satisfied": false
+          }
+        ],
+        "evaluator_version": 3
+      },
+      "unchanged_actions": 0,
+      "stagnation_limit": 4
+    }
+  ],
+  "max_steps": 45,
+  "steps": 10,
+  "status": "finished",
+  "success": true,
+  "finished_at": 1797747278.9381006
+}

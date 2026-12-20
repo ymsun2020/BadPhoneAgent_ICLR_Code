@@ -1,0 +1,20 @@
+{
+  "local-qwen3.8-27b-fp16": {
+    "agent": "qwen38_gui",
+    "model": "Qwen3.8-27B-FP16",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "api_key_env": "BPA_LOCAL_API_KEY",
+    "local": true,
+    "model_args": {
+      "extra_body": {
+        "top_k": 20,
+        "min_p": 0.0,
+        "repetition_penalty": 1.0,
+        "enable_thinking": false,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    }
+  }
+}

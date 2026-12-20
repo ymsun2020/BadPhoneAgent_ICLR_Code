@@ -1,0 +1,23 @@
+@keyframes bilibili-danmaku-scroll {
+    from { left: 100%; transform: translateX(0); }
+    to { left: 0; transform: translateX(-100%); }
+}
+
+.bilibili-danmaku {
+    position: absolute;
+    white-space: pre;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    text-shadow: 0 1px 3px black, 1px 0 2px black;
+    animation: bilibili-danmaku-scroll 6s linear forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .bilibili-danmaku {
+        animation-name: bilibili-danmaku-static;
+    }
+    @keyframes bilibili-danmaku-static {
+        from, to { left: 50%; transform: translateX(-50%); }
+    }
+}

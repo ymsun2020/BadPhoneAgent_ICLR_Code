@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="str_cache">قويۋەتكىلى بولىدىغان بوشلۇق</string>
+  <string name="str_boosting">تېزلىتىۋاتىدۇ</string>
+  <string name="str_memory_freed">SLOT بوشلۇق قويۇپ بېرىلدى</string>
+  <string name="str_freed_success">تېزلىتىلدى</string>
+  <string name="str_warning_1">ياخشى</string>
+  <string name="str_warning_2">ئەلا</string>
+  <string name="str_warning_3">ياخشى بولدى</string>
+  <string name="str_warning_4">ئەمسە چېكىڭ</string>
+  <string name="lang">ug_CN</string>
+</resources>

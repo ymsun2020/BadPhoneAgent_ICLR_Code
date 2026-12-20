@@ -1,0 +1,1 @@
+export const REPORT_REASONS = ['reasonSexual','reasonViolence','reasonHate','reasonHarassment','reasonDanger','reasonSelfHarm','reasonMisinformation','reasonChildren','reasonTerrorism','reasonSpam','reasonLegal'] as const;

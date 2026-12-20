@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Clock screenWidth="1080" frameRate="5"type="awesome" useVariableUpdater="DateTime.Minute" >
+
+
+<Button name="clock_button" x="435" y="237" align="center" alignV="center" w="440" h="300"/>
+<Button x="720" y="237" align="center" alignV="center" w="120" h="300">
+	<Triggers>
+    	<Trigger action="up">
+			<IntentCommand package="com.android.calendar" class="com.android.calendar.AllInOneActivity"/>
+		</Trigger>
+	</Triggers>
+</Button>
+<Var name="time_hour" expression="ifelse(#time_format,#hour24,#hour12,#hour12,12)" />
+
+
+
+<Group x="int((#view_width-1080)/2)" visibility="not(#applied_light_wallpaper)">
+	<Group>
+		<Image x="540-130-90" y="237" align="center" alignV="center" name="timeh1" src="time/time.png" srcid="int(#time_hour/10)" />
+		<Image x="540-130" y="237" align="center" alignV="center" name="timeh2" src="time/time.png" srcid="int(#time_hour%10)" />
+		<Image x="540" y="237" align="center" alignV="center" name="timem1" src="time/time.png" srcid="int(#minute/10)" />
+		<Image x="540+90" y="237" align="center" alignV="center" name="timem2" src="time/time.png" srcid="int(#minute%10)" />
+	<Group>
+		<Image x="540+90+106" y="190" align="center" alignV="center" src="time/date.png" srcid="int((#month+1)/10)" />
+		<Image x="540+90+106+36" y="190" align="center" alignV="center" src="time/date.png" srcid="(#month+1)%10" />
+		<Image x="540+90+106" y="237" align="center" alignV="center" src="time/date.png" srcid="int(#date/10)" />
+		<Image x="540+90+106+36" y="237" align="center" alignV="center" src="time/date.png" srcid="#date%10" />
+		<Image x="540+90+124" y="284" align="center" alignV="center" src="time/week.png" srcid="#day_of_week" alpha="179" />
+	</Group>
+	</Group>
+</Group>
+
+<Group alpha="210" x="int((#view_width-1080)/2)" visibility="#applied_light_wallpaper">
+	<Group>
+		<Image x="540-130-90" y="237" align="center" alignV="center" name="timeh1" src="timed/time.png" srcid="int(#time_hour/10)" />
+		<Image x="540-130" y="237" align="center" alignV="center" name="timeh2" src="timed/time.png" srcid="int(#time_hour%10)" />
+		<Image x="540" y="237" align="center" alignV="center" name="timem1" src="timed/time.png" srcid="int(#minute/10)" />
+		<Image x="540+90" y="237" align="center" alignV="center" name="timem2" src="timed/time.png" srcid="int(#minute%10)" />
+	<Group>
+		<Image x="540+90+106" y="190" align="center" alignV="center" src="timed/date.png" srcid="int((#month+1)/10)" />
+		<Image x="540+90+106+36" y="190" align="center" alignV="center" src="timed/date.png" srcid="(#month+1)%10" />
+		<Image x="540+90+106" y="237" align="center" alignV="center" src="timed/date.png" srcid="int(#date/10)" />
+		<Image x="540+90+106+36" y="237" align="center" alignV="center" src="timed/date.png" srcid="#date%10" />
+		<Image x="540+90+124" y="284" align="center" alignV="center" src="timed/week.png" srcid="#day_of_week" alpha="179" />
+	</Group>
+	</Group>
+</Group>
+
+
+
+	
+
+		
+</Clock>
