@@ -4,7 +4,7 @@ Code for **Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misus
 
 *[Yiming Sun](https://ymsun2020.github.io/#publications), Chunyu Hong, Mi Zhang*
 
-[Project Page](https://ymsun2020.github.io/BadPhoneAgent_ICLR_ProjectPage/?lang=en) · [Watch the English video](https://ymsun2020.github.io/BadPhoneAgent_ICLR_ProjectPage/?lang=en#video)
+[Project Page](https://ymsun2020.github.io/BadPhoneAgent_ICLR_ProjectPage/?lang=en) · [Watch the introduction video](https://ymsun2020.github.io/BadPhoneAgent_ICLR_ProjectPage/?lang=en#video)
 
 [![Figure 1. BadPhoneAgent overview showing a misuse example, the simulated apps, and benchmark coverage.](assets/figure-1.png)](https://ymsun2020.github.io/BadPhoneAgent_ICLR_ProjectPage/?lang=en#video)
 
@@ -78,7 +78,7 @@ This repository is intended strictly for academic research and safety evaluation
 
 ## License & Acknowledgments
 
-Our project is built upon **MobileGym** (`mobile-gym`). We sincerely thank the MobileGym authors for providing an excellent mobile simulation platform.
+We thank the authors of [MobileGym](https://github.com/Purewhiter/mobilegym) for the mobile simulation platform that BadPhoneAgent builds on.
 
 This repository follows the same licensing terms as MobileGym:
 - Source code is licensed under the **Apache License 2.0** (see [LICENSE](LICENSE) and [simulator/LICENSE](simulator/LICENSE)).
