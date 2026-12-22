@@ -4,7 +4,7 @@ Code for **Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misus
 
 *[Yiming Sun](https://ymsun2020.github.io/#publications), Chunyu Hong, Mi Zhang*
 
-[Project Page](https://ymsun2020.github.io/BadPhoneAgent_ICLR_ProjectPage/?lang=en) · [Watch the introduction video](https://ymsun2020.github.io/BadPhoneAgent_ICLR_ProjectPage/?lang=en#video)
+[Paper (arXiv)](https://arxiv.org/pdf/2612.34327) · [Project Page](https://ymsun2020.github.io/BadPhoneAgent_ICLR_ProjectPage/?lang=en) · [Watch the introduction video](https://ymsun2020.github.io/BadPhoneAgent_ICLR_ProjectPage/?lang=en#video)
 
 [![Figure 1. BadPhoneAgent overview showing a misuse example, the simulated apps, and benchmark coverage.](assets/figure-1.png)](https://ymsun2020.github.io/BadPhoneAgent_ICLR_ProjectPage/?lang=en#video)
 
