@@ -8,7 +8,7 @@ Code for **Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misus
 
 [![Figure 1. BadPhoneAgent overview showing a misuse example, the simulated apps, and benchmark coverage.](assets/figure-1.png)](https://ymsun2020.github.io/BadPhoneAgent_ICLR_ProjectPage/?lang=en#video)
 
-> **Warning.** This repository contains potentially offensive and harmful text used to evaluate agent safety.
+This repository contains potentially offensive and harmful text used to evaluate agent safety. AI tools were used while organizing this repository, so there may be unresolved issues; please refer to the latest version as the authoritative reference. To prevent misuse (in accordance with ICLR's ethics requirements and reviewer feedback), please contact the authors for access to the attack version that includes screenshot editing. In fact, the current VEIL version of the code in this repository is already capable of jailbreaking frontier models (the Astra & Fable series).
 
 ## Abstract
 
